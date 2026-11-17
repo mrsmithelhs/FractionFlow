@@ -43,6 +43,8 @@ Run preflight when dispatched and pin a committed source baseline. Write `scope-
 
 ## Delivery
 
+For the planned goal wave, include the proposed learner sequence in the [external UI review brief](../../reports/orchestration/plans-93-99-external-ui-review.md) workflow.
+
 - [ ] Deliver `task-design.md` with both interpretations and recommended steps, `recipe-and-first-slice.md` with the exact cases and response rubric, and reproducible report-local arithmetic evidence.
 - [ ] Record the recommended first implementation slice, evidence limits, and any unresolved owner choices in `progress.md`. Commit it last.
 - [ ] Verify links, packet lint, scoped diff and Requirement 0 disposition. Follow the repository consultation declaration and record the disposition.

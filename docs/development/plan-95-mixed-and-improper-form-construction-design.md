@@ -41,6 +41,8 @@ Run packet preflight when dispatched and pin the committed baseline. Write `scop
 
 ## Delivery
 
+For the planned goal wave, include the proposed learner sequence in the [external UI review brief](../../reports/orchestration/plans-93-99-external-ui-review.md) workflow.
+
 - [ ] Deliver `task-design.md` with the comparison against Plans 58 and 84, `recipe-and-first-slice.md` with exact cases and form feedback, and reproducible report-local arithmetic evidence.
 - [ ] Record the recommendation, evidence limits and any unresolved owner choices in `progress.md`. Commit it last.
 - [ ] Verify links, packet lint, scoped diff and Requirement 0 disposition. Follow the repository consultation declaration and record the disposition.

@@ -102,6 +102,10 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-93` | Fraction by Whole Number Multiplication Design | draft | Design one reusable product recipe with proper-fraction, whole-number and mixed-number results. Compare equal groups of a fractional amount with finding a fraction of a quantity, including examples with larger whole-number factors. |
 | `plan-94` | Fraction and Finite Decimal Conversion Design | draft | Design bidirectional conversion between fractions and exact finite decimals, starting with tenths and hundredths, using place value and shared magnitude. |
 | `plan-95` | Mixed and Improper Form Construction Design | draft | Compare existing grouping and recognition tasks with independent symbolic construction in both directions between mixed numbers and improper fractions. |
+| `plan-96` | Fraction Estimation and Reasonableness Design | draft | Design a short benchmark or reasonableness decision for existing fraction operations. |
+| `plan-97` | Strategic Fraction Simplification Design | draft | Design a learner choice between simplifying a supplied operand and retaining a useful common unit. |
+| `plan-98` | Fraction Missing Quantities Design | draft | Design missing-part and missing-start problems across additive fraction relationships. |
+| `plan-99` | Introductory Fraction Division Design | draft | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
 <!-- plan-index:end -->
 
 ## Report Folders
