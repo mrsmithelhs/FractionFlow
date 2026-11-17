@@ -16,6 +16,8 @@ For each review item, record the packet and exact commit, the preview or design 
 
 The owner review chat should relay requested changes and decisions that trigger packet closure promptly to orchestration. It can batch routine acceptances that need no immediate action. Orchestration owns packet status and release coordination.
 
+**FF Owner Review** is the owner’s guided review chat for this queue (Terra medium, chat `01a1ebb9-f204-7aa2-9bd1-7842be141329`). The owner authorized two-way coordination with orchestration. Present one undecided item at a time, starting with Plan 93. Use linked sketches for design adoption and verified, pinned FractionFlow previews for rendered review. Relay adoption and revision decisions promptly.
+
 ## Launch checks
 
 Plans 93, 94 and 96 passed preflight and started in parallel with Terra-medium investigators. Orchestration approved their report-only scope proposals. Owner adoption follows the design review.
