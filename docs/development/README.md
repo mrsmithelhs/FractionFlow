@@ -99,6 +99,9 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-90` | Goal-Linked Managed Practice | complete | Make Start a practice session launch one of four coherent practice patterns across five public problem families, with deterministic selection, measured presentation eligibility, and no learner profiling. |
 | `plan-91` | Generated Practice With Optional Local History | complete | Design generated visits using symbolic comparison and unlike-denominator subtraction, with optional browser-local history, direct Start, and a fresh start after clearing the record. |
 | `plan-92` | Generated Managed Practice With Optional Local History | delivered | Generate coherent comparison and subtraction visits from measured public pools, with variation in problems and learner decisions, direct Start, and optional browser-local history that resets on Clear. |
+| `plan-93` | Fraction by Whole Number Multiplication Design | draft | Design one reusable product recipe with proper-fraction, whole-number and mixed-number results. Compare equal groups of a fractional amount with finding a fraction of a quantity, including examples with larger whole-number factors. |
+| `plan-94` | Fraction and Finite Decimal Conversion Design | draft | Design bidirectional conversion between fractions and exact finite decimals, starting with tenths and hundredths, using place value and shared magnitude. |
+| `plan-95` | Mixed and Improper Form Construction Design | draft | Compare existing grouping and recognition tasks with independent symbolic construction in both directions between mixed numbers and improper fractions. |
 <!-- plan-index:end -->
 
 ## Report Folders
