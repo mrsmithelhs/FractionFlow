@@ -1,0 +1,23 @@
+# Plan 93 — Requirement 0 scope proposal
+
+**Status:** Proposed for orchestration approval; no dossier or external review has been started. Preflight `node scripts/dev/plan-status.js check 93` returned `RUNNABLE`. The committed source baseline is `56ac560c5183d19e9687dae020cfed58bb962269`; the packet's in-progress board transition is uncommitted and is not part of that baseline. This is a report-only investigation, with owner adoption and any implementation separately gated.
+
+## Comparison and learner decisions
+
+Compare two equal-groups sequences using the same unit and cases: (A) enter the product directly; (B) first determine the number of unit-fraction pieces, then name the product only if that second response measures a distinct decision. Test whether an established value can instead receive an equivalent-form explanation in feedback. In each sketch specify prompt, learner response, incorrect Check, retry, optional help, success and progression; do not reveal the answer before Check. Favor a single meaningful learner decision unless the extra unit decision earns its place.
+
+Contrast equal groups (eight lengths each `3/5` meter) with an operator task (`3/5` of 15 objects). In the latter the set of 15 is the whole: divide into five equal groups and select three, yielding nine objects. Compare continuous quantities with discrete sets where equal whole-object partitions are and are not possible; distinguish interpreting the whole, group size, and number of groups from calculating the product. Specify contextual factor order and permissible symbolic variation; compare whether the operator belongs in the first slice or a later task in the same family.
+
+Use `3/8 × 2 = 6/8 = 3/4`, `3/5 × 8 = 24/5 = 4 4/5`, and `3/5 × 15 = 45/5 = 9`; add a unit-fraction case, a product exactly one, and an equivalent answer in a different form. Compare compact equal-group displays, bar/equation and appropriate set diagrams. For a large factor compare grouped or summarized runs with a short visible run, keeping unit and arithmetic trace clear without requiring a product-length line or fifteen individual jumps. Proposed first-slice bounds are positive proper fractions, denominators 2–8 and positive whole factors 1–15; these are investigation bounds, not an adopted recipe. Include endpoint and invalid-record witnesses, and test whether diagrams remain honest and usable at those bounds. Fraction-by-fraction, mixed operands and division remain outside this design.
+
+## Investigation and evidence
+
+Inspect Plan 58 and Plan 84's accepted regrouping and equivalent-form artifacts, exact fraction/mixed-number helpers, current interaction and rendering precedents, and relevant founding/roadmap constraints at the pinned baseline. Investigate the packet's Grade 4 standards, Illustrative Mathematics examples, New Zealand operator task, units-coordination study and randomized intervention. Record source-specific claims and limits: studies inform hypotheses, not proof this sequence improves learning.
+
+Propose versioned compact records and deterministic exact raw-piece and result derivation; separate value acceptance from notation requirements. A report-local reproducible check will exercise named examples, boundary and rejected inputs, equivalent values and replay determinism; it cannot establish learner understanding. Sketch equivalent linear, keyboard and non-drag touch paths, plus later 360×740 and 200% root-text checks including a compact large-factor result. Specify an unfamiliar transfer/unchanged-unit probe and distinguish observed responses from an inferred explanation. Identify later launch, admission, replay and optional-history implications without claiming those integrations exist.
+
+Prepare a labeled sketch and concise accepted FractionFlow comparison for the wave's matched independent Sonnet-medium and Hydrogen-medium design review: exact copy, decision, error/recovery, help and withheld information. Orchestration coordinates the provider preflight and review; external critique, mounted accessibility checks, actual learner evidence and owner acceptance remain distinct. No provider calls are authorized by this proposal alone.
+
+## Decisions for the dossier and owner
+
+Recommend and show the tradeoffs for direct product versus a brief unit decision; equal-groups representation and large-factor treatment; whether operator tasks enter the first slice; response forms and notation rules; and precise first-slice bounds. Flag any load-bearing choice without presuming owner adoption. Orchestration approval of this scope precedes the dossier; the owner later decides the task, representation and first slice before separate implementation. Consultation is not warranted for this prose-only scope proposal.

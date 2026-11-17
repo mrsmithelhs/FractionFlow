@@ -15,6 +15,14 @@ Stage only the minimum review material approved for the requested external provi
 
 Terra records each accepted fix, rejection or disagreement and the reason. Send small revisions to the assigned implementer and recheck them in the current artifact. Use a fresh matched comparison only for material unresolved changes. Critics provide design and usability observations. Mounted checks, learner evidence and owner acceptance each have their own record. Put each verified sequence in the owner review queue with a commit, preview, actual learner journey, limits and decision. Batch independent acceptances and send requested changes back promptly. Promotion to production follows the repository’s separate owner release gate.
 
+## Skeptical reviewer brief
+
+Walk the supplied sequence as a learner encountering this fraction task for the first time. At each step, ask what you think you are being asked to do, what information you have, and what you could do next after a mistake. Challenge the sequence if a label, picture or pattern gives away the decision, if the same idea appears twice, or if a learner could complete it without doing the intended reasoning. Compare the copy and feedback with the supplied FractionFlow examples. Preserve the mathematical demand and necessary access cues when proposing shorter copy, fewer controls, a different flow or a new visual.
+
+Look for cases that break the proposal, including different result forms, boundaries, equivalent answers, narrow or enlarged views, and batches that vary the numbers while leaving the key decision predictable. Report up to three findings in priority order. Name the exact step, what the evidence shows, a concrete change or test, and the learning decision it preserves. Identify inferences that require a mounted check. Favor fewer findings when the evidence warrants it.
+
+Terra owns learner copy, UI design and critique. Luna-high may research sources or propose problem records when available. Keep Luna assignments out of copy and UI.
+
 ## Provider preflight and fallback
 
 QP Goal Orch reported prior Windows CLI runs in Quackpot. These are precedents. Verify tool access and exact model in the FractionFlow review environment before relying on them.
