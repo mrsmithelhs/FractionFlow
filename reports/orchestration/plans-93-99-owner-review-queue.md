@@ -4,10 +4,10 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 
 | Plan | Current checkpoint |
 | --- | --- |
-| 93 · Fraction by whole number multiplication | Scope approved. Drafting design for paired critique. |
-| 94 · Fraction and finite decimal conversion | Scope approved. Drafting design for paired critique. |
-| 95 · Mixed and improper form construction | Queued |
-| 96 · Fraction estimation and reasonableness | Scope approved. Drafting design for paired critique. |
+| 93 · Fraction by whole number multiplication | Draft sequence ready for paired critique. |
+| 94 · Fraction and finite decimal conversion | Draft sequence sent to the Terra reviewer to obtain the paired critiques. |
+| 95 · Mixed and improper form construction | Requirement 0 investigation started. |
+| 96 · Fraction estimation and reasonableness | Draft sequence under revision to clarify how it compares with existing practice. |
 | 97 · Strategic fraction simplification | Queued |
 | 98 · Fraction missing quantities | Queued |
 | 99 · Introductory fraction division | Queued |
