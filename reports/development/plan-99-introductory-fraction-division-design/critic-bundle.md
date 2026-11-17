@@ -1,0 +1,23 @@
+# Plan 99 — matched synthetic design critique bundle
+
+Identical input for two independent critics. This is a design sketch, not a screenshot, mounted implementation or learner evidence. Return at most three ranked findings: exact step, observed issue, shortest useful edit, and the mathematical decision or necessary access information preserved. Zero findings is acceptable. Review copy, answer leakage, representational honesty, unit consistency, recovery, and whether each task contains one meaningful decision. Do not infer learner outcomes.
+
+## Sketch A: sharing
+
+1. “Share 3 meters equally among 4 people. How many meters does each person get?” `3 ÷ 4 = [numerator]/[denominator] meters per person`. Editable labeled fraction fields; **Check**, **Help**. One decision: determine the size of one share. No completed partition or answer is shown.
+2. Enter `4/3`, Check: “That share does not fit yet. Try again.” Preserve entry. Optional Help: “The 3 meters are shared equally among 4 people. Think about the size of one share.” No completed picture or quotient.
+3. Enter `3/4`, Check: **“That's right.”** Show an equal-scale bar explanation: “Each person gets 3/4 meter.” **Next problem** proceeds directly. Equivalent fraction values are accepted. No separate simplifying decision. Drafts survive view changes; keyboard and non-drag touch use the same question and help.
+
+## Sketch B: measuring
+
+1. “How many 1/4-meter lengths fit in 3 meters?” `3 ÷ 1/4 = [number] lengths`. One decision: count the lengths, not the size of each share. Check and Help; no quarter-iterated 0–3 line or count shown.
+2. Enter `3`, Check: “That number does not fit yet. Try again.” Preserve entry. Optional Help: “Each length is 1/4 meter. Think about how many fit in one meter, then in 3 meters.”
+3. Enter `12`, Check: **“That's right.”** An equal-scale 0–3 meter line shows quarter-lengths grouped in three meter sections. Linear explanation: “Each meter holds 4 quarter-meter lengths. 3 meters hold 12 lengths.” Next problem proceeds directly.
+
+Alternative timing: an unpartitioned 0–3 meter line or bar communicates total and scale before Check; a fully grouped diagram can reveal the answer by counting, even without labels. Compare optional answer-revealing help against the proposed non-revealing help, and say whether it changes the decision or assessment. For larger counts use grouped sections after success, not 20 tiny controls. No automatic drawing or second Check is required. Units of the quotient are meters per person versus lengths. A proposed unfamiliar paper/linear probe contrasts `4 ÷ 5 = 4/5 m/person` and `4 ÷ 1/5 = 20 lengths`; 20 exceeds proposed display eligibility. Evaluate `3 ÷ 2 = 3/2 m/person`, equivalent entries such as `6/4`, dense views and enlarged text.
+
+**Accepted FractionFlow reference:** Plan 44 comparison has one `<`, `=` or `>` selection and Check before paired models; optional help offers a learner-chosen source model and post-acceptance models verify the result. This is an accepted design reference, not proof of division behavior. The Plan 53 two-whole location task uses equal-scale wholes and post-Check verification; its acceptance retains actual assistive speech, physical touch and learner evidence limits. Sketches above have no rendered evidence. Provide findings independently without prior verdicts.
+
+**Catalog and feasibility challenge:** The initial six sharing pairs have five distinct quotient values (S2 and S6 both yield 1/2); six measuring pairs yield five distinct counts (M3 and M5 both yield 6). The fresh in-bound probe pair `1 ÷ 3 = 1/3 m/person` and `1 ÷ 1/3 = 3 lengths` must be withheld from prior exposure. A proposed later bound of whole 1–6, divisor 2–8, and at most 24 measured groups has 42 distinct sharing operand pairs but 29 share values; it has 32 measuring pairs but 17 distinct counts. These are arithmetic capacity, not a rendered or pedagogical validation. Can 30 distinct pairs per adopted episode type provide useful decisions, and can grouped equal-scale post-success models remain honest and legible? What would fail at six meters or 24 groups? The initial 12 remain modest; any expansion needs owner choice, record curation and fit/access checks.
+
+**Implementation context:** Plan 39 is a one-whole placement renderer; Plan 53 independently draws a two-whole placement axis and accepts only 2/4/8 denominators. Neither is a reusable finished division model. Shared symbolic-fraction display and progression descriptors are possible integration seams; division state, quotient validation, non-leaking model and versioned replay need new work. These are source observations, not implementation evidence.
