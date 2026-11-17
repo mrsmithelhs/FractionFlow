@@ -21,3 +21,16 @@ Take Plans 93–99 from design through owner adoption, implementation, problem-b
 ## Completion evidence
 
 Every plan has a recorded disposition. Every released task has its adopted sequence, verified versioned batch, review decisions, integration coverage and deployed witness recorded. Record explicit owner-approved exceptions and any follow-up. At an agreed cutoff, stop admitting work, drain or stop owned jobs, and report missing evidence and the next action.
+
+## Implementation preparation at the design adoption gate
+
+The [owner queue](plans-93-99-owner-review-queue.md) contains the seven design decisions. Use the adopted answers to pick the implementation groups. The following ownership split is a dispatch proposal based on the current source.
+
+| Scope | Proposed owner and boundaries |
+| --- | --- |
+| Recipe and episode behavior | Each family worker owns its new records, task validation, instructional state, family renderer and focused tests. For an adopted Plan 95 variation, pin the Plan 84 behavior and replay before touching its renderer. For Plan 97, first resolve which transformations alter the established forms and schedule. Keep that shared arithmetic work out of concurrent writers’ scopes. |
+| Shared math and presentation | One assigned writer per shared path. Coordinate exact multiplication and division helpers together if both are adopted. Inspect the existing fraction and mixed-number inputs before adding shared controls. Establish a need from the adopted tasks and preserve existing callers. |
+| Ordinary app and replay | One integration lead owns episode registration and dispatch, the practice registry, the app shell and the shared replay module. Family workers supply exact identities and replay oracles. The integration lead checks old envelopes, new reconstruction and direct progression through normal entry. |
+| Catalog and release | Family owners curate and validate versioned records. One lead owns shared chooser and rotation exposure, managed admission and fit, optional local record integration, protected browser routes, and the production build. Keep an explicit disposition for each family, including admission gaps and the evidence behind any exclusion. |
+
+Current source entry points for those assignments are [episode definitions](../../src/interaction/episode-definition.js), [replay](../../src/interaction/replay.js), [app composition](../../src/app/app.js), [practice registration](../../src/app/practice-types.js), [entry projection](../../src/app/entry-projection.js), [managed session composition](../../src/app/magnitude-session.js), and [managed fit](../../src/app/managed-fit.js). [Plan 92's catalog](../../src/app/plan92-catalog.js) and [practice record coordinator](../../src/app/plan92-practice-record.js) are specific integration seams that need explicit implementation scope if the wave uses them.
