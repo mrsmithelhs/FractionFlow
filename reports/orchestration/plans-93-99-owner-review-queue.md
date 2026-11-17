@@ -4,7 +4,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 
 | Plan | Current checkpoint |
 | --- | --- |
-| 93 · Fraction by whole number multiplication | Delivered. Owner design adoption pending. |
+| 93 · Fraction by whole number multiplication | Owner adopted separate direct-product and fraction-of-a-set episodes. Plan 100 carries both into implementation. |
 | 94 · Fraction and finite decimal conversion | Delivered. Owner design adoption pending. |
 | 95 · Mixed and improper form construction | Delivered. Owner design adoption pending. |
 | 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
@@ -28,7 +28,7 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ### Plan 93 — Fraction by whole number multiplication
 
-- **Owner decision.** Adopt direct product entry for equal groups, allowing equivalent whole, fraction and mixed forms. The proposed form selector needs a mounted comparison for control density. Defer a separate fraction-of-a-set task and a required unit-count step.
+- **Owner decision.** In FF Owner Review on 2026-11-17, the owner said, “Let's adopt the direct-product design and the fraction-of-a-set tasks as separate episode types. Skip the required unit-count step.” The proposed form selector needs a mounted comparison for control density. [Plan 100](../../docs/development/plan-100-fraction-products-and-fractions-of-sets.md)
 - **Learner journey.** Find the total of eight lengths of `3/5` meter. The diagram labels one length against a one-meter whole. Optional Help suggests counting fifths across the lengths. A correct Check shows the product and equivalent forms, then offers Next.
 - **Evidence and limits.** At `a1a7632`, both critiques favored the direct route. The revised sketch clarifies the single group, offers a concrete help move and distinguishes feedback for proper, whole and mixed results. Orchestration reran exact checks and shortened the learner wording. The reviewer bundle hash matches the recorded input. The Hydrogen capture was partial, so the available event output cannot establish absence of tool calls across the entire run. Mounted input, accessibility, fit and learner transfer remain open. [Revised sequence](../development/plan-93-fraction-by-whole-number-multiplication-design/task-design.md) · [Critiques and disposition](../development/plan-93-fraction-by-whole-number-multiplication-design/critic-disposition.md)
 

@@ -1,7 +1,8 @@
 ---
 id: plan-93
 title: Fraction by Whole Number Multiplication Design
-status: delivered
+status: complete
+resolution: "Owner adopted direct products and fractions of sets as separate episode types and skipped a required unit-count step. Plan 100 carries both into implementation."
 depends_on: [plan-58, plan-84]
 gate: "Approve the investigation scope at Requirement 0. Owner adopts the multiplication task, representation and first slice before separate implementation."
 summary: >-
