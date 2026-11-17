@@ -1,7 +1,7 @@
 ---
 id: plan-98
 title: Fraction Missing Quantities Design
-status: draft
+status: in-progress
 depends_on: [plan-40, plan-51, plan-59]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-

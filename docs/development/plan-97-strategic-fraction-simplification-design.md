@@ -1,7 +1,7 @@
 ---
 id: plan-97
 title: Strategic Fraction Simplification Design
-status: draft
+status: in-progress
 depends_on: [plan-35, plan-40, plan-49, plan-86]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-
