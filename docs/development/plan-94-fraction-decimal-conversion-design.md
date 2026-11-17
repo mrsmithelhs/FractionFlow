@@ -1,7 +1,7 @@
 ---
 id: plan-94
 title: Fraction and Finite Decimal Conversion Design
-status: draft
+status: in-progress
 depends_on: [plan-39, plan-45]
 gate: "Approve the investigation scope at Requirement 0. Owner adopts the conversion recipe, response contract, and first slice before separate implementation."
 summary: >-
