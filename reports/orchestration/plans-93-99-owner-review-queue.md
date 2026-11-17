@@ -4,13 +4,13 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 
 | Plan | Current checkpoint |
 | --- | --- |
-| 93 · Fraction by whole number multiplication | Paired critiques assigned to the Terra reviewer. |
+| 93 · Fraction by whole number multiplication | Delivered. Owner design adoption pending. |
 | 94 · Fraction and finite decimal conversion | Delivered. Owner design adoption pending. |
 | 95 · Mixed and improper form construction | Scope approved and draft ready for paired critique. |
-| 96 · Fraction estimation and reasonableness | Placement comparison revised. Draft ready for paired critique. |
-| 97 · Strategic fraction simplification | Scope approved. Drafting design for paired critique. |
-| 98 · Fraction missing quantities | Requirement 0 investigation started. |
-| 99 · Introductory fraction division | Queued |
+| 96 · Fraction estimation and reasonableness | Paired critiques assigned to the Terra reviewer. |
+| 97 · Strategic fraction simplification | Scope approved and draft ready for paired critique. |
+| 98 · Fraction missing quantities | Scope approved and draft ready for paired critique. |
+| 99 · Introductory fraction division | Scope approved. Drafting design for paired critique. |
 
 For each review item, record the packet and exact commit, the preview or design artifact, a short learner journey, the mathematical decision, the evidence limits, and the decision the owner is being asked to make. Add the reviewer's disposition and the owner's decision when available. If a revision replaces an item, link the replacement and identify the previous item as superseded.
 
@@ -23,6 +23,12 @@ Plans 93, 94 and 96 passed preflight and started in parallel with Terra-medium i
 Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-5` at medium effort after allowing access to the existing provider sign-in. Antigravity CLI 1.5.10 listed `gemini-4-hydrogen-medium` with the same local access. Both checks used zero learner or design material. Matched critique results will be recorded per design.
 
 ## Ready for design adoption
+
+### Plan 93 — Fraction by whole number multiplication
+
+- **Owner decision.** Adopt direct product entry for equal groups, allowing equivalent whole, fraction and mixed forms. The proposed form selector needs a mounted comparison for control density. Defer a separate fraction-of-a-set task and a required unit-count step.
+- **Learner journey.** Find the total of eight lengths of `3/5` meter. The diagram labels one length against a one-meter whole. Optional Help suggests counting fifths across the lengths. A correct Check shows the product and equivalent forms, then offers Next.
+- **Evidence and limits.** At `a1a7632`, both critiques favored the direct route. The revised sketch clarifies the single group, offers a concrete help move and distinguishes feedback for proper, whole and mixed results. Orchestration reran exact checks and shortened the learner wording. The reviewer bundle hash matches the recorded input. The Hydrogen capture was partial, so the available event output cannot establish absence of tool calls across the entire run. Mounted input, accessibility, fit and learner transfer remain open. [Revised sequence](../development/plan-93-fraction-by-whole-number-multiplication-design/task-design.md) · [Critiques and disposition](../development/plan-93-fraction-by-whole-number-multiplication-design/critic-disposition.md)
 
 ### Plan 94 — Fraction and finite decimal conversion
 
