@@ -10,7 +10,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
 | 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
 | 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
-| 99 · Introductory fraction division | Paired critiques assigned to the Terra reviewer. |
+| 99 · Introductory fraction division | Delivered. Owner design adoption pending. |
 
 For each review item, record the packet and exact commit, the preview or design artifact, a short learner journey, the mathematical decision, the evidence limits, and the decision the owner is being asked to make. Add the reviewer's disposition and the owner's decision when available. If a revision replaces an item, link the replacement and identify the previous item as superseded.
 
@@ -59,3 +59,9 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 - **Owner decision.** Adopt a short symbolic response for missing-part and missing-start problems. Use a missing-subtrahend contrast to challenge the shortcut of reversing the displayed operation. Keep the matched story and equation-choice alternatives for a later comparison.
 - **Learner journey.** Fill the blank in `□ + 1/4 = 5/6` and Check. Help can suggest a common unit without giving it. A correct response fills the equation with the learner’s equivalent fraction and offers Next. The proposed zero boundary accepts a standalone zero and distinguishes it from incomplete or invalid fraction syntax.
 - **Evidence and limits.** At `877a179`, eight exact checks passed with forward substitution, equivalence, wrong values, and boundary cases. The critics found repeated help and unclear zero entry. The revised help and added diagnostic can be checked in the required rendered critique. Fit, typing, and the value of the contextual alternative remain open. [Revised sequence](../development/plan-98-fraction-missing-quantities-design/task-design.md) · [Critiques](../development/plan-98-fraction-missing-quantities-design/critic-disposition.md)
+
+### Plan 99 — Introductory fraction division
+
+- **Owner decision.** Adopt equal sharing and counting groups as two variants of one family, introduce them separately, and include shares above one in the proposed first batch. Use fraction fields for share size and a whole-number count for measuring. Keep unit fraction divided by a whole as a comparison case outside initial membership.
+- **Learner journey.** Share 3 meters among 4 people and enter a share in meters per person, or count how many quarter-meter lengths fit in 3 meters. The revised sharing task reveals the equation after a correct Check. Optional Help uses a whole-meter benchmark or asks about one meter first. The accepted visual shows equal shares or counts groups at a consistent scale, then offers Next.
+- **Evidence and limits.** At `6a63394`, both design critics flagged operand and pattern shortcuts. Twelve exact cases passed. The proposed wider domain gives 42 sharing and 32 measuring operand pairs before fit and curation. Hydrogen attempted a directory listing in its temporary folder and the policy denied it. The captured Sonnet critique and success result are available, with an incomplete event count due to output truncation. Browser fit, accessibility, and learner interpretation remain open. [Revised sequence](../development/plan-99-introductory-fraction-division-design/task-design.md) · [Critiques](../development/plan-99-introductory-fraction-division-design/critic-disposition.md)

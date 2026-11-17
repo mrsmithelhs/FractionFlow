@@ -105,7 +105,7 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-96` | Fraction Estimation and Reasonableness Design | delivered | Design a short benchmark or reasonableness decision for existing fraction operations. |
 | `plan-97` | Strategic Fraction Simplification Design | delivered | Design a learner choice between simplifying a supplied operand and retaining a useful common unit. |
 | `plan-98` | Fraction Missing Quantities Design | delivered | Design missing-part and missing-start problems across additive fraction relationships. |
-| `plan-99` | Introductory Fraction Division Design | in-progress | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
+| `plan-99` | Introductory Fraction Division Design | delivered | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
 <!-- plan-index:end -->
 
 ## Report Folders

@@ -1,7 +1,7 @@
 ---
 id: plan-99
 title: Introductory Fraction Division Design
-status: in-progress
+status: delivered
 depends_on: [plan-39, plan-53]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-
