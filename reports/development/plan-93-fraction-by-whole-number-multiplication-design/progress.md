@@ -1,0 +1,9 @@
+# Plan 93 — design checkpoint
+
+Requirement 0 approved by orchestration. Dossier and matched-input sketch prepared; no owner adoption, source implementation, staging or commit has occurred. Baseline `56ac560c5183d19e9687dae020cfed58bb962269`; board transition remains an uncommitted orchestration change.
+
+`task-design.md` compares direct and unit-count sequences on identical numbers and explains count versus piece size and answer-format strategy signals. `recipe-and-first-slice.md` proposes versioned records, bounded forms and later integration; `reviewer-bundle.md` is the self-contained sketch for the matched critics. The report-local `check-recipe.mjs` ran successfully against the current exact helpers and printed six derived witnesses, equivalent and unequal cases, invalid bounds and repeat derivation. It does not implement or test response parsing or application behavior. Research and precedent limits are recorded in the design. No mounted, device, assistive-technology or learner evidence exists for this proposal.
+
+Recommended direct product with universal form choice, optional unit help and post-success equivalent-form explanation; operator interpretation is a follow-up. Owner choices and unverified layout and learning assumptions remain explicit. Consultation is not warranted for the prose-only design; the requested external design critique is a separate pending orchestration step. Stop for the matched pair and disposition before final delivery and commit.
+
+Paired external design critiques completed; see `critic-disposition.md` for configuration, findings, revisions and the Hydrogen capture/isolation limitation. The original matched bundle remains unchanged. Re-ran report-local arithmetic checks with extra equivalent-form witnesses; these still do not implement notation validation. Temporary review input directory was removed. Stop for orchestration verification and owner adoption; no Git actions.
