@@ -1,7 +1,7 @@
 ---
 id: plan-96
 title: Fraction Estimation and Reasonableness Design
-status: in-progress
+status: delivered
 depends_on: [plan-29, plan-45, plan-86]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-

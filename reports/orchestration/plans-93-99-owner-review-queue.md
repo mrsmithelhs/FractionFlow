@@ -7,10 +7,10 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | 93 · Fraction by whole number multiplication | Delivered. Owner design adoption pending. |
 | 94 · Fraction and finite decimal conversion | Delivered. Owner design adoption pending. |
 | 95 · Mixed and improper form construction | Delivered. Owner design adoption pending. |
-| 96 · Fraction estimation and reasonableness | Paired critiques assigned to the Terra reviewer. |
-| 97 · Strategic fraction simplification | Paired critiques assigned to the Terra reviewer. |
-| 98 · Fraction missing quantities | Paired critiques assigned to the Terra reviewer. |
-| 99 · Introductory fraction division | Draft and catalog widening ready for paired critique. |
+| 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
+| 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
+| 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
+| 99 · Introductory fraction division | Paired critiques assigned to the Terra reviewer. |
 
 For each review item, record the packet and exact commit, the preview or design artifact, a short learner journey, the mathematical decision, the evidence limits, and the decision the owner is being asked to make. Add the reviewer's disposition and the owner's decision when available. If a revision replaces an item, link the replacement and identify the previous item as superseded.
 
@@ -41,3 +41,21 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 - **Owner decision.** Adopt construction of the numerator as a variation of mixed-to-improper practice, or keep the existing recognition activity alone. Retain the reverse direction as a proposed comparison with Plan 58. Decide whether the later prototype should include a multi-whole case and keep whole-only results outside the first slice.
 - **Learner journey.** Given `1 2/8`, write the numerator of an equivalent fraction in eighths and Check. Optional help states the unit. A correct response reveals the connection between the forms and offers Next. The reverse comparison asks for the whole count and remaining numerator.
 - **Evidence and limits.** At `259fae4`, both critics identified the repeated one-whole shortcut and overlap between reverse entry and Plan 58. The study proposal now includes a multi-whole probe. Exact enumeration gives seven distinct amounts in the narrow slice and 31 through tenths before fit or curation. Hydrogen attempted one directory listing in its temporary working directory, which the provider denied. The recorded stream shows no successful tool calls. Mounted presentation, access, admission and learner transfer remain to verify. [Revised design](../development/plan-95-mixed-and-improper-form-construction-design/task-design.md) · [Critiques](../development/plan-95-mixed-and-improper-form-construction-design/external-critiques.md)
+
+### Plan 96 — Fraction estimation and reasonableness
+
+- **Owner decision.** Adopt one standalone prediction comparing a sum with 1. Keep the first slice symbolic with optional text help. A diagram can be compared in implementation if it leaves the learner to determine the relation. Defer supplied-result judgment and replacing the exact-sum step of an existing episode.
+- **Learner journey.** Choose whether `7/8 + 2/9` is below, equal to, or above 1. Help asks the learner to compare the gap to 1 with the other addend. A correct Check explains the benchmark comparison, then offers Next. Keep the options and draft after a wrong Check.
+- **Evidence and limits.** At `877a179`, both critics had identified predictable examples. The revised cases vary operand order, gaps, and routes to a tie. Fourteen exact checks passed. These checks establish the relations and leave batch variety, accessibility and learner strategy to later evidence. [Revised sequence](../development/plan-96-fraction-estimation-and-reasonableness-design/task-design.md) · [Critiques](../development/plan-96-fraction-estimation-and-reasonableness-design/critic-disposition.md)
+
+### Plan 97 — Strategic fraction simplification
+
+- **Owner decision.** Decide whether choosing to keep or change a starting form earns an extra action in a bounded addition variant. If testing the branch, preserve both valid routes and use a short post-answer comparison only where the routes are meaningfully different.
+- **Learner journey.** For `1/4 + 8/12`, keep the given forms or change one to an equivalent fraction, then choose common units and add. The app asks only for the renames the chosen route needs. Compare the case with `6/8 + 1/4`, which takes one change either way.
+- **Evidence and limits.** At `877a179`, exact checks passed for six cases. Both critics found that help favored reduction and that prompts needed to reflect the current forms. The revised design preserves expansion and reduction and describes zero, one or two renames. The additional action, replay mechanism and actual layout need validation before broader adoption or release. [Revised sequence](../development/plan-97-strategic-fraction-simplification-design/task-design.md) · [Critiques and disposition](../development/plan-97-strategic-fraction-simplification-design/progress.md)
+
+### Plan 98 — Fraction missing quantities
+
+- **Owner decision.** Adopt a short symbolic response for missing-part and missing-start problems. Use a missing-subtrahend contrast to challenge the shortcut of reversing the displayed operation. Keep the matched story and equation-choice alternatives for a later comparison.
+- **Learner journey.** Fill the blank in `□ + 1/4 = 5/6` and Check. Help can suggest a common unit without giving it. A correct response fills the equation with the learner’s equivalent fraction and offers Next. The proposed zero boundary accepts a standalone zero and distinguishes it from incomplete or invalid fraction syntax.
+- **Evidence and limits.** At `877a179`, eight exact checks passed with forward substitution, equivalence, wrong values, and boundary cases. The critics found repeated help and unclear zero entry. The revised help and added diagnostic can be checked in the required rendered critique. Fit, typing, and the value of the contextual alternative remain open. [Revised sequence](../development/plan-98-fraction-missing-quantities-design/task-design.md) · [Critiques](../development/plan-98-fraction-missing-quantities-design/critic-disposition.md)
