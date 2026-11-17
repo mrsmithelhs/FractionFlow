@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import { createFraction, equalFractions, gcd } from '../../../src/math/fraction.js';
+const parse = s => {
+  const t = s.trim();
+  if (!/^\d{1,2}\.\d{1,6}$/.test(t)) throw Error('invalid');
+  const [a,b] = t.split('.');
+  return { original:t, value:createFraction(BigInt(a+b), 10n**BigInt(b.length)), places:b.length };
+};
+const frac = (n,d) => createFraction(BigInt(n),BigInt(d));
+const equal = (a,b) => equalFractions(a,b);
+const admitted = (n,d) => { const f=frac(n,d); return f.numerator>0n && f.numerator<f.denominator && 100n%(f.denominator/gcd(f.numerator,f.denominator))===0n; };
+const key = f => { const g=gcd(f.numerator,f.denominator); return `${f.numerator/g}/${f.denominator/g}`; };
+for (const [s,n,d] of [['0.3',3,10],['0.23',23,100],['0.06',6,100],['0.5',5,10],['0.50',50,100],['00.500',1,2]]) assert(equal(parse(s).value,frac(n,d)));
+assert(!equal(parse('0.6').value,frac(6,100)));
+assert.equal(parse('0.5').places,1); assert.equal(parse('0.50').places,2);
+for (const s of ['','.5','5.','0..5','0,5','-0.5','1e-1','0. 5','0.1234567']) assert.throws(()=>parse(s));
+assert.equal(parse(' 00.50 ').original,'00.50');
+assert(equal(frac(3,50),frac(6,100))); assert.notEqual(frac(3,50).denominator,100n);
+assert.equal(key(frac(5,10)),key(frac(50,100))); assert.equal(key(parse('0.50').value),'1/2');
+assert(admitted(3,4)); assert(!admitted(1,3)); assert(!admitted(1,8)); assert(!admitted(0,10)); assert(!admitted(10,10));
+console.log('Exact example checks passed; source-form admission, UI and learning remain separate.');
