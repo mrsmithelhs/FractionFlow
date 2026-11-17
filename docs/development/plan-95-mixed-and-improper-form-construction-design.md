@@ -1,7 +1,7 @@
 ---
 id: plan-95
 title: Mixed and Improper Form Construction Design
-status: in-progress
+status: delivered
 depends_on: [plan-58, plan-84]
 gate: "Approve the investigation scope at Requirement 0. Owner decides whether to adopt a constructed-response extension and its first slice."
 summary: >-

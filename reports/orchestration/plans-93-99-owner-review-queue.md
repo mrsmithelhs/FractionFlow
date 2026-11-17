@@ -6,11 +6,11 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | --- | --- |
 | 93 · Fraction by whole number multiplication | Delivered. Owner design adoption pending. |
 | 94 · Fraction and finite decimal conversion | Delivered. Owner design adoption pending. |
-| 95 · Mixed and improper form construction | Scope approved and draft ready for paired critique. |
+| 95 · Mixed and improper form construction | Delivered. Owner design adoption pending. |
 | 96 · Fraction estimation and reasonableness | Paired critiques assigned to the Terra reviewer. |
-| 97 · Strategic fraction simplification | Scope approved and draft ready for paired critique. |
-| 98 · Fraction missing quantities | Scope approved and draft ready for paired critique. |
-| 99 · Introductory fraction division | Scope approved. Drafting design for paired critique. |
+| 97 · Strategic fraction simplification | Paired critiques assigned to the Terra reviewer. |
+| 98 · Fraction missing quantities | Paired critiques assigned to the Terra reviewer. |
+| 99 · Introductory fraction division | Draft and catalog widening ready for paired critique. |
 
 For each review item, record the packet and exact commit, the preview or design artifact, a short learner journey, the mathematical decision, the evidence limits, and the decision the owner is being asked to make. Add the reviewer's disposition and the owner's decision when available. If a revision replaces an item, link the replacement and identify the previous item as superseded.
 
@@ -35,3 +35,9 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 - **Owner decision.** Adopt one translation and one Check in both directions, starting with direct tenths and hundredths. The core reverse task lets the learner choose the denominator. Defer the supplied-denominator support variant and conversion through a third form such as `3/4 → 75/100 → 0.75`.
 - **Learner journey.** Write a decimal equal to `6/100`, or enter a numerator and denominator for `0.06`. After a wrong Check the response stays editable. Optional reverse help shows the unit as an unshaded hundredths grid. A correct Check shows the equality and offers Next.
 - **Evidence and limits.** At `db75b93`, paired Sonnet and Hydrogen design reviews are recorded and exact examples pass. Both critics spotted unreachable feedback for an alternative input. The revised reverse help leaves the count for the learner. This is a design sketch. The ordinary app, access, fit, catalog size and learner transfer still need their applicable evidence. Hydrogen previewed in a temporary folder with a deny policy and emitted no tool-call events. Its CLI listed tools and warned that plan mode was ineffective, so those controls do not prove isolation. [Revised sequence](../development/plan-94-fraction-decimal-conversion-design/task-design.md) · [Critiques and disposition](../development/plan-94-fraction-decimal-conversion-design/critic-disposition.md)
+
+### Plan 95 — Mixed and improper form construction
+
+- **Owner decision.** Adopt construction of the numerator as a variation of mixed-to-improper practice, or keep the existing recognition activity alone. Retain the reverse direction as a proposed comparison with Plan 58. Decide whether the later prototype should include a multi-whole case and keep whole-only results outside the first slice.
+- **Learner journey.** Given `1 2/8`, write the numerator of an equivalent fraction in eighths and Check. Optional help states the unit. A correct response reveals the connection between the forms and offers Next. The reverse comparison asks for the whole count and remaining numerator.
+- **Evidence and limits.** At `259fae4`, both critics identified the repeated one-whole shortcut and overlap between reverse entry and Plan 58. The study proposal now includes a multi-whole probe. Exact enumeration gives seven distinct amounts in the narrow slice and 31 through tenths before fit or curation. Hydrogen attempted one directory listing in its temporary working directory, which the provider denied. The recorded stream shows no successful tool calls. Mounted presentation, access, admission and learner transfer remain to verify. [Revised design](../development/plan-95-mixed-and-improper-form-construction-design/task-design.md) · [Critiques](../development/plan-95-mixed-and-improper-form-construction-design/external-critiques.md)
