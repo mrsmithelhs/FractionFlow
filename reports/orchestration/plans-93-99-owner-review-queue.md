@@ -6,7 +6,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | --- | --- |
 | 93 · Fraction by whole number multiplication | Owner adopted separate direct-product and fraction-of-a-set episodes. Plan 100 carries both into implementation. |
 | 94 · Fraction and finite decimal conversion | Owner adopted the recommended first slice. Plan 101 carries it into implementation. |
-| 95 · Mixed and improper form construction | Delivered. Owner design adoption pending. |
+| 95 · Mixed and improper form construction | Owner adopted construction with multi-whole and exact-whole cases. Plan 102 carries it into implementation. |
 | 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
 | 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
 | 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
@@ -40,7 +40,7 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ### Plan 95 — Mixed and improper form construction
 
-- **Owner decision.** Adopt construction of the numerator as a variation of mixed-to-improper practice, or keep the existing recognition activity alone. Retain the reverse direction as a proposed comparison with Plan 58. Decide whether the later prototype should include a multi-whole case and keep whole-only results outside the first slice.
+- **Owner decision.** In FF Owner Review on 2026-11-17, the owner adopted mixed-to-improper construction and confirmed inclusion of both multi-whole and whole-number-result cases in the first slice. Retain the reverse direction as a proposed comparison with Plan 58. The suggested exact-whole prompt gives a whole numeral such as `2` and asks for its equivalent in the stated unit, such as `8/4`. [Plan 102](../../docs/development/plan-102-construct-improper-fractions.md)
 - **Learner journey.** Given `1 2/8`, write the numerator of an equivalent fraction in eighths and Check. Optional help states the unit. A correct response reveals the connection between the forms and offers Next. The reverse comparison asks for the whole count and remaining numerator.
 - **Evidence and limits.** At `259fae4`, both critics identified the repeated one-whole shortcut and overlap between reverse entry and Plan 58. The study proposal now includes a multi-whole probe. Exact enumeration gives seven distinct amounts in the narrow slice and 31 through tenths before fit or curation. Hydrogen attempted one directory listing in its temporary working directory, which the provider denied. The recorded stream shows no successful tool calls. Mounted presentation, access, admission and learner transfer remain to verify. [Revised design](../development/plan-95-mixed-and-improper-form-construction-design/task-design.md) · [Critiques](../development/plan-95-mixed-and-improper-form-construction-design/external-critiques.md)
 

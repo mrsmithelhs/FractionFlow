@@ -1,7 +1,8 @@
 ---
 id: plan-95
 title: Mixed and Improper Form Construction Design
-status: delivered
+status: complete
+resolution: "Owner adopted mixed-to-improper construction with multi-whole and exact-whole cases. Plan 102 carries the scoped variation into implementation."
 depends_on: [plan-58, plan-84]
 gate: "Approve the investigation scope at Requirement 0. Owner decides whether to adopt a constructed-response extension and its first slice."
 summary: >-
