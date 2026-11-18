@@ -1,7 +1,8 @@
 ---
 id: plan-94
 title: Fraction and Finite Decimal Conversion Design
-status: delivered
+status: complete
+resolution: "Owner adopted direct tenths and hundredths in both directions with one Check and learner-selected denominator. Plan 101 carries the design into implementation."
 depends_on: [plan-39, plan-45]
 gate: "Approve the investigation scope at Requirement 0. Owner adopts the conversion recipe, response contract, and first slice before separate implementation."
 summary: >-

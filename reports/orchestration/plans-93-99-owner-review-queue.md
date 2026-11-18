@@ -5,7 +5,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | Plan | Current checkpoint |
 | --- | --- |
 | 93 · Fraction by whole number multiplication | Owner adopted separate direct-product and fraction-of-a-set episodes. Plan 100 carries both into implementation. |
-| 94 · Fraction and finite decimal conversion | Delivered. Owner design adoption pending. |
+| 94 · Fraction and finite decimal conversion | Owner adopted the recommended first slice. Plan 101 carries it into implementation. |
 | 95 · Mixed and improper form construction | Delivered. Owner design adoption pending. |
 | 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
 | 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
@@ -34,7 +34,7 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ### Plan 94 — Fraction and finite decimal conversion
 
-- **Owner decision.** Adopt one translation and one Check in both directions, starting with direct tenths and hundredths. The core reverse task lets the learner choose the denominator. Defer the supplied-denominator support variant and conversion through a third form such as `3/4 → 75/100 → 0.75`.
+- **Owner decision.** On 2026-11-17 in FF Owner Review, the owner adopted the design as recommended. Use one translation and one Check in both directions, starting with direct tenths and hundredths. The reverse task lets the learner choose the denominator. Defer supplied-denominator support and conversion through a third form such as `3/4 → 75/100 → 0.75`. [Plan 101](../../docs/development/plan-101-finite-decimal-conversion.md)
 - **Learner journey.** Write a decimal equal to `6/100`, or enter a numerator and denominator for `0.06`. After a wrong Check the response stays editable. Optional reverse help shows the unit as an unshaded hundredths grid. A correct Check shows the equality and offers Next.
 - **Evidence and limits.** At `db75b93`, paired Sonnet and Hydrogen design reviews are recorded and exact examples pass. Both critics spotted unreachable feedback for an alternative input. The revised reverse help leaves the count for the learner. This is a design sketch. The ordinary app, access, fit, catalog size and learner transfer still need their applicable evidence. Hydrogen previewed in a temporary folder with a deny policy and emitted no tool-call events. Its CLI listed tools and warned that plan mode was ineffective, so those controls do not prove isolation. [Revised sequence](../development/plan-94-fraction-decimal-conversion-design/task-design.md) · [Critiques and disposition](../development/plan-94-fraction-decimal-conversion-design/critic-disposition.md)
 
