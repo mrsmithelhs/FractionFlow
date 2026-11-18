@@ -1,7 +1,8 @@
 ---
 id: plan-96
 title: Fraction Estimation and Reasonableness Design
-status: delivered
+status: complete
+resolution: "Owner adopted standalone prediction against one with symbolic questions and optional text Help. Plan 103 carries it into implementation."
 depends_on: [plan-29, plan-45, plan-86]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-

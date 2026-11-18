@@ -7,7 +7,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | 93 · Fraction by whole number multiplication | Owner adopted separate direct-product and fraction-of-a-set episodes. Plan 100 carries both into implementation. |
 | 94 · Fraction and finite decimal conversion | Owner adopted the recommended first slice. Plan 101 carries it into implementation. |
 | 95 · Mixed and improper form construction | Owner adopted construction with multi-whole and exact-whole cases. Plan 102 carries it into implementation. |
-| 96 · Fraction estimation and reasonableness | Delivered. Owner design adoption pending. |
+| 96 · Fraction estimation and reasonableness | Owner adopted standalone symbolic prediction and optional text Help. Plan 103 carries it into implementation. |
 | 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
 | 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
 | 99 · Introductory fraction division | Delivered. Owner design adoption pending. |
@@ -46,7 +46,7 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ### Plan 96 — Fraction estimation and reasonableness
 
-- **Owner decision.** Adopt one standalone prediction comparing a sum with 1. Keep the first slice symbolic with optional text help. A diagram can be compared in implementation if it leaves the learner to determine the relation. Defer supplied-result judgment and replacing the exact-sum step of an existing episode.
+- **Owner decision.** On 2026-11-17 in FF Owner Review, the owner adopted standalone prediction with symbolic questions and optional text Help. Compare a sum with 1. A diagram can be compared in implementation if it leaves the learner to determine the relation. Defer supplied-result judgment and replacing the exact-sum step of an existing episode. [Plan 103](../../docs/development/plan-103-fraction-benchmark-prediction.md)
 - **Learner journey.** Choose whether `7/8 + 2/9` is below, equal to, or above 1. Help asks the learner to compare the gap to 1 with the other addend. A correct Check explains the benchmark comparison, then offers Next. Keep the options and draft after a wrong Check.
 - **Evidence and limits.** At `877a179`, both critics had identified predictable examples. The revised cases vary operand order, gaps, and routes to a tie. Fourteen exact checks passed. These checks establish the relations and leave batch variety, accessibility and learner strategy to later evidence. [Revised sequence](../development/plan-96-fraction-estimation-and-reasonableness-design/task-design.md) · [Critiques](../development/plan-96-fraction-estimation-and-reasonableness-design/critic-disposition.md)
 
