@@ -4,7 +4,7 @@
     "visual": "line",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -12,7 +12,7 @@
     "visual": "line",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -20,7 +20,7 @@
     "visual": "line",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -28,7 +28,7 @@
     "visual": "group",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -36,7 +36,7 @@
     "visual": "group",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -44,7 +44,7 @@
     "visual": "group",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -52,7 +52,7 @@
     "visual": "line",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -60,7 +60,7 @@
     "visual": "line",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -68,7 +68,7 @@
     "visual": "line",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -76,7 +76,7 @@
     "visual": "group",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -84,7 +84,7 @@
     "visual": "group",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -92,7 +92,7 @@
     "visual": "group",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -100,7 +100,7 @@
     "visual": "line",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -108,7 +108,7 @@
     "visual": "line",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -116,7 +116,7 @@
     "visual": "line",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -124,7 +124,7 @@
     "visual": "group",
     "suffix": "a",
     "overflow": false,
-    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -132,7 +132,7 @@
     "visual": "group",
     "suffix": "c",
     "overflow": false,
-    "status": "That’s right. 2 = 8/4.",
+    "status": "That's right.",
     "focus": "status"
   },
   {
@@ -140,7 +140,7 @@
     "visual": "group",
     "suffix": "e",
     "overflow": false,
-    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "status": "That's right.",
     "focus": "status"
   }
 ]
