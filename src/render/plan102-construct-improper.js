@@ -18,6 +18,7 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
   content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.dataset.help='';content.append(help);
   if(state.help){const p=document.createElement('p');p.textContent=`One whole has ${d} equal ${scene.unit}.`;content.append(p);}}
   status.textContent=({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:'Not quite. Try again.',correct:"That's right."})[state.result?.status]||'';
+  status.classList.toggle('plan50-success',state.result?.status==='correct');
   if(state.result?.status==='correct'){
    content.append(status);
    const section=document.createElement('section');const groups=pieceGroups.map(n=>`${n}/${d}`);
