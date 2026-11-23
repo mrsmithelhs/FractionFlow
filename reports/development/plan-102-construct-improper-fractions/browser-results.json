@@ -1,0 +1,146 @@
+[
+  {
+    "size": "mobile",
+    "visual": "line",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "mobile",
+    "visual": "line",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "mobile",
+    "visual": "line",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  },
+  {
+    "size": "mobile",
+    "visual": "group",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "mobile",
+    "visual": "group",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "mobile",
+    "visual": "group",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "line",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "line",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "line",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "group",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "group",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "large",
+    "visual": "group",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "line",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "line",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "line",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "group",
+    "suffix": "a",
+    "overflow": false,
+    "status": "That’s right. 1 and 2/8 = 10/8.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "group",
+    "suffix": "c",
+    "overflow": false,
+    "status": "That’s right. 2 = 8/4.",
+    "focus": "status"
+  },
+  {
+    "size": "desktop",
+    "visual": "group",
+    "suffix": "e",
+    "overflow": false,
+    "status": "That’s right. 2 and 2/3 = 8/3.",
+    "focus": "status"
+  }
+]
