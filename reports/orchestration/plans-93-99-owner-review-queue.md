@@ -1,4 +1,4 @@
-# FractionFlow Plans 93–99 owner review queue
+# FractionFlow owner review queue
 
 The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue for design adoption and rendered review. Record production release as a separate decision.
 
@@ -8,7 +8,7 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | 94 · Fraction and finite decimal conversion | Owner adopted the recommended first slice. Plan 101 carries it into implementation. |
 | 95 · Mixed and improper form construction | Owner adopted construction with multi-whole and exact-whole cases. Plan 102 carries it into implementation. |
 | 96 · Fraction estimation and reasonableness | Owner adopted standalone symbolic prediction and optional text Help. Plan 103 carries it into implementation. |
-| 97 · Strategic fraction simplification | Delivered. Owner design adoption pending. |
+| 97 · Strategic fraction simplification | Owner approved a bounded route-choice investigation. Keep it queued behind the current rendered review goal. |
 | 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
 | 99 · Introductory fraction division | Delivered. Owner design adoption pending. |
 
@@ -24,7 +24,23 @@ Plans 93, 94 and 96 passed preflight and started in parallel with Terra-medium i
 
 Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-5` at medium effort after allowing access to the existing provider sign-in. Antigravity CLI 1.5.10 listed `gemini-4-hydrogen-medium` with the same local access. Both checks used zero learner or design material. Matched critique results will be recorded per design.
 
-## Ready for design adoption
+## Ready for rendered review
+
+Use the live local FractionFlow app on port 5199. Each link starts at the first fixed review problem, and **Next problem** opens the next example for that review route. The build is pinned at `639cc33619dee51e41c5c0e10bf18264c2cc9e12`. Review routes are available only on the dev server. Admission to the live chooser, scheduler and practice record remains gated.
+
+| Item | What to try | Owner decision |
+| --- | --- | --- |
+| 100 · Multiply a fraction by a whole number | [Choose an answer form](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product) and [type one answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product-text). Try three quarter-meter lengths, then keep going to whole and mixed-number results. | Which entry control should we keep for this episode? Does the result representation support the reasoning? |
+| 100 · Find a fraction of a set | [Take three fifths of 15 counters](http://127.0.0.1:5199/FractionFlow/?review-wave=100-set). Try Help after a mistake, then inspect how the counters are grouped after a correct Check. | Does the episode leave the group/count decision with the learner and explain the result clearly? |
+| 101 · Convert decimals and fractions | [Fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df). Try a wrong count with the right unit and check the optional Help. The learner supplies both fraction fields. | Is the response and retry clear in both directions? The approved entry format prompts for a leading zero if the learner enters `.3`. |
+| 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line). Try `1 2/8`, then advance for `2 1/4` and the whole number `2`. Both pictures appear only after correct Check. | Which explanation fits this construction task? Orchestration recommends grouped bars and keeping the line available for comparison during review. |
+| 103 · Compare a sum with 1 | [Predict a fraction sum](http://127.0.0.1:5199/FractionFlow/?review-wave=103-benchmark). Choose a relation for `7/8 + 2/9`, open Help on a retry, and then check a correct choice. Try Next for other relations. | Does the cue make the benchmark reasoning accessible while leaving the relation to the learner? |
+
+[Live Chrome captures](review-wave-evidence/live/) · [Independent verification](plans-100-103-rendered-review-goal.md#independent-rendered-verification) · [Integration report](review-wave-integration-progress.md) · [Plan 100 paired critique](plan-100-rendered-critique.md) · [Plans 101–103 paired critiques](plans-101-103-rendered-critiques.md)
+
+Independent browser checks exercise the first-slice problems at representative sizes. Screen-reader behavior and learner experience would require their own observations. Catalog expansion, public exposure, practice scheduling, history and release require later decisions.
+
+## Design review and decision record
 
 ### Plan 93 — Fraction by whole number multiplication
 
@@ -52,9 +68,10 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ### Plan 97 — Strategic fraction simplification
 
-- **Owner decision.** Decide whether choosing to keep or change a starting form earns an extra action in a bounded addition variant. If testing the branch, preserve both valid routes and use a short post-answer comparison only where the routes are meaningfully different.
+- **Design question.** Does choosing to keep or change a starting form earn an extra action in a bounded addition variant? Preserve both valid routes and use a short post-answer comparison only where the routes are meaningfully different.
 - **Learner journey.** For `1/4 + 8/12`, keep the given forms or change one to an equivalent fraction, then choose common units and add. The app asks only for the renames the chosen route needs. Compare the case with `6/8 + 1/4`, which takes one change either way.
 - **Evidence and limits.** At `877a179`, exact checks passed for six cases. Both critics found that help favored reduction and that prompts needed to reflect the current forms. The revised design preserves expansion and reduction and describes zero, one or two renames. The additional action, replay mechanism and actual layout need validation before broader adoption or release. [Revised sequence](../development/plan-97-strategic-fraction-simplification-design/task-design.md) · [Critiques and disposition](../development/plan-97-strategic-fraction-simplification-design/progress.md)
+- **Owner decision.** On November 22 in FF Owner Review, the owner approved investigating the route-choice activity. Test whether offering learners a choice between keeping and changing the fractions earns the extra step. Both routes remain valid, and comparison after success remains optional. Queue the investigation for later dispatch.
 
 ### Plan 98 — Fraction missing quantities
 
