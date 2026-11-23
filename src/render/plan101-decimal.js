@@ -3,7 +3,7 @@ import { stackFractions } from './review-fractions.js';
 export function mountPlan101(root, identity, onNext = () => {}) {
   let state = createPlan101(identity);
   const task = resolvePlan101(identity);
-  function send(intent) { state = applyPlan101(state,intent); render(); stackFractions(root); const label = intent.type === 'help' ? (state.help ? 'Close help' : 'Help') : intent.type === 'linear' ? (state.linear ? 'Show grid' : 'Show text only') : null; if (label) [...root.querySelectorAll('button')].find(b => b.textContent === label)?.focus(); }
+  function send(intent) { state = applyPlan101(state,intent); render(); stackFractions(root); const label = intent.type === 'help' ? (state.help ? 'Close help' : 'Help') : intent.type === 'linear' ? (state.linear ? 'Show grid' : 'Show text only') : intent.type==='check' && state.result?.status!=='correct'?'Check':null; if (label) [...root.querySelectorAll('button')].find(b => b.textContent === label)?.focus(); }
   function button(label, action) { const b=document.createElement('button'); b.type='button'; b.textContent=label; b.addEventListener('click',action); return b; }
   function render() {
     root.replaceChildren();
@@ -15,8 +15,14 @@ export function mountPlan101(root, identity, onNext = () => {}) {
     }
     const form=document.createElement('form'); form.addEventListener('submit',e=>{e.preventDefault();send({type:'check'});});
     const fields=task.direction === 'fraction-to-decimal' ? [['decimal','Decimal']] : [['numerator','Numerator'],['denominator','Denominator']];
-    for (const [field,label] of fields) { const wrapper=document.createElement('label'); wrapper.textContent=label; const input=document.createElement('input'); input.type='text'; input.maxLength=128; input.inputMode=field === 'decimal' ? 'decimal' : 'numeric'; input.value=state.draft[field]; input.disabled=state.result?.status === 'correct'; input.addEventListener('input',()=>{ state=applyPlan101(state,{type:'edit',field,value:input.value}); const status=root.querySelector('[role=status]'); if(status) status.textContent=''; }); wrapper.append(input); form.append(wrapper); }
+    const fieldHost=document.createElement('div'); if(task.direction==='decimal-to-fraction') fieldHost.className='p101-fraction-entry';
+    for (const [field,label] of fields) { const wrapper=document.createElement('label'); wrapper.textContent=label; const input=document.createElement('input'); input.type='text'; input.maxLength=128; input.inputMode=field === 'decimal' ? 'decimal' : 'numeric'; input.value=state.draft[field]; input.disabled=state.result?.status === 'correct'; input.addEventListener('input',()=>{ state=applyPlan101(state,{type:'edit',field,value:input.value}); const status=root.querySelector('[role=status]'); if(status) status.textContent=''; }); wrapper.append(input); fieldHost.append(wrapper); } form.append(fieldHost);
     const check=document.createElement('button'); check.textContent='Check'; check.disabled=state.result?.status === 'correct'; form.append(check); root.append(form);
+    const status=document.createElement('p'); status.setAttribute('role','status'); const result=state.result;
+    if(result?.status === 'incomplete') status.textContent=task.direction==='fraction-to-decimal' && /^\.\d+$/.test(state.draft.decimal.trim()) ? 'Put a 0 before the decimal point.' : 'Finish entering your answer.';
+    if(result?.status === 'malformed') status.textContent=task.direction === 'fraction-to-decimal' ? 'Enter a decimal with digits on both sides of the dot.' : 'Use whole numbers. The denominator must be greater than zero.';
+    if(result?.status === 'unequal') status.textContent='Not quite. Try again.';
+    root.append(status);
     root.append(button(state.help?'Close help':'Help',()=>send({type:'help'})));
     if (state.help) {
       const section=document.createElement('section'); section.setAttribute('aria-label','Help');
@@ -27,12 +33,6 @@ export function mountPlan101(root, identity, onNext = () => {}) {
       if(!state.linear) { const grid=document.createElement('div'); grid.className=`p101-grid p101-grid-${places}`; grid.setAttribute('role','img'); grid.setAttribute('aria-label',`One whole divided into ${places} equal unshaded parts.`); for(let i=0;i<places;i++){const cell=document.createElement('span'); grid.append(cell);} section.append(grid); }
       root.append(section);
     }
-    const status=document.createElement('p'); status.setAttribute('role','status'); const result=state.result;
-    if(result?.status === 'incomplete') status.textContent='Finish entering your answer.';
-    if(result?.status === 'malformed') status.textContent=task.direction === 'fraction-to-decimal' ? 'Enter a decimal with digits on both sides of the dot.' : 'Use whole numbers. The denominator must be greater than zero.';
-    if(result?.status === 'unequal') status.textContent='Not quite. Try again.';
-    if(result?.status === 'correct') status.textContent=`That's right. ${task.direction === 'fraction-to-decimal' ? `${task.source.numerator}/${task.source.denominator} = ${result.submitted}` : `${task.source.decimal} = ${result.submitted}`}`;
-    root.append(status); if(result?.status === 'correct') root.append(button('Next problem',onNext));
   }
   render(); stackFractions(root); return {getState:()=>state};
 }

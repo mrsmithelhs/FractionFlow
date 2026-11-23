@@ -1,7 +1,7 @@
 import {createPlan102,applyPlan102,projectPlan102} from '../interaction/plan102-construct-improper.js';
 import {stackFractions} from './review-fractions.js';
 export function mountPlan102(root,identity,onNext=()=>{}, options={}){
- const content=document.createElement('div');const post=document.createElement('div');const status=document.createElement('p');status.setAttribute('role','status');status.tabIndex=-1;root.replaceChildren(content,status,post);
+ const content=document.createElement('div');const post=document.createElement('div');const status=document.createElement('p');status.setAttribute('role','status');status.tabIndex=-1;root.replaceChildren(content,post);
  let state=createPlan102(identity); const scene=projectPlan102(state), s=scene.source, d=scene.denominator;
  const source=s.kind==='whole'?`${s.whole}`:`${s.whole} and ${s.remainder}/${d}`;
  const {total,groups:pieceGroups}=scene;
@@ -15,12 +15,13 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
   const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;input.disabled=state.result?.status==='correct';input.oninput=()=>{state=applyPlan102(state,{type:'edit',value:input.value});root.querySelector('[role=status]').textContent='';};
   const denominator=document.createElement('span');denominator.className='p102-denominator';denominator.setAttribute('aria-hidden','true');denominator.textContent=d;fraction.append(label,input,denominator);form.append(fraction);
   const check=document.createElement('button');check.textContent='Check';check.disabled=state.result?.status==='correct';form.append(check);content.append(form);
-  const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.dataset.help='';content.append(help);
+  content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.dataset.help='';content.append(help);
   if(state.help){const p=document.createElement('p');p.textContent=`One whole has ${d} equal ${scene.unit}.`;content.append(p);}}
   status.textContent=({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:'Not quite. Try again.',correct:"That's right."})[state.result?.status]||'';
   if(state.result?.status==='correct'){
+   content.append(status);
    const section=document.createElement('section');const groups=pieceGroups.map(n=>`${n}/${d}`);
-   const explanation=document.createElement('p');explanation.textContent=`${source} = ${groups.join(' + ')} = ${total}/${d}.`;section.append(explanation);
+   const explanation=document.createElement('p'); const spoken=s.kind==='whole'?source:`${s.whole} and ${s.remainder} over ${d}`; explanation.setAttribute('aria-label',`${spoken} equals ${groups.map(g=>g.replace('/',' over ')).join(' plus ')} equals ${total} over ${d}.`); explanation.textContent=`${s.kind==='whole'?source:`${s.whole} ${s.remainder}/${d}`} = ${groups.join(' + ')} = ${total}/${d}.`;section.append(explanation);
    const view=button(state.linear?'Show picture':'Show text only',()=>send({type:'linear'}));view.dataset.view='';section.append(view);
    if(!state.linear){if(options.visual==='line'){
     const wrap=document.createElement('div');wrap.className='p102-line';wrap.setAttribute('role','img');wrap.setAttribute('aria-label',`Number line from 0 to 3 in ${scene.unit}. ${source} and ${total}/${d} name the same point.`);

@@ -5,7 +5,8 @@ await mkdir(out,{recursive:true});
 let browser;
 try {
   browser=await chromium.launch({headless:true,executablePath:process.env.PLAN101_CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--no-proxy-server']});
-  for (const route of ['100-product','100-product-text','100-set','101-fd','101-df','102-group','102-line','103-benchmark']) for(const [width,scale] of [[360,1],[360,2],[1280,1]]) {
+  const routes=process.env.REVIEW_ROUTES?.split(',') || ['100-product','100-product-text','100-set','101-fd','101-df','102-group','102-line','103-benchmark'];
+  for (const route of routes) for(const [width,scale] of [[360,1],[360,2],[1280,1]]) {
     const page=await browser.newPage({viewport:{width,height:width===360?740:800}}); const errors=[]; page.on('pageerror',e=>errors.push(e.message));
     await page.route('http://review.test/**',async request=>{
       const path=new URL(request.request().url()).pathname;
@@ -43,10 +44,12 @@ try {
     const fit=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth}));
     if(fit.scroll>fit.client || errors.length) throw Error(`${route} ${scale}: ${JSON.stringify({fit,errors})}`);
     await page.getByRole('button',{name:/Next/}).click();
-    if(width===360 && scale===1 && (route.startsWith('102-') || route==='103-benchmark')) {
-      await page.goto(`http://review.test/?review-wave=${route}`); await page.getByRole('heading',{level:1}).waitFor();
+    if(width===360 && (route.startsWith('101-') || route.startsWith('102-') || route==='103-benchmark')) {
+      await page.goto(`http://review.test/?review-wave=${route}`); if(scale===2) await page.addStyleTag({content:'html{font-size:200%}'}); await page.getByRole('heading',{level:1}).waitFor();
       async function tabTo(locator) { for(let i=0;i<20;i++) {if(await locator.evaluate(e=>e===document.activeElement)) return; await page.keyboard.press('Tab');} throw Error(`Keyboard target unreachable: ${route}`); }
-      if(route.startsWith('102-')) {const input=page.getByRole('textbox'); await tabTo(input); await page.keyboard.type('9'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); await tabTo(input); await page.keyboard.press('Control+A'); await page.keyboard.type('10');}
+      if(route==='101-fd') {const input=page.getByLabel('Decimal',{exact:true}); await tabTo(input); await page.keyboard.type('.3'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); if(!(await page.getByRole('status').innerText()).includes('Put a 0')) throw Error('Missing leading zero cue'); await tabTo(input); await page.keyboard.press('Control+A'); await page.keyboard.type('0.1'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); await tabTo(input); await page.keyboard.press('Control+A'); await page.keyboard.type('0.3');}
+      else if(route==='101-df') {const n=page.getByLabel('Numerator'),d=page.getByLabel('Denominator'); await tabTo(n); await page.keyboard.type('1'); await tabTo(d); await page.keyboard.type('10'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); await tabTo(n); await page.keyboard.press('Control+A'); await page.keyboard.type('3');}
+      else if(route.startsWith('102-')) {const input=page.getByRole('textbox'); await tabTo(input); await page.keyboard.type('9'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); await tabTo(input); await page.keyboard.press('Control+A'); await page.keyboard.type('10');}
       else {await tabTo(page.getByLabel('Less than 1')); await page.keyboard.press('Space'); await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter'); await tabTo(page.getByLabel('Less than 1')); await page.keyboard.press('ArrowDown'); await page.keyboard.press('ArrowDown');}
       await tabTo(page.getByRole('button',{name:'Check',exact:true})); await page.keyboard.press('Enter');
       if(!/right/i.test(await page.locator('main').innerText())) throw Error(`Keyboard retry failed: ${route}`);
