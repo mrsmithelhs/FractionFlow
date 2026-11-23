@@ -14,4 +14,5 @@ export function applyPlan102(state,intent){
 export function recordPlan102(state){return {schema:'fractionflow.plan102-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))};}
 export function replayPlan102(record){if(!record || Object.keys(record).sort().join(',')!=='identity,intents,schema' || record.schema!=='fractionflow.plan102-replay/v1' || !Array.isArray(record.intents)) throw new TypeError('Invalid replay');return record.intents.reduce(applyPlan102,createPlan102(record.identity));}
 
-export function projectPlan102(state){return describePlan102(resolvePlan102(state.identity));}
+const units={2:'halves',3:'thirds',4:'fourths',5:'fifths',6:'sixths',7:'sevenths',8:'eighths'};
+export function projectPlan102(state){const task=resolvePlan102(state.identity);return {source:task.source,denominator:task.denominator,unit:units[task.denominator],...describePlan102(task)};}
