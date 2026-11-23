@@ -1,5 +1,10 @@
 import { resolvePlan82Context, validatePlan82Context } from '../content/plan82-mixed-subtraction-task.js';
 import { resolvePlan84Context, validatePlan84Context } from '../content/plan84-mixed-improper-task.js';
+import { resolvePlan100 } from '../content/plan100-products.js';
+import { createPlan100Episode, updatePlan100Episode } from './plan100-products.js';
+import { createPlan101, applyPlan101 } from './plan101-decimal-episode.js';
+import { createPlan102, applyPlan102 } from './plan102-construct-improper.js';
+import { createPlan103, applyPlan103 } from './plan103-benchmark-episode.js';
 import { PLAN84_ID } from './plan84-mixed-improper-episode.js';
 import { PLAN82_ID } from './plan82-mixed-subtraction-episode.js';
 import { resolvePlan78Context, validatePlan78Context } from '../content/plan78-mixed-subtraction-task.js';
@@ -498,6 +503,29 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if (state?.record && ['product','set'].includes(state.kind) && Array.isArray(state.intents)) {
+    const pinned=resolvePlan100(state.kind,state.record.itemId);
+    if(state.record.itemRevision!==pinned.itemRevision) throw new TypeError('Unknown Plan 100 revision');
+    const envelope={schemaVersion:'fractionflow.episode-replay/v21',kind:state.kind,identity:{itemId:pinned.itemId,itemRevision:pinned.itemRevision},learnerIntents:state.intents};
+    // Replaying also validates the identity and every action before recording it.
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 100 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
+  if (state?.identity?.definition && Array.isArray(state.intents)) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v23',identity:state.identity,learnerIntents:state.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 102 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
+  if (state?.identity?.id && state?.identity?.schemaVersion === 1 && Array.isArray(state.intents)) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v24',identity:state.identity,learnerIntents:state.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 103 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
+  if (state?.identity && state?.draft && Array.isArray(state.intents)) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v22',identity:state.identity,learnerIntents:state.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 101 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
   if (!state || state.schemaVersion !== 'fractionflow.episode-state/v1') {
     throw new TypeError('state must be a Plan 05 episode state');
   }
@@ -601,6 +629,24 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v21') {
+    assertExactKeys(envelope,['schemaVersion','kind','identity','learnerIntents'],'replay v21');
+    assertExactKeys(envelope.identity,['itemId','itemRevision'],'replay v21 identity');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 100 intents');
+    const record=resolvePlan100(envelope.kind,envelope.identity.itemId);
+    if(record.itemRevision!==envelope.identity.itemRevision) throw new TypeError('Unknown Plan 100 revision');
+    return envelope.learnerIntents.reduce(updatePlan100Episode,createPlan100Episode(envelope.kind,record));
+  }
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v22') {
+    assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v22');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 101 intents');
+    return envelope.learnerIntents.reduce(applyPlan101,createPlan101(envelope.identity));
+  }
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v23' || envelope.schemaVersion === 'fractionflow.episode-replay/v24') {
+    assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'review replay');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid review intents');
+    return envelope.schemaVersion.endsWith('/v23') ? envelope.learnerIntents.reduce(applyPlan102,createPlan102(envelope.identity)) : envelope.learnerIntents.reduce(applyPlan103,createPlan103(envelope.identity));
+  }
   if (envelope.schemaVersion === REPLAY_V20_SCHEMA_VERSION) {
     assertExactKeys(envelope,['schemaVersion','contentIdentity','episodeDefinition','support','activeCondition','learnerIntents','taskContext'],'replay v20');
     assertExactKeys(envelope.episodeDefinition,['id','revision'],'replay v20 definition');

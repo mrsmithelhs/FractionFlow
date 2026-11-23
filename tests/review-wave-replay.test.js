@@ -1,0 +1,40 @@
+import { describe, it, expect } from 'vitest';
+import { resolvePlan100 } from '../src/content/plan100-products.js';
+import { createPlan100Episode, updatePlan100Episode } from '../src/interaction/plan100-products.js';
+import { createPlan101, applyPlan101 } from '../src/interaction/plan101-decimal-episode.js';
+import { createReplayEnvelope, replayEpisode } from '../src/interaction/replay.js';
+import { PLAN102_RECORDS, identityPlan102 } from '../src/content/plan102-construct-improper.js';
+import { createPlan102, applyPlan102 } from '../src/interaction/plan102-construct-improper.js';
+import { createPlan103, applyPlan103 } from '../src/interaction/plan103-benchmark-episode.js';
+
+describe('review wave shared replay',()=>{
+  it('reconstructs Plan 100 draft, retry, help and accepted state from pinned identity',()=>{
+    let state=createPlan100Episode('product',resolvePlan100('product','product-01'));
+    for(const action of [{type:'form',form:'fraction'},{type:'edit',name:'numerator',value:'2'},{type:'edit',name:'denominator',value:'4'},{type:'check'},{type:'help'},{type:'edit',name:'numerator',value:'3'},{type:'check'}]) state=updatePlan100Episode(state,action);
+    const envelope=createReplayEnvelope(state); expect(replayEpisode(JSON.parse(JSON.stringify(envelope)))).toEqual(state);
+    expect(()=>replayEpisode({...envelope,identity:{...envelope.identity,itemRevision:'unknown'}})).toThrow();
+    expect(()=>replayEpisode({...envelope,learnerIntents:[{type:'edit',name:'evil',value:'1'}]})).toThrow();
+    expect(()=>createReplayEnvelope({...state,feedback:'fake'})).toThrow();
+  });
+  it('reconstructs Plan 101 and rejects unknown revision and intents',()=>{
+    let state=createPlan101({itemId:'p101-1-df',revision:'1'});
+    for(const action of [{type:'edit',field:'numerator',value:'1'},{type:'edit',field:'denominator',value:'10'},{type:'check'},{type:'help'},{type:'edit',field:'numerator',value:'3'},{type:'check'}]) state=applyPlan101(state,action);
+    const envelope=createReplayEnvelope(state); expect(replayEpisode(JSON.parse(JSON.stringify(envelope)))).toEqual(state);
+    expect(()=>replayEpisode({...envelope,identity:{...envelope.identity,revision:'2'}})).toThrow();
+    expect(()=>replayEpisode({...envelope,learnerIntents:[{type:'unknown'}]})).toThrow();
+  });
+  it('reconstructs Plan 102 and fails closed for altered identity',()=>{
+    let state=createPlan102(identityPlan102(PLAN102_RECORDS[0]));
+    for(const action of [{type:'edit',value:'9'},{type:'check'},{type:'help'},{type:'edit',value:'10'},{type:'check'}]) state=applyPlan102(state,action);
+    const envelope=createReplayEnvelope(state); expect(replayEpisode(JSON.parse(JSON.stringify(envelope)))).toEqual(state);
+    expect(()=>replayEpisode({...envelope,identity:{...envelope.identity,revision:'2'}})).toThrow();
+    expect(()=>replayEpisode({...envelope,learnerIntents:[{type:'edit',value:1}]})).toThrow();
+  });
+  it('reconstructs Plan 103 and fails closed for altered identity',()=>{
+    let state=createPlan103({id:'p103-1',schemaVersion:1});
+    for(const action of [{type:'select',value:'less'},{type:'check'},{type:'help'},{type:'select',value:'greater'},{type:'check'}]) state=applyPlan103(state,action);
+    const envelope=createReplayEnvelope(state); expect(replayEpisode(JSON.parse(JSON.stringify(envelope)))).toEqual(state);
+    expect(()=>replayEpisode({...envelope,identity:{...envelope.identity,schemaVersion:2}})).toThrow();
+    expect(()=>replayEpisode({...envelope,learnerIntents:[{type:'select',value:'other'}]})).toThrow();
+  });
+});

@@ -17,6 +17,46 @@
   font-family: var(--ff-font-family);
 }
 
+.review-wave { max-width: 52rem; }
+.review-wave-header { font-weight: 700; margin-bottom: 2rem; }
+.review-wave-episode { min-width: 0; }
+.review-wave h1 { font-size: 1.5rem; }
+.review-wave button, .review-wave input, .review-wave select { font: inherit; box-sizing: border-box; min-height: 44px; }
+.review-wave button { padding: .5rem 1rem; margin: .4rem .4rem .4rem 0; border: 1px solid var(--app-border); border-radius: .5rem; background: var(--app-accent-soft); color: var(--app-ink); }
+.review-wave button.control-btn:hover { background: var(--app-accent); color: #fff; }
+.review-wave button, .review-wave label, .review-wave h1 { max-width: 100%; overflow-wrap: anywhere; }
+.review-wave label { display: inline-flex; flex-direction: column; margin: .5rem .75rem .5rem 0; }
+.review-wave input { width: 7rem; max-width: 100%; padding: .5rem; }
+.review-wave .fields { display: flex; flex-wrap: wrap; }
+.review-wave :focus-visible { outline: 3px solid var(--app-accent); outline-offset: 3px; }
+.review-wave .reference { display: flex; width: min(100%, 24rem); height: 2.5rem; border: 2px solid var(--app-ink); box-sizing: border-box; }
+.review-wave .part { flex: 1; border-right: 1px solid var(--app-ink); }
+.review-wave .part:last-child { border: 0; }
+.review-wave .filled, .review-wave .shade { background: #82b6a4; }
+.review-wave .groups { display: flex; flex-wrap: wrap; gap: .5rem; }
+.review-wave .group { border: 1px dashed var(--app-muted); padding: .4rem; }
+.review-wave .group.selected { border: 3px solid #256344; }
+.review-wave .group span:first-child { display: block; }
+.review-wave .counter { margin: .15rem; }
+.review-wave .p101-grid { display: grid; grid-template-columns: repeat(10,1fr); width: min(100%,15rem); aspect-ratio: 1; margin: 1rem 0; border: 1px solid var(--app-muted); }
+.review-wave .p101-grid-10 { aspect-ratio: 10/1; }
+.review-wave .p101-grid span { border: .5px solid var(--app-border); }
+.review-wave .p102-source { font-size: 1.8rem; font-weight: 600; display: flex; align-items: center; gap: .2em; }
+.review-wave .p102-source-stack { display: inline-flex; flex-direction: column; text-align: center; font-size: .7em; line-height: 1.1; }
+.review-wave .p102-source-stack span:first-child { border-bottom: 2px solid; padding: 0 .2em; }
+.review-wave .p102-fraction { display: inline-flex; vertical-align: middle; flex-direction: column; align-items: center; width: 5rem; margin-right: 1rem; }
+.review-wave .p102-fraction input { width: 100%; text-align: center; }
+.review-wave .p102-denominator { width: 100%; border-top: 2px solid; text-align: center; font-size: 1.25rem; }
+.review-wave .p102-groups { display: flex; flex-wrap: wrap; gap: .5rem; }
+.review-wave .p102-bar { display: flex; width: min(100%,12rem); height: 2rem; border: 1px solid var(--app-muted); }
+.review-wave .p102-bar span { flex: 1; border-right: 1px solid var(--app-muted); }
+.review-wave .p102-bar .filled { background: #82b6a4; }
+.review-wave .p102-line svg { width: 100%; max-width: 32rem; height: auto; }
+.review-wave .p103-choice { display: flex; flex-direction: row; align-items: center; gap: .6rem; min-height: 2.75rem; }
+.review-wave fieldset:has(.p103-choice) { border: 0; padding: 0; margin: 1rem 0; }
+.review-wave .p103-choice input { width: 1.25rem; height: 1.25rem; min-height: 0; }
+.review-wave .p103-expression { font-size: 1.4rem; font-weight: 600; }
+
 /* Keep the working width stable when the entry and episode differ in height. */
 html {
   overflow-y: scroll;

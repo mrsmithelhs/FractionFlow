@@ -1,11 +1,12 @@
 import {createPlan102,applyPlan102,projectPlan102} from '../interaction/plan102-construct-improper.js';
+import {stackFractions} from './review-fractions.js';
 export function mountPlan102(root,identity,onNext=()=>{}, options={}){
  const content=document.createElement('div');const post=document.createElement('div');const status=document.createElement('p');status.setAttribute('role','status');status.tabIndex=-1;root.replaceChildren(content,status,post);
  let state=createPlan102(identity); const scene=projectPlan102(state), s=scene.source, d=scene.denominator;
  const source=s.kind==='whole'?`${s.whole}`:`${s.whole} and ${s.remainder}/${d}`;
  const {total,groups:pieceGroups}=scene;
  function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;return b;}
- function send(intent){state=applyPlan102(state,intent);render(); if(intent.type==='check') root.querySelector('[role=status]')?.focus(); else if(intent.type==='help') root.querySelector('[data-help]')?.focus(); else if(intent.type==='linear') root.querySelector('[data-view]')?.focus();}
+ function send(intent){state=applyPlan102(state,intent);render();stackFractions(root); if(intent.type==='check') root.querySelector('[role=status]')?.focus(); else if(intent.type==='help') root.querySelector('[data-help]')?.focus(); else if(intent.type==='linear') root.querySelector('[data-view]')?.focus();}
  function render(){
   content.replaceChildren();post.replaceChildren();const h=document.createElement('h1');h.textContent=`Write a fraction in ${scene.unit} that names the same amount.`;content.append(h);
   const prompt=document.createElement('p');prompt.className='p102-source';prompt.setAttribute('aria-label',source);if(s.kind==='whole') prompt.textContent=source;else {const whole=document.createElement('span');whole.textContent=s.whole;const stack=document.createElement('span');stack.className='p102-source-stack';stack.setAttribute('aria-hidden','true');const num=document.createElement('span');num.textContent=s.remainder;const den=document.createElement('span');den.textContent=d;stack.append(num,den);prompt.append(whole,stack);}content.append(prompt);
@@ -32,5 +33,5 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
    post.append(section);post.append(button('Next problem',onNext));
   }
  }
- render();return {getState:()=>state};
+ render();stackFractions(root);return {getState:()=>state};
 }
