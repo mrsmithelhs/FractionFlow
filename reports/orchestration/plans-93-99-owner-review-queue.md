@@ -9,8 +9,8 @@ The wave started from `56ac560c5183d19e9687dae020cfed58bb962269`. Use this queue
 | 95 · Mixed and improper form construction | Owner adopted construction with multi-whole and exact-whole cases. Plan 102 carries it into implementation. |
 | 96 · Fraction estimation and reasonableness | Owner adopted standalone symbolic prediction and optional text Help. Plan 103 carries it into implementation. |
 | 97 · Strategic fraction simplification | Owner approved a bounded route-choice investigation. Keep it queued behind the current rendered review goal. |
-| 98 · Fraction missing quantities | Delivered. Owner design adoption pending. |
-| 99 · Introductory fraction division | Delivered. Owner design adoption pending. |
+| 98 · Fraction missing quantities | Owner adopted the symbolic first slice. Implementation remains queued. |
+| 99 · Introductory fraction division | Owner adopted both variants in one family, introduced separately. Implementation remains queued. |
 
 For each review item, record the packet and exact commit, the preview or design artifact, a short learner journey, the mathematical decision, the evidence limits, and the decision the owner is being asked to make. Add the reviewer's disposition and the owner's decision when available. If a revision replaces an item, link the replacement and identify the previous item as superseded.
 
@@ -26,11 +26,11 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ## Ready for rendered review
 
-Use the live local FractionFlow app on port 5199. Each link starts at the first fixed review problem, and **Next problem** opens the next example for that review route. The build is pinned at `639cc33619dee51e41c5c0e10bf18264c2cc9e12`. Review routes are available only on the dev server. Admission to the live chooser, scheduler and practice record remains gated.
+Use the live local FractionFlow app on port 5199. Each link starts at the first fixed review problem, and **Next problem** opens the next example for that review route. The current review build is pinned at `94bd8f7a1bf5229152135df10fb6f4f37e0f60e9`, which includes the Plan 100 product revision. Review routes are available only on the dev server. Admission to the live chooser, scheduler and practice record remains gated.
 
 | Item | What to try | Owner decision |
 | --- | --- | --- |
-| 100 · Multiply a fraction by a whole number | [Choose an answer form](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product) and [type one answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product-text). Try three quarter-meter lengths, then keep going to whole and mixed-number results. | Which entry control should we keep for this episode? Does the result representation support the reasoning? |
+| 100 · Multiply a fraction by a whole number | [Try the single structured answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product). Check `0` wholes with `3/4`, then try later whole and mixed results. | Does the revised entry make the relationship between the three fields clear? |
 | 100 · Find a fraction of a set | [Take three fifths of 15 counters](http://127.0.0.1:5199/FractionFlow/?review-wave=100-set). Try Help after a mistake, then inspect how the counters are grouped after a correct Check. | Does the episode leave the group/count decision with the learner and explain the result clearly? |
 | 101 · Convert decimals and fractions | [Fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df). Try a wrong count with the right unit and check the optional Help. The learner supplies both fraction fields. | Is the response and retry clear in both directions? The approved entry format prompts for a leading zero if the learner enters `.3`. |
 | 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line). Try `1 2/8`, then advance for `2 1/4` and the whole number `2`. Both pictures appear only after correct Check. | Which explanation fits this construction task? Orchestration recommends grouped bars and keeping the line available for comparison during review. |
@@ -39,6 +39,12 @@ Use the live local FractionFlow app on port 5199. Each link starts at the first 
 [Live Chrome captures](review-wave-evidence/live/) · [Independent verification](plans-100-103-rendered-review-goal.md#independent-rendered-verification) · [Integration report](review-wave-integration-progress.md) · [Plan 100 paired critique](plan-100-rendered-critique.md) · [Plans 101–103 paired critiques](plans-101-103-rendered-critiques.md)
 
 Independent browser checks exercise the first-slice problems at representative sizes. Screen-reader behavior and learner experience would require their own observations. Catalog expansion, public exposure, practice scheduling, history and release require later decisions.
+
+### Plan 100 product re-review
+
+The owner chose one mixed-number layout and reported that the earlier form selector rejected `0` wholes and `3/4`. The revised product has the whole field at left starting at `0` and the two fraction fields stacked at right. It accepts equivalent mixed and improper entries. For a whole-number answer, enter the whole and leave both fraction fields blank. The inputs open a numeric keypad when supported and validate integer digits directly, so malformed characters can be rejected without a browser converting them to blank fields. The earlier answer-control comparison is superseded.
+
+All six current product items passed an independent live Chrome run at 360px at normal and 200% text. The focused tests passed, including historical v21 and new v25 replay. [Initial screen](../development/plan-100-fraction-products-and-fractions-of-sets/structured-evidence/360-1-initial.png) · [Enlarged text](../development/plan-100-fraction-products-and-fractions-of-sets/structured-evidence/360-2-initial.png) · [Correct Check](../development/plan-100-fraction-products-and-fractions-of-sets/structured-evidence/360-1-success.png) · [Progress report](../development/plan-100-fraction-products-and-fractions-of-sets/progress.md)
 
 ## Design review and decision record
 
@@ -75,12 +81,12 @@ Independent browser checks exercise the first-slice problems at representative s
 
 ### Plan 98 — Fraction missing quantities
 
-- **Owner decision.** Adopt a short symbolic response for missing-part and missing-start problems. Use a missing-subtrahend contrast to challenge the shortcut of reversing the displayed operation. Keep the matched story and equation-choice alternatives for a later comparison.
+- **Owner decision.** On November 23 in FF Owner Review, the owner adopted the symbolic missing-fraction activity as recommended at `877a1793dcf07a75b61ce148b6579e5d6c12e6bb`. The first slice includes missing-part and missing-start problems, a missing-subtrahend contrast, and standalone zero entry. Keep the matched story and equation-choice alternatives for a later comparison. Implementation, rendered acceptance, and production authorization remain separate checkpoints.
 - **Learner journey.** Fill the blank in `□ + 1/4 = 5/6` and Check. Help can suggest a common unit without giving it. A correct response fills the equation with the learner’s equivalent fraction and offers Next. The proposed zero boundary accepts a standalone zero and distinguishes it from incomplete or invalid fraction syntax.
 - **Evidence and limits.** At `877a179`, eight exact checks passed with forward substitution, equivalence, wrong values, and boundary cases. The critics found repeated help and unclear zero entry. The revised help and added diagnostic can be checked in the required rendered critique. Fit, typing, and the value of the contextual alternative remain open. [Revised sequence](../development/plan-98-fraction-missing-quantities-design/task-design.md) · [Critiques](../development/plan-98-fraction-missing-quantities-design/critic-disposition.md)
 
 ### Plan 99 — Introductory fraction division
 
-- **Owner decision.** Adopt equal sharing and counting groups as two variants of one family, introduce them separately, and include shares above one in the proposed first batch. Use fraction fields for share size and a whole-number count for measuring. Keep unit fraction divided by a whole as a comparison case outside initial membership.
+- **Owner decision.** On November 23 in FF Owner Review, the owner adopted both variants at `6a6339436a9bf7fc150f23283211bf3c35df0a0a3`. Introduce equal sharing and counting groups separately within one division family and include shares above one in the first batch. Use fraction fields for share size and a whole-number count for counting groups. Keep unit fraction divided by a whole for a later comparison. Implementation, rendered acceptance, and production authorization remain separate checkpoints.
 - **Learner journey.** Share 3 meters among 4 people and enter a share in meters per person, or count how many quarter-meter lengths fit in 3 meters. The revised sharing task reveals the equation after a correct Check. Optional Help uses a whole-meter benchmark or asks about one meter first. The accepted visual shows equal shares or counts groups at a consistent scale, then offers Next.
 - **Evidence and limits.** At `6a63394`, both design critics flagged operand and pattern shortcuts. Twelve exact cases passed. The proposed wider domain gives 42 sharing and 32 measuring operand pairs before fit and curation. Hydrogen attempted a directory listing in its temporary folder and the policy denied it. The captured Sonnet critique and success result are available, with an incomplete event count due to output truncation. Browser fit, accessibility, and learner interpretation remain open. [Revised sequence](../development/plan-99-introductory-fraction-division-design/task-design.md) · [Critiques](../development/plan-99-introductory-fraction-division-design/critic-disposition.md)
