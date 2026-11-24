@@ -30,7 +30,7 @@ Use the live local FractionFlow app on port 5199. Each link starts at the first 
 
 | Item | What to try | Owner decision |
 | --- | --- | --- |
-| 100 · Multiply a fraction by a whole number | [Try the single structured answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product). Check `0` wholes with `3/4`, then try later whole and mixed results. | Does the revised entry make the relationship between the three fields clear? |
+| 100 · Multiply a fraction by a whole number | [Try the single structured answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product). Check `0` wholes with `3/4`, then try later whole and mixed results. | Owner accepted the revised multiplication activity at `94bd8f7`. |
 | 100 · Find a fraction of a set | [Take three fifths of 15 counters](http://127.0.0.1:5199/FractionFlow/?review-wave=100-set). Try Help after a mistake, then inspect how the counters are grouped after a correct Check. | Does the episode leave the group/count decision with the learner and explain the result clearly? |
 | 101 · Convert decimals and fractions | [Fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df). Try a wrong count with the right unit and check the optional Help. The learner supplies both fraction fields. | Is the response and retry clear in both directions? The approved entry format prompts for a leading zero if the learner enters `.3`. |
 | 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line). Try `1 2/8`, then advance for `2 1/4` and the whole number `2`. Both pictures appear only after correct Check. | Which explanation fits this construction task? Orchestration recommends grouped bars and keeping the line available for comparison during review. |
@@ -41,6 +41,8 @@ Use the live local FractionFlow app on port 5199. Each link starts at the first 
 Independent browser checks exercise the first-slice problems at representative sizes. Screen-reader behavior and learner experience would require their own observations. Catalog expansion, public exposure, practice scheduling, history and release require later decisions.
 
 ### Plan 100 product re-review
+
+**Rendered decision.** In FF Owner Review, the owner accepted the revised multiplication layout and answer behavior at `94bd8f7a1bf5229152135df10fb6f4f37e0f60e9`, saying “Yes, that works now.” The fraction-of-a-set episode remains in rendered review. Chooser exposure, practice integration, and release remain separate decisions.
 
 The owner chose one mixed-number layout and reported that the earlier form selector rejected `0` wholes and `3/4`. The revised product has the whole field at left starting at `0` and the two fraction fields stacked at right. It accepts equivalent mixed and improper entries. For a whole-number answer, enter the whole and leave both fraction fields blank. The inputs open a numeric keypad when supported and validate integer digits directly, so malformed characters can be rejected without a browser converting them to blank fields. The earlier answer-control comparison is superseded.
 
