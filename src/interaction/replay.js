@@ -506,7 +506,7 @@ export function createReplayEnvelope(state) {
   if (state?.record && ['product','set'].includes(state.kind) && Array.isArray(state.intents)) {
     const pinned=resolvePlan100(state.kind,state.record.itemId);
     if(state.record.itemRevision!==pinned.itemRevision) throw new TypeError('Unknown Plan 100 revision');
-    const envelope={schemaVersion:'fractionflow.episode-replay/v21',kind:state.kind,identity:{itemId:pinned.itemId,itemRevision:pinned.itemRevision},learnerIntents:state.intents};
+    const envelope={schemaVersion:state.mode==='structured'?'fractionflow.episode-replay/v25':'fractionflow.episode-replay/v21',kind:state.kind,identity:{itemId:pinned.itemId,itemRevision:pinned.itemRevision},learnerIntents:state.intents};
     // Replaying also validates the identity and every action before recording it.
     if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 100 state does not match its intents');
     assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
@@ -629,13 +629,13 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
-  if (envelope.schemaVersion === 'fractionflow.episode-replay/v21') {
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v21' || envelope.schemaVersion === 'fractionflow.episode-replay/v25') {
     assertExactKeys(envelope,['schemaVersion','kind','identity','learnerIntents'],'replay v21');
     assertExactKeys(envelope.identity,['itemId','itemRevision'],'replay v21 identity');
     if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 100 intents');
     const record=resolvePlan100(envelope.kind,envelope.identity.itemId);
     if(record.itemRevision!==envelope.identity.itemRevision) throw new TypeError('Unknown Plan 100 revision');
-    return envelope.learnerIntents.reduce(updatePlan100Episode,createPlan100Episode(envelope.kind,record));
+    return envelope.learnerIntents.reduce(updatePlan100Episode,createPlan100Episode(envelope.kind,record,envelope.schemaVersion.endsWith('/v25')?'structured':'legacy'));
   }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v22') {
     assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v22');

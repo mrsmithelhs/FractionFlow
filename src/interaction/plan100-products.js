@@ -5,6 +5,18 @@ export { plan100Explanation } from '../math/plan100-products.js';
 const digits = s => /^\d+$/.test(s);
 function parseInteger(s) { if(!digits(s)) return {error:'invalid'}; const n=BigInt(s); return n>9999n ? {error:'bound'} : {value:n}; }
 export function parsePlan100Response(kind,form,fields) {
+ if(kind==='product' && form==='structured') {
+   const {whole,numerator,denominator}=fields;
+   if([whole,numerator,denominator].some(v=>typeof v!=='string')) return {error:'invalid'};
+   if(whole==='') return {error:'empty'};
+   if((numerator==='') !== (denominator==='')) return {error:'empty'};
+   const w=parseInteger(whole); if(w.error) return w;
+   if(numerator==='' && denominator==='') return {value:createFraction(w.value,1n)};
+   const n=parseInteger(numerator), d=parseInteger(denominator);
+   if(n.error || d.error) return {error:n.error || d.error};
+   if(d.value===0n) return {error:'invalid'};
+   return {value:createFraction(w.value*d.value+n.value,d.value)};
+ }
  const raw=kind==='set' ? [fields.count] : form==='whole' ? [fields.whole] : form==='fraction' ? [fields.numerator,fields.denominator] : form==='mixed' ? [fields.whole,fields.numerator,fields.denominator] : form==='text' ? [fields.text] : [];
  if(!raw.length || raw.some(x=>typeof x!=='string')) return {error:'invalid'};
  if(raw.some(x=>x.trim()==='')) return {error:'empty'};
@@ -26,14 +38,14 @@ export function checkPlan100(kind,record,form,fields) {
  if(parsed.error) return {status:parsed.error};
  return {status:(kind==='set' ? parsed.count===target : plan100Equivalent(parsed.value.numerator,parsed.value.denominator,target))?'accepted':'incorrect'};
 }
-export function createPlan100Episode(kind,record) { validatePlan100Record(kind,record); const pinned=resolvePlan100(kind,record.itemId); for(const key of ['itemRevision','a','b','quantity','context']) if(pinned[key]!==record[key]) throw new TypeError('Unknown Plan 100 revision'); return {kind,record:pinned,status:'active',feedback:'',help:false,view:'visual',form:kind==='set'?'count':'',fields:{count:'',whole:'',numerator:'',denominator:'',text:''},intents:[]}; }
+export function createPlan100Episode(kind,record,mode='legacy') { validatePlan100Record(kind,record); if(!['legacy','structured'].includes(mode) || (mode==='structured' && kind!=='product')) throw new TypeError('Unknown Plan 100 mode'); const pinned=resolvePlan100(kind,record.itemId); for(const key of ['itemRevision','a','b','quantity','context']) if(pinned[key]!==record[key]) throw new TypeError('Unknown Plan 100 revision'); const state={kind,record:pinned,status:'active',feedback:'',help:false,view:'visual',form:kind==='set'?'count':mode==='structured'?'structured':'',fields:{count:'',whole:mode==='structured'?'0':'',numerator:'',denominator:'',text:''},intents:[]}; if(mode==='structured') state.mode=mode; return state; }
 export function updatePlan100Episode(state,action) {
  if(!action || typeof action!=='object') throw new TypeError('Invalid action');
  const keys=Object.keys(action).sort().join(',');
  if(state.status==='accepted' && action.type!=='view') throw new TypeError('Episode already accepted');
  const withIntent = next => ({...next,intents:[...state.intents,{...action}]});
- if(action.type==='edit' && keys==='name,type,value' && ['count','whole','numerator','denominator','text'].includes(action.name) && typeof action.value==='string' && action.value.length<=128) return withIntent({...state,fields:{...state.fields,[action.name]:action.value},feedback:''});
- if(action.type==='form' && keys==='form,type' && state.kind==='product' && ['whole','fraction','mixed','text'].includes(action.form)) return withIntent({...state,form:action.form,feedback:''});
+ if(action.type==='edit' && keys==='name,type,value' && (state.mode==='structured'?['whole','numerator','denominator']:['count','whole','numerator','denominator','text']).includes(action.name) && typeof action.value==='string' && action.value.length<=128) return withIntent({...state,fields:{...state.fields,[action.name]:action.value},feedback:''});
+ if(action.type==='form' && keys==='form,type' && state.kind==='product' && state.mode!=='structured' && ['whole','fraction','mixed','text'].includes(action.form)) return withIntent({...state,form:action.form,feedback:''});
  if(action.type==='view' && keys==='type,view' && ['visual','linear'].includes(action.view)) return withIntent({...state,view:action.view});
  if(action.type==='help' && keys==='type') return withIntent({...state,help:!state.help});
  if(action.type==='check' && keys==='type') { const result=state.form ? checkPlan100(state.kind,state.record,state.form,state.fields) : {status:'choose-form'}; return withIntent({...state,status:result.status==='accepted'?'accepted':'active',feedback:result.status}); }

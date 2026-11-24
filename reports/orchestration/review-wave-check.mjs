@@ -5,7 +5,7 @@ await mkdir(out,{recursive:true});
 let browser;
 try {
   browser=await chromium.launch({headless:true,executablePath:process.env.PLAN101_CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--no-proxy-server']});
-  const routes=process.env.REVIEW_ROUTES?.split(',') || ['100-product','100-product-text','100-set','101-fd','101-df','102-group','102-line','103-benchmark'];
+  const routes=process.env.REVIEW_ROUTES?.split(',') || ['100-product','100-set','101-fd','101-df','102-group','102-line','103-benchmark'];
   for (const route of routes) for(const [width,scale] of [[360,1],[360,2],[1280,1]]) {
     const page=await browser.newPage({viewport:{width,height:width===360?740:800}}); const errors=[]; page.on('pageerror',e=>errors.push(e.message));
     await page.route('http://review.test/**',async request=>{
@@ -21,8 +21,7 @@ try {
     await page.getByRole('button',{name:'Help',exact:true}).click();
     await page.getByRole('button',{name:'Check',exact:true}).click();
     await page.screenshot({path:`${out}/${route}-${width}-${scale}-help-empty.png`,fullPage:true});
-    if(route==='100-product') { await page.getByLabel('Answer form').selectOption('whole'); await page.getByLabel('Whole number').fill('1'); }
-    if(route==='100-product-text') await page.getByRole('textbox').fill('1');
+    if(route==='100-product' || route==='100-product-text') await page.getByLabel('Whole number').fill('1');
     if(route==='100-set') await page.getByLabel('How many counters?').fill('1');
     if(route==='101-fd') await page.getByLabel('Decimal', {exact:true}).fill('0.1');
     if(route==='101-df') {await page.getByLabel('Numerator').fill('1'); await page.getByLabel('Denominator').fill('10');}
@@ -31,8 +30,7 @@ try {
     await page.getByRole('button',{name:'Check',exact:true}).click();
     await page.screenshot({path:`${out}/${route}-${width}-${scale}-help-wrong.png`,fullPage:true});
     const checkColors=await page.getByRole('button',{name:'Check',exact:true}).evaluate(e=>({color:getComputedStyle(e).color,background:getComputedStyle(e).backgroundColor}));
-    if(route==='100-product') { await page.getByLabel('Answer form').selectOption('fraction'); await page.getByLabel('Numerator').fill('3'); await page.getByLabel('Denominator').fill('4'); }
-    if(route==='100-product-text') await page.getByRole('textbox').fill('3/4');
+    if(route==='100-product' || route==='100-product-text') { await page.getByLabel('Whole number').fill('0'); await page.getByLabel('Top (numerator)').fill('3'); await page.getByLabel('Bottom (denominator)').fill('4'); }
     if(route==='100-set') await page.getByLabel('How many counters?').fill('9');
     if(route==='101-fd') await page.getByLabel('Decimal', {exact:true}).fill('0.3');
     if(route==='101-df') {await page.getByLabel('Numerator').fill('3'); await page.getByLabel('Denominator').fill('10');}

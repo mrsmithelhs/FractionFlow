@@ -31,7 +31,7 @@ export function mountReviewWave(root, route) {
   function show() {
     const record = records[index];
     const next = () => { index = (index + 1) % records.length; show(); episode.querySelector('h1')?.focus(); };
-    if (route.startsWith('100-')) mountPlan100(episode, {kind:route==='100-set'?'set':'product', record, inputMode:route==='100-product-text'?'text':'selector', onNext:next});
+    if (route.startsWith('100-')) mountPlan100(episode, {kind:route==='100-set'?'set':'product', record, onNext:next});
     else if (route.startsWith('101-')) mountPlan101(episode, {itemId:record.itemId, revision:record.revision}, next);
     else if (route.startsWith('102-')) mountPlan102(episode, identityPlan102(record), next, {visual:route==='102-line'?'line':'group'});
     else mountPlan103(episode, {id:record.id,schemaVersion:record.schemaVersion}, next);

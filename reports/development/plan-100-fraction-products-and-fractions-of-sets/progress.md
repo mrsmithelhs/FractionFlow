@@ -2,6 +2,12 @@
 
 **Later integration checkpoint:** The family is now mounted through a DEV-only app review route, with shared replay envelope support. The earlier statements below describe the original family-local checkpoint. See `reports/orchestration/review-wave-integration-progress.md` for the current evidence, remaining catalog/episode-definition work, and review limits.
 
+**Structured product repair:** The product now has one always-visible whole/top/bottom entry; the whole begins at the actual value `0`. Product values accept equivalent improper and mixed forms, or a whole with both fractional fields blank; partial fractions and zero denominators are not ignored. The previous selector and compact-entry previews and captures below are historical; the former compact URL now mounts the structured entry. New product state uses shared replay v25, and old v21 replay retains its original semantics. Set entry is unchanged.
+
+The controls deliberately use text with `inputmode=numeric`: exact digit-only validation preserves malformed values such as an incomplete exponent, whereas native number controls can sanitize those values into blanks and accidentally make a partial fraction appear absent. There is no stepping or rounding. Unit checks cover all six current product records in improper and mixed/whole forms, rejected partial fields and noninteger syntax, and v21/v25 replay. `structured-check.mjs` drove actual local Vite and headless installed Chrome at 360px, 360px with 200% root text, and 1280px: synthetic touch Check/Next, keyboard retry, partial and zero denominators, exponent preservation/rejection, and no page errors or horizontal document overflow. I inspected the normal and enlarged captures; full-size Wholes/Top/Bottom labels stay intact, with accessible names Whole number/Top (numerator)/Bottom (denominator). Evidence is in `structured-evidence/`. Synthetic touch is not a physical-device or assistive-technology study. The orchestrator independently exercised all six product journeys at both narrow text scales. The catalog remains a review slice, without owner acceptance, default exposure or release.
+
+Advisor disposition for this repair: orchestrator-gate-only; no additional advisor was called.
+
 Baseline `c6785762c3750bb18d1dd9f357c07ad208b7175c`; preflight RUNNABLE. Requirement 0 and set design disposition approved by orchestration. This is a local checkpoint, not shared integration, owner acceptance or release.
 
 ## Delivered
