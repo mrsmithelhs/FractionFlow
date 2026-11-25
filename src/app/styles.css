@@ -44,6 +44,8 @@
 .review-wave .group.selected { border: 3px solid #256344; }
 .review-wave .group span:first-child { display: block; }
 .review-wave .counter { margin: .15rem; }
+.review-wave .p100-set-picture { display: block; width: min(100%, 20rem); height: auto; margin: 1rem 0; }
+.review-wave .p100-set-picture circle { fill: #275dad; }
 .review-wave .p101-grid { display: grid; grid-template-columns: repeat(10,1fr); width: min(100%,15rem); aspect-ratio: 1; margin: 1rem 0; border: 1px solid var(--app-muted); }
 .review-wave .p101-grid-10 { aspect-ratio: 10/1; }
 .review-wave .p101-grid span { border: .5px solid var(--app-border); }
