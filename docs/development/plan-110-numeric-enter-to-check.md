@@ -1,7 +1,8 @@
 ---
 id: plan-110
 title: Numeric Enter to Check
-status: in-progress
+status: complete
+resolution: "The owner accepted the bounded Enter-to-Check repair at 29d060b after controlled all-family and independent ordinary browser verification. Physical-device accessibility evidence, exposure and release remain separate."
 depends_on: [plan-58, plan-72, plan-74, plan-78, plan-82, plan-100]
 gate: "Approve Requirement 0 before source work. Mounted owner review, default exposure and release remain separate."
 summary: Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions.
