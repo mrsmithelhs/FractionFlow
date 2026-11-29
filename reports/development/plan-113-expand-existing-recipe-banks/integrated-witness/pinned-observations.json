@@ -1,0 +1,108 @@
+{
+  "pin": "bb6dcc6",
+  "viewport": [
+    360,
+    740
+  ],
+  "rootTextPercent": 200,
+  "states": "mounted first-new and final active states only",
+  "rows": [
+    {
+      "id": "symbolic-fraction-comparison",
+      "position": "first-new",
+      "sample": 10,
+      "item": "plan45-compare-26",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "symbolic-fraction-comparison",
+      "position": "last",
+      "sample": 34,
+      "item": "plan45-compare-18",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "number-line-collection",
+      "position": "first-new",
+      "sample": 5,
+      "item": "collection-plan85-01",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "number-line-collection",
+      "position": "last",
+      "sample": 30,
+      "item": "collection-plan85-26",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "fraction-distance",
+      "position": "first-new",
+      "sample": 4,
+      "item": "distance-plan85-01",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "fraction-distance",
+      "position": "last",
+      "sample": 32,
+      "item": "distance-plan85-27",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "directed-number-line-endpoint",
+      "position": "first-new",
+      "sample": 7,
+      "item": "endpoint-plan85-01",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "directed-number-line-endpoint",
+      "position": "last",
+      "sample": 30,
+      "item": "endpoint-plan85-24",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "mixed-number-addition-without-regrouping",
+      "position": "first-new",
+      "sample": 3,
+      "item": "p113-72-11",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "mixed-number-addition-without-regrouping",
+      "position": "last",
+      "sample": 30,
+      "item": "p113-72-17",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "plan113-missing-fraction",
+      "position": "first-new",
+      "sample": 1,
+      "item": "p107-part-unlike",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "plan113-missing-fraction",
+      "position": "last",
+      "sample": 30,
+      "item": "p107-p113-107-26",
+      "documentWidth": 345,
+      "viewport": 360
+    }
+  ],
+  "errors": []
+}
