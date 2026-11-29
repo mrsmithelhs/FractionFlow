@@ -26,15 +26,15 @@ Claude Code 2.1.316 returned the requested smoke response with `claude-sonnet-5-
 
 ## Ready for rendered review
 
-Use the live local FractionFlow app on port 5199. Each link starts at the first fixed review problem, and **Next problem** opens the next example for that review route. The current review build is pinned at `3bc4fcf4a0e90cacd52e58268107345207980c64`, which includes the Plan 101 worked examples. Review routes are available only on the dev server. Admission to the live chooser, scheduler and practice record remains gated.
+Use the live local FractionFlow app on port 5199. Each link starts at the first fixed review problem, and **Next problem** opens the next example for that review route. The current review build is pinned at `1f4477a94e6d0a7a4f65632aebb30adc085bcdad`, which includes the Plan 100 grouping aid. Review routes are available only on the dev server. Admission to the live chooser, scheduler and practice record remains gated.
 
 | Item | What to try | Owner decision |
 | --- | --- | --- |
 | 100 · Multiply a fraction by a whole number | [Try the single structured answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product). Check `0` wholes with `3/4`, then try later whole and mixed results. | Owner accepted the revised multiplication activity at `94bd8f7`. |
-| 100 · Find a fraction of a set | The owner said the repaired views improved and asked to try movable counters or a grouping button. The [grouping proposal](../development/plan-100-fraction-products-and-fractions-of-sets/set-grouping-proposal.md) compares the two. | Choose the optional automatic grouping aid or a small learner-controlled sharing trial. Rendered acceptance remains open. |
-| 101 · Convert decimals and fractions | Try [fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df). Open **Help** for the separate worked example, then check your answer. Use **Next problem** twice to reach `6/100` or `0.06`. | Does the example make place value clear while leaving the original conversion to the learner? |
-| 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line). Try `1 2/8`, then advance for `2 1/4` and the whole number `2`. Both pictures appear only after correct Check. | Which explanation fits this construction task? Orchestration recommends grouped bars and keeping the line available for comparison during review. |
-| 103 · Compare a sum with 1 | [Predict a fraction sum](http://127.0.0.1:5199/FractionFlow/?review-wave=103-benchmark). Choose a relation for `7/8 + 2/9`, open Help on a retry, and then check a correct choice. Try Next for other relations. | Does the cue make the benchmark reasoning accessible while leaving the relation to the learner? |
+| 100 · Find a fraction of a set | [Try Group counters](http://127.0.0.1:5199/FractionFlow/?review-wave=100-set). Compare `3/5` of 15 with `2/3` of 18 two problems later. | Does the optional grouping aid help connect the fraction to equal groups while leaving the learner to find the total? |
+| 101 · Convert decimals and fractions | [Fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df), both with optional worked examples. | Owner accepted both revised directions at `3bc4fcf`. |
+| 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line) appear after a correct Check. | On November 29, the owner preferred the grouped bars at review pin `3bc4fcf`. |
+| 103 · Compare a sum with 1 | [Predict a fraction sum](http://127.0.0.1:5199/FractionFlow/?review-wave=103-benchmark). | Owner accepted the cue and explanation at `3bc4fcf`. |
 
 [Live Chrome captures](review-wave-evidence/live/) · [Independent verification](plans-100-103-rendered-review-goal.md#independent-rendered-verification) · [Integration report](review-wave-integration-progress.md) · [Plan 100 paired critique](plan-100-rendered-critique.md) · [Plans 101–103 paired critiques](plans-101-103-rendered-critiques.md)
 
@@ -52,9 +52,27 @@ All six current product items passed an independent live Chrome run at 360px at 
 
 On November 25 in FF Owner Review, the owner requested a repair because the steps repeated the task and **Show the picture** returned to a screen without a picture. At `250ff92`, the picture shows the full set without marking groups. The steps explain making equal groups and finding the total in the requested number of groups. A correct Check reveals the grouped model and equivalent text. Independent live Chrome checks covered both toggle directions, retry and Next across all ten items at 360px, 360px with 200% root text, and 1280px. The repaired set activity awaits owner re-review. [Picture](../development/plan-100-fraction-products-and-fractions-of-sets/set-repair-narrow-picture.png) · [Steps](../development/plan-100-fraction-products-and-fractions-of-sets/set-repair-narrow-steps.png) · [Correct Check](../development/plan-100-fraction-products-and-fractions-of-sets/set-repair-narrow-success.png) · [Repair report](../development/plan-100-fraction-products-and-fractions-of-sets/set-repair-progress.md)
 
+### Plan 100 grouping re-review
+
+On November 29 in FF Owner Review, the owner approved trying **Group counters**. At `1f4477a` the optional button animates the same counters into equal clusters and leaves each cluster looking the same. Reduced motion places the counters immediately. A learner using the steps view gets the equivalent description after grouping, and a correct Check shows the selected groups. Orchestration verified all ten set problems at normal, enlarged and desktop sizes, including group toggling, keyboard operation, reduced motion, draft retention, retry and Next. This awaits rendered acceptance. [15-counter picture](../development/plan-100-fraction-products-and-fractions-of-sets/group-narrow-15.png) · [18-counter picture](../development/plan-100-fraction-products-and-fractions-of-sets/group-narrow-18.png) · [Verification](../development/plan-100-fraction-products-and-fractions-of-sets/grouping-progress.md)
+
 ### Plan 101 re-review
 
+**Rendered decision.** On November 29 in FF Owner Review, the owner said, “The revised Plan 101 worked examples and layout look good. I accept them.” This accepts both rendered directions at `3bc4fcf4a0e90cacd52e58268107345207980c64`. Exposure, practice integration, and production release remain separate decisions.
+
 On November 29 in FF Owner Review, the owner approved the optional worked example in both directions. At `3bc4fcf`, Help models a different value from the active problem, the forward grid shows the given fraction throughout, and the reverse grid appears for the given decimal after correct Check. The reverse Check sits below both fields. Orchestration verified all five values in both directions at 360px, 360px with 200% root text, and 1280px in live Chrome, including equivalent responses, Help focus and draft retention, corrected retry, the source shading, and direct Next. The revised activity awaits rendered acceptance. [Forward Help](../development/plan-101-finite-decimal-conversion/revision-fd-360-2-2.png) · [Reverse Help](../development/plan-101-finite-decimal-conversion/revision-df-360-2-2.png) · [Progress and verification](../development/plan-101-finite-decimal-conversion/progress.md)
+
+### Plan 102 presentation decision
+
+On November 29 in FF Owner Review, the owner said, “I prefer the grouped bars for Plan 102.” This records the presentation preference at `3bc4fcf4a0e90cacd52e58268107345207980c64`. The owner also asked whether FractionFlow already lets learners construct improper or mixed notation from a number line above one. Plan 53 gives the notation and asks for placement. Plan 84 asks learners to recognize an equivalent notation and reveals the line after Check. Plan 58 asks for whole-plus-fraction construction with divided wholes. Those activities leave line-to-notation construction as a distinct task. [Plan 53](../../docs/development/plan-53-two-whole-number-line-location.md) · [Plan 58](../../docs/development/plan-58-whole-plus-fraction-construction.md) · [Plan 84](../../docs/development/plan-84-mixed-to-improper-number-line-bridge.md)
+
+### Queued investigation · Construct a number from a line above one
+
+On November 29 in FF Owner Review, the owner requested a bounded design investigation. Start with a marked point on a partitioned number line, then ask the learner to write the amount as an improper fraction or mixed number. Compare one requested form with allowing a choice of forms. Specify how the line communicates the whole, the unit and the marked position, including what labels appear before and after Check. Compare an accessible linear equivalent that gives the same relationships and leaves the conversion to the learner. Include a nonzero remainder, an exact whole as a boundary case, and a beyond-two case for narrow and enlarged-text fit. Return a recommendation and a small first-batch proposal for owner review. Source work and exposure require later decisions.
+
+### Plan 103 rendered acceptance
+
+On November 29 in FF Owner Review, the owner said, “The Plan 103 cue and explanation look good. I accept them.” Rendered acceptance is recorded at `3bc4fcf4a0e90cacd52e58268107345207980c64`. Chooser exposure, integration, and production release remain separate decisions.
 
 ## Design review and decision record
 
