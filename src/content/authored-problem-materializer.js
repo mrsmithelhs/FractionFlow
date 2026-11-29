@@ -18,6 +18,7 @@ import {
   PLAN36_SUBTRACTION_RECIPE_ID,
   PLAN36_SUBTRACTION_RECIPE_REVISION,
   PLAN36_SUBTRACTION_RECORDS,
+  PLAN36_PLAN113_RECORDS,
   PLAN36_SUBTRACTION_SELECTOR,
   PLAN36_SUBTRACTION_TASK_DATA_ID,
   PLAN36_SUBTRACTION_TASK_DATA_REVISION,
@@ -397,6 +398,9 @@ export const MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS = materializePlan20L
 
 export function materializePlan36LikeDenominatorSubtractionRecords(records = PLAN36_SUBTRACTION_RECORDS) {
   requireValid(Array.isArray(records) && records.length === 8, 'Plan 36 records must be an array of 8 records');
+  return materializePlan36Checked(records);
+}
+function materializePlan36Checked(records) {
   const itemIds = new Set();
   const fixtureKeys = new Set();
   return deepFreeze(records.map((record) => {
@@ -455,6 +459,11 @@ export function materializePlan36LikeDenominatorSubtractionRecords(records = PLA
 }
 
 export const MATERIALIZED_PLAN36_SUBTRACTIONS = materializePlan36LikeDenominatorSubtractionRecords();
+export function materializePlan36Plan113Records(records = PLAN36_PLAN113_RECORDS) {
+  requireValid(Array.isArray(records) && JSON.stringify(records) === JSON.stringify(PLAN36_PLAN113_RECORDS), 'Plan 36 Plan 113 batch must exactly match registered candidates');
+  return materializePlan36Checked(records);
+}
+export const MATERIALIZED_PLAN36_PLAN113 = materializePlan36Plan113Records();
 
 export function listPlan36MaterializedContent() {
   return MATERIALIZED_PLAN36_SUBTRACTIONS;

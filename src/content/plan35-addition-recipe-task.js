@@ -3,7 +3,7 @@ import { deepFreeze } from './schema.js';
 import { evaluateProposedPathEligibility } from './eligibility.js';
 import { getProfile } from './profiles.js';
 import { resolveCuratedFixture } from './authored-content-catalog.js';
-import { PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_RECIPE_DEFINITION_ID, PLAN35_RECIPE_DEFINITION_REVISION, PLAN35_RECIPE_IDS, resolvePlan35RecipeAssociationSet } from './data/plan35-addition-recipe-records.js';
+import { PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PLAN113_RECORDS, PLAN35_RECIPE_DEFINITION_ID, PLAN35_RECIPE_DEFINITION_REVISION, PLAN35_RECIPE_IDS, resolvePlan35RecipeAssociationSet } from './data/plan35-addition-recipe-records.js';
 
 const exactKeys = [
   'practiceSetId', 'practiceSetRevision', 'itemId', 'fixtureId', 'authoringRevision',
@@ -84,7 +84,7 @@ export function validatePlan35AdditionRecipeRecord(instance, record) {
 }
 
 function recordFor(instance, itemId) {
-  const matches = PLAN35_ADDITION_RECIPE_RECORDS.filter((record) => (
+  const matches = [...PLAN35_ADDITION_RECIPE_RECORDS, ...PLAN35_PLAN113_RECORDS].filter((record) => (
     record.itemId === itemId && record.fixtureId === instance?.provenance?.fixtureId
       && record.authoringRevision === instance?.provenance?.authoringRevision
   ));

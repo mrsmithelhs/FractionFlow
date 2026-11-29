@@ -55,6 +55,7 @@ export const REPLAY_V2_SCHEMA_VERSION = 'fractionflow.episode-replay/v2';
 export const REPLAY_V3_SCHEMA_VERSION = 'fractionflow.episode-replay/v3';
 export const REPLAY_V4_SCHEMA_VERSION = 'fractionflow.episode-replay/v4';
 export const REPLAY_V5_SCHEMA_VERSION = 'fractionflow.episode-replay/v5';
+export const REPLAY_V39_SCHEMA_VERSION = 'fractionflow.episode-replay/v39';
 export const REPLAY_V6_SCHEMA_VERSION = 'fractionflow.episode-replay/v6';
 export const REPLAY_V7_SCHEMA_VERSION = 'fractionflow.episode-replay/v7';
 export const REPLAY_V8_SCHEMA_VERSION = 'fractionflow.episode-replay/v8';
@@ -210,6 +211,7 @@ function assertReplayEnvelopeShape(envelope) {
   const v3 = envelope?.schemaVersion === REPLAY_V3_SCHEMA_VERSION;
   const v4 = envelope?.schemaVersion === REPLAY_V4_SCHEMA_VERSION;
   const v5 = envelope?.schemaVersion === REPLAY_V5_SCHEMA_VERSION;
+  const v39 = envelope?.schemaVersion === REPLAY_V39_SCHEMA_VERSION;
   const v6 = envelope?.schemaVersion === REPLAY_V6_SCHEMA_VERSION;
   const v7 = envelope?.schemaVersion === REPLAY_V7_SCHEMA_VERSION;
   const v8 = envelope?.schemaVersion === REPLAY_V8_SCHEMA_VERSION;
@@ -222,7 +224,7 @@ function assertReplayEnvelopeShape(envelope) {
     'support',
     'activeCondition',
     'learnerIntents',
-    ...(v2 || v3 || v4 || v5 || v6 || v7 || v8 || v9 || v10 ? ['taskContext'] : []),
+    ...(v2 || v3 || v4 || v5 || v39 || v6 || v7 || v8 || v9 || v10 ? ['taskContext'] : []),
   ], 'replay envelope');
   assertContentIdentityShape(envelope.contentIdentity);
   assertExactKeys(envelope.episodeDefinition, ['id', 'revision'], 'episodeDefinition');
@@ -260,7 +262,7 @@ function assertReplayEnvelopeShape(envelope) {
       throw new TypeError('replay v4 is reserved for exact Plan 35 recipe context');
     }
   }
-  if (v5) {
+  if (v5 || v39) {
     const c = envelope.taskContext;
     assertExactKeys(c, [
       'practiceSetId', 'practiceSetRevision', 'itemId', 'fixtureId', 'authoringRevision',
@@ -276,7 +278,7 @@ function assertReplayEnvelopeShape(envelope) {
       || c.taskDataId !== 'plan36-like-denominator-takeaway'
       || c.taskDataRevision !== '1'
       || c.practiceSetId !== 'like-denominator-subtraction-vetted-set'
-      || c.practiceSetRevision !== '1'
+      || c.practiceSetRevision !== (v39 ? '2' : '1')
       || c.authoringRevision !== 'plan36-record-v1') {
       throw new TypeError('replay v5 is reserved for exact Plan 36 subtraction context');
     }
@@ -640,7 +642,7 @@ export function createReplayEnvelope(state) {
       : state.episodeDefinition.id === 'phase-3-reusable-subtraction-recipes'
       ? REPLAY_V6_SCHEMA_VERSION
       : state.episodeDefinition.id === 'phase-3-like-denominator-takeaway-subtraction'
-        ? REPLAY_V5_SCHEMA_VERSION
+        ? (state.taskContext?.practiceSetRevision === '2' ? REPLAY_V39_SCHEMA_VERSION : REPLAY_V5_SCHEMA_VERSION)
         : state.episodeDefinition.id === 'phase-3-nested-renaming-addition'
           ? REPLAY_V3_SCHEMA_VERSION
           : state.episodeDefinition.id === 'phase-3-reusable-addition-recipes'
@@ -822,7 +824,7 @@ export function replayEpisode(envelope) {
     for (const intent of envelope.learnerIntents) state = applyIntent(state,intent);
     return state;
   }
-  if (![REPLAY_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
+  if (![REPLAY_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V39_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
     throw new Error('unsupported replay envelope version');
   }
   assertReplayEnvelopeShape(envelope);
@@ -858,6 +860,7 @@ export function replayEpisode(envelope) {
       || envelope.schemaVersion === REPLAY_V3_SCHEMA_VERSION
       || envelope.schemaVersion === REPLAY_V4_SCHEMA_VERSION
       || envelope.schemaVersion === REPLAY_V5_SCHEMA_VERSION
+      || envelope.schemaVersion === REPLAY_V39_SCHEMA_VERSION
       || envelope.schemaVersion === REPLAY_V6_SCHEMA_VERSION
       || envelope.schemaVersion === REPLAY_V7_SCHEMA_VERSION
       || envelope.schemaVersion === REPLAY_V8_SCHEMA_VERSION
@@ -866,6 +869,7 @@ export function replayEpisode(envelope) {
       taskContext: envelope.taskContext,
       allowCompatibilityPair: envelope.schemaVersion !== REPLAY_V4_SCHEMA_VERSION
         && envelope.schemaVersion !== REPLAY_V5_SCHEMA_VERSION
+        && envelope.schemaVersion !== REPLAY_V39_SCHEMA_VERSION
         && envelope.schemaVersion !== REPLAY_V6_SCHEMA_VERSION
         && envelope.schemaVersion !== REPLAY_V9_SCHEMA_VERSION
         && envelope.taskContext.practiceSetId === null

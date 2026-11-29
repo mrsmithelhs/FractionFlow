@@ -1,0 +1,256 @@
+--- a/src/content/data/plan35-addition-recipe-records.js
++++ b/src/content/data/plan35-addition-recipe-records.js
+@@ -147,7 +147,7 @@
+ ]);
+ 
+ export function resolvePlan35RecipeAssociationSet(setId, revision, itemId) {
+-  return PLAN35_RECIPE_ASSOCIATION_SETS.find((set) => set.id === setId
++  return [...PLAN35_RECIPE_ASSOCIATION_SETS, PLAN35_PROOF_SET].find((set) => set.id === setId
+     && set.revision === String(revision) && set.itemIds.includes(itemId)) ?? null;
+ }
+ 
+@@ -160,3 +160,10 @@
+   return record?.definitionId === PLAN35_RECIPE_DEFINITION_ID
+     && record?.definitionRevision === PLAN35_RECIPE_DEFINITION_REVISION;
+ }
++
++// Isolated Plan 113 proof; historical arrays and find fallback remain unchanged.
++export const PLAN35_PROOF_RECORDS = deepFreeze([{"itemId": "plan85-candidate-01", "fixtureId": "plan85-candidate-01", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "7"}}, "recipeId": "full-addition.inspect-keep-repair", "targetDenominator": "14", "stimulusId": "plan85-candidate-01-stimulus", "stimulusRevision": "1", "candidates": {"left": {"kind": "fraction", "numerator": "7", "denominator": "14"}, "right": {"kind": "fraction", "numerator": "3", "denominator": "14"}}, "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"]}, {"itemId": "plan85-candidate-02", "fixtureId": "plan85-candidate-02", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "2", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "14", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-03", "fixtureId": "plan85-candidate-03", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "3", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "14", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-04", "fixtureId": "plan85-candidate-04", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "9"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "18", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-05", "fixtureId": "plan85-candidate-05", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "2", "denominator": "9"}}, "recipeId": "full-addition.inspect-keep-repair", "targetDenominator": "18", "stimulusId": "plan85-candidate-05-stimulus", "stimulusRevision": "1", "candidates": {"left": {"kind": "fraction", "numerator": "10", "denominator": "18"}, "right": {"kind": "fraction", "numerator": "4", "denominator": "18"}}, "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"]}, {"itemId": "plan85-candidate-06", "fixtureId": "plan85-candidate-06", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "2"}, "right": {"kind": "fraction", "numerator": "4", "denominator": "9"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "18", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-07", "fixtureId": "plan85-candidate-07", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "4"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "5"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "20", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-08", "fixtureId": "plan85-candidate-08", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "4"}, "right": {"kind": "fraction", "numerator": "2", "denominator": "5"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "20", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-09", "fixtureId": "plan85-candidate-09", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "4"}, "right": {"kind": "fraction", "numerator": "3", "denominator": "5"}}, "recipeId": "full-addition.inspect-keep-repair", "targetDenominator": "20", "stimulusId": "plan85-candidate-09-stimulus", "stimulusRevision": "1", "candidates": {"left": {"kind": "fraction", "numerator": "5", "denominator": "20"}, "right": {"kind": "fraction", "numerator": "13", "denominator": "20"}}, "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"]}, {"itemId": "plan85-candidate-10", "fixtureId": "plan85-candidate-10", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "3", "denominator": "4"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "5"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "20", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-11", "fixtureId": "plan85-candidate-11", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "3"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "21", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-12", "fixtureId": "plan85-candidate-12", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "3"}, "right": {"kind": "fraction", "numerator": "2", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "21", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-13", "fixtureId": "plan85-candidate-13", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "3"}, "right": {"kind": "fraction", "numerator": "3", "denominator": "7"}}, "recipeId": "full-addition.inspect-keep-repair", "targetDenominator": "21", "stimulusId": "plan85-candidate-13-stimulus", "stimulusRevision": "1", "candidates": {"left": {"kind": "fraction", "numerator": "8", "denominator": "21"}, "right": {"kind": "fraction", "numerator": "9", "denominator": "21"}}, "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"]}, {"itemId": "plan85-candidate-14", "fixtureId": "plan85-candidate-14", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "1", "denominator": "3"}, "right": {"kind": "fraction", "numerator": "4", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "21", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}, {"itemId": "plan85-candidate-15", "fixtureId": "plan85-candidate-15", "authoringRevision": "plan85-isolated-v1", "fixtureProfileId": "curated-review", "fixtureSelector": "relatively-prime-addition", "fixtureOverlays": [], "sourceForms": {"left": {"kind": "fraction", "numerator": "2", "denominator": "3"}, "right": {"kind": "fraction", "numerator": "1", "denominator": "7"}}, "recipeId": "full-addition.construct-equivalent", "targetDenominator": "21", "definitionId": "phase-3-reusable-addition-recipes", "definitionRevision": "1", "patternRevision": "1", "taskDataId": "plan35-addition-recipe-task-data", "taskDataRevision": "1", "requiredSides": ["left", "right"], "stimulusId": null, "stimulusRevision": null, "candidates": null}].map(record => ({...record, definitionId:PLAN35_RECIPE_DEFINITION_ID, definitionRevision:PLAN35_RECIPE_DEFINITION_REVISION, patternRevision:'1', taskDataId:PLAN35_RECIPE_TASK_DATA_ID, taskDataRevision:record.taskDataRevision ?? PLAN35_RECIPE_TASK_DATA_REVISION, requiredSides:record.requiredSide?[record.requiredSide]:['left','right'], stimulusId:record.stimulusId??null, stimulusRevision:record.stimulusRevision??null, candidates:record.candidates??null})));
++export const PLAN35_PROOF_FIXTURES = deepFreeze(PLAN35_PROOF_RECORDS.map(record=>({id:record.fixtureId,authoringRevision:record.authoringRevision,profileId:record.fixtureProfileId,selector:record.fixtureSelector,overlays:record.fixtureOverlays,left:record.sourceForms.left,right:record.sourceForms.right})));
++export const PLAN35_PROOF_SET = deepFreeze({id:'unlike-addition-vetted-set',revision:'8',itemIds:["two-thirds-plus-one-fourth", "one-half-plus-one-third", "one-half-plus-one-fifth", "one-sixth-plus-one-fourth", "two-thirds-plus-three-fourths", "nested-one-half-plus-three-eighths", "plan35-construct-half-fifth-10", "one-third-plus-one-fourth", "one-half-plus-two-fifths", "nested-three-eighths-plus-one-half", "plan35-construct-three-fifths-third-30", "plan35-inspect-third-eighth-24", "one-third-plus-one-fifth", "plan35-identify-half-three-tenths-10", "plan85-candidate-02", "plan35-inspect-fifth-third-30", "one-third-plus-two-fifths", "plan35-identify-three-tenths-half-10", "plan85-candidate-03", "plan85-candidate-01", "two-thirds-plus-one-fifth", "plan35-identify-third-five-twelfths-12", "plan85-candidate-04", "plan85-candidate-05", "three-fifths-plus-one-third", "plan35-identify-five-twelfths-third-12", "plan85-candidate-06", "plan85-candidate-09", "plan85-candidate-07", "plan85-candidate-13", "plan85-candidate-08", "plan85-candidate-10", "plan85-candidate-11", "plan85-candidate-12", "plan85-candidate-14", "plan85-candidate-15"] });
++
++if (new Set(PLAN35_PROOF_SET.itemIds).size !== PLAN35_PROOF_SET.itemIds.length || new Set(PLAN35_PROOF_RECORDS.map(record=>record.itemId)).size !== PLAN35_PROOF_RECORDS.length) throw new TypeError('duplicate proof membership');
+--- a/src/content/plan35-addition-recipe-task.js
++++ b/src/content/plan35-addition-recipe-task.js
+@@ -3,7 +3,7 @@
+ import { evaluateProposedPathEligibility } from './eligibility.js';
+ import { getProfile } from './profiles.js';
+ import { resolveCuratedFixture } from './authored-content-catalog.js';
+-import { PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_RECIPE_DEFINITION_ID, PLAN35_RECIPE_DEFINITION_REVISION, PLAN35_RECIPE_IDS, resolvePlan35RecipeAssociationSet } from './data/plan35-addition-recipe-records.js';
++import { PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PROOF_RECORDS, PLAN35_RECIPE_DEFINITION_ID, PLAN35_RECIPE_DEFINITION_REVISION, PLAN35_RECIPE_IDS, resolvePlan35RecipeAssociationSet } from './data/plan35-addition-recipe-records.js';
+ 
+ const exactKeys = [
+   'practiceSetId', 'practiceSetRevision', 'itemId', 'fixtureId', 'authoringRevision',
+@@ -84,7 +84,7 @@
+ }
+ 
+ function recordFor(instance, itemId) {
+-  const matches = PLAN35_ADDITION_RECIPE_RECORDS.filter((record) => (
++  const matches = [...PLAN35_ADDITION_RECIPE_RECORDS, ...PLAN35_PROOF_RECORDS].filter((record) => (
+     record.itemId === itemId && record.fixtureId === instance?.provenance?.fixtureId
+       && record.authoringRevision === instance?.provenance?.authoringRevision
+   ));
+--- a/src/content/data/plan36-like-denominator-subtraction-records.js
++++ b/src/content/data/plan36-like-denominator-subtraction-records.js
+@@ -113,7 +113,7 @@
+ ]);
+ 
+ export function resolvePlan36SubtractionAssociationSet(setId, revision, itemId) {
+-  return PLAN36_SUBTRACTION_ASSOCIATION_SETS.find((set) => set.id === setId
++  return [...PLAN36_SUBTRACTION_ASSOCIATION_SETS, PLAN36_PROOF_SET].find((set) => set.id === setId
+     && set.revision === String(revision)
+     && set.itemIds.includes(itemId)) ?? null;
+ }
+@@ -127,3 +127,8 @@
+   return record?.recipe?.id === PLAN36_SUBTRACTION_RECIPE_ID
+     && record?.recipe?.revision === PLAN36_SUBTRACTION_RECIPE_REVISION;
+ }
++
++export const PLAN36_PROOF_RECORDS = deepFreeze([{"itemId": "plan85-takeaway-01", "leftNumerator": "1", "rightNumerator": "1", "denominator": "2"}, {"itemId": "plan85-takeaway-02", "leftNumerator": "2", "rightNumerator": "1", "denominator": "3"}, {"itemId": "plan85-takeaway-03", "leftNumerator": "1", "rightNumerator": "1", "denominator": "3"}, {"itemId": "plan85-takeaway-04", "leftNumerator": "2", "rightNumerator": "1", "denominator": "4"}, {"itemId": "plan85-takeaway-05", "leftNumerator": "3", "rightNumerator": "3", "denominator": "4"}, {"itemId": "plan85-takeaway-06", "leftNumerator": "4", "rightNumerator": "1", "denominator": "5"}, {"itemId": "plan85-takeaway-07", "leftNumerator": "3", "rightNumerator": "3", "denominator": "5"}, {"itemId": "plan85-takeaway-08", "leftNumerator": "4", "rightNumerator": "1", "denominator": "6"}, {"itemId": "plan85-takeaway-09", "leftNumerator": "5", "rightNumerator": "5", "denominator": "6"}, {"itemId": "plan85-takeaway-10", "leftNumerator": "5", "rightNumerator": "2", "denominator": "7"}, {"itemId": "plan85-takeaway-11", "leftNumerator": "6", "rightNumerator": "5", "denominator": "8"}, {"itemId": "plan85-takeaway-12", "leftNumerator": "8", "rightNumerator": "7", "denominator": "9"}, {"itemId": "plan85-takeaway-13", "leftNumerator": "8", "rightNumerator": "4", "denominator": "10"}, {"itemId": "plan85-takeaway-14", "leftNumerator": "3", "rightNumerator": "2", "denominator": "11"}, {"itemId": "plan85-takeaway-15", "leftNumerator": "2", "rightNumerator": "1", "denominator": "12"}, {"itemId": "plan85-takeaway-16", "leftNumerator": "3", "rightNumerator": "2", "denominator": "4"}, {"itemId": "plan85-takeaway-17", "leftNumerator": "3", "rightNumerator": "2", "denominator": "5"}, {"itemId": "plan85-takeaway-18", "leftNumerator": "3", "rightNumerator": "2", "denominator": "6"}, {"itemId": "plan85-takeaway-19", "leftNumerator": "3", "rightNumerator": "1", "denominator": "7"}, {"itemId": "plan85-takeaway-20", "leftNumerator": "5", "rightNumerator": "1", "denominator": "8"}, {"itemId": "plan85-takeaway-21", "leftNumerator": "4", "rightNumerator": "3", "denominator": "9"}, {"itemId": "plan85-takeaway-22", "leftNumerator": "7", "rightNumerator": "1", "denominator": "10"}, {"itemId": "plan85-takeaway-23", "leftNumerator": "7", "rightNumerator": "5", "denominator": "11"}, {"itemId": "plan85-takeaway-24", "leftNumerator": "11", "rightNumerator": "8", "denominator": "12"}, {"itemId": "plan85-takeaway-25", "leftNumerator": "3", "rightNumerator": "1", "denominator": "4"}, {"itemId": "plan85-takeaway-26", "leftNumerator": "4", "rightNumerator": "3", "denominator": "5"}].map(record=>({...record, fixtureId:`curated-plan36-${record.itemId}`,authoringRevision:PLAN36_SUBTRACTION_AUTHORING_REVISION,recipe:{id:PLAN36_SUBTRACTION_RECIPE_ID,revision:PLAN36_SUBTRACTION_RECIPE_REVISION},taskData:{id:PLAN36_SUBTRACTION_TASK_DATA_ID,revision:PLAN36_SUBTRACTION_TASK_DATA_REVISION}})));
++export const PLAN36_PROOF_SET = deepFreeze({id:PLAN36_SUBTRACTION_PRACTICE_SET_ID, revision:'2', itemIds:["takeaway-8-5-minus-2", "takeaway-12-8-minus-3", "takeaway-10-7-minus-3", "takeaway-11-9-minus-4", "takeaway-9-6-minus-1", "takeaway-9-6-minus-6", "takeaway-6-5-minus-4", "plan85-takeaway-01", "plan85-takeaway-02", "plan85-takeaway-03", "plan85-takeaway-04", "plan85-takeaway-05", "plan85-takeaway-06", "plan85-takeaway-07", "plan85-takeaway-09", "plan85-takeaway-10", "takeaway-8-7-minus-1", "plan85-takeaway-15", "plan85-takeaway-13", "plan85-takeaway-14", "plan85-takeaway-12", "plan85-takeaway-08", "plan85-takeaway-16", "plan85-takeaway-17", "plan85-takeaway-19", "plan85-takeaway-11", "plan85-takeaway-24", "plan85-takeaway-22", "plan85-takeaway-23", "plan85-takeaway-21", "plan85-takeaway-18", "plan85-takeaway-25", "plan85-takeaway-26", "plan85-takeaway-20"] });
++
++if (new Set(PLAN36_PROOF_SET.itemIds).size !== PLAN36_PROOF_SET.itemIds.length || new Set(PLAN36_PROOF_RECORDS.map(record=>record.itemId)).size !== PLAN36_PROOF_RECORDS.length) throw new TypeError('duplicate proof membership');
+--- a/src/content/plan36-like-denominator-takeaway-task.js
++++ b/src/content/plan36-like-denominator-takeaway-task.js
+@@ -16,6 +16,7 @@
+   PLAN36_SUBTRACTION_RECIPE_ID,
+   PLAN36_SUBTRACTION_RECIPE_REVISION,
+   PLAN36_SUBTRACTION_RECORDS,
++  PLAN36_PROOF_RECORDS,
+   PLAN36_SUBTRACTION_SELECTOR,
+   PLAN36_SUBTRACTION_TASK_DATA_ID,
+   PLAN36_SUBTRACTION_TASK_DATA_REVISION,
+@@ -116,7 +117,7 @@
+ }
+ 
+ function recordFor(instance, itemId) {
+-  const matches = PLAN36_SUBTRACTION_RECORDS.filter((record) => (
++  const matches = [...PLAN36_SUBTRACTION_RECORDS, ...PLAN36_PROOF_RECORDS].filter((record) => (
+     record.itemId === itemId
+       && record.fixtureId === instance?.provenance?.fixtureId
+       && record.authoringRevision === instance?.provenance?.authoringRevision
+--- a/src/content/authored-problem-materializer.js
++++ b/src/content/authored-problem-materializer.js
+@@ -18,6 +18,7 @@
+   PLAN36_SUBTRACTION_RECIPE_ID,
+   PLAN36_SUBTRACTION_RECIPE_REVISION,
+   PLAN36_SUBTRACTION_RECORDS,
++  PLAN36_PROOF_RECORDS,
+   PLAN36_SUBTRACTION_SELECTOR,
+   PLAN36_SUBTRACTION_TASK_DATA_ID,
+   PLAN36_SUBTRACTION_TASK_DATA_REVISION,
+@@ -397,6 +398,9 @@
+ 
+ export function materializePlan36LikeDenominatorSubtractionRecords(records = PLAN36_SUBTRACTION_RECORDS) {
+   requireValid(Array.isArray(records) && records.length === 8, 'Plan 36 records must be an array of 8 records');
++  return materializePlan36Checked(records);
++}
++function materializePlan36Checked(records) {
+   const itemIds = new Set();
+   const fixtureKeys = new Set();
+   return deepFreeze(records.map((record) => {
+@@ -455,6 +459,11 @@
+ }
+ 
+ export const MATERIALIZED_PLAN36_SUBTRACTIONS = materializePlan36LikeDenominatorSubtractionRecords();
++export function materializePlan36ProofRecords(records = PLAN36_PROOF_RECORDS) {
++  requireValid(Array.isArray(records) && JSON.stringify(records) === JSON.stringify(PLAN36_PROOF_RECORDS), 'Plan 36 proof batch must exactly match registered candidates');
++  return materializePlan36Checked(records);
++}
++export const MATERIALIZED_PLAN36_PROOF = materializePlan36ProofRecords();
+ 
+ export function listPlan36MaterializedContent() {
+   return MATERIALIZED_PLAN36_SUBTRACTIONS;
+--- a/src/content/authored-content-catalog.js
++++ b/src/content/authored-content-catalog.js
+@@ -10,10 +10,11 @@
+   MATERIALIZED_PLAN32_ADDITIONS,
+   MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS,
+   MATERIALIZED_PLAN36_SUBTRACTIONS,
++  MATERIALIZED_PLAN36_PROOF,
+ } from './authored-problem-materializer.js';
+ import { deepFreeze } from './schema.js';
+ import { PLAN18_NESTED_ADDITION_RECORDS } from './data/plan18-nested-addition-records.js';
+-import { PLAN35_ADDITION_RECIPE_FIXTURES, PLAN35_ADDITION_RECIPE_RECORDS } from './data/plan35-addition-recipe-records.js';
++import { PLAN35_ADDITION_RECIPE_FIXTURES, PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PROOF_FIXTURES, PLAN35_PROOF_RECORDS } from './data/plan35-addition-recipe-records.js';
+ import { PLAN40_SUBTRACTION_RECIPE_FIXTURES, PLAN40_SUBTRACTION_RECIPE_RECORDS } from './data/plan40-reusable-subtraction-recipes-records.js';
+ import {
+   PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
+@@ -44,7 +45,7 @@
+   const content = buildCuratedProblem({ fixture, selector: fixture.selector, overlays: [], profileId: 'curated-review', candidate: { left: fixture.left, right: fixture.right, reviewedTransitions: [] } });
+   return [identityKey(record.fixtureId, record.authoringRevision), deepFreeze({ itemId: record.itemId, fixtureId: record.fixtureId, authoringRevision: record.authoringRevision, taskDataRevision: record.taskDataRevision, fixture, content })];
+ }));
+-const plan36ByIdentity = new Map(MATERIALIZED_PLAN36_SUBTRACTIONS.map((entry) => [
++const plan36ByIdentity = new Map([...MATERIALIZED_PLAN36_SUBTRACTIONS, ...MATERIALIZED_PLAN36_PROOF].map((entry) => [
+   identityKey(entry.fixtureId, entry.authoringRevision), entry,
+ ]));
+ const legacyByIdentity = new Map(LEGACY_AUTHORED_IDENTITIES.map((entry) => [
+@@ -77,7 +78,7 @@
+   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
+   curatedFixturesByIdentity.set(key, item.fixture);
+ }
+-for (const fixture of PLAN35_ADDITION_RECIPE_FIXTURES) {
++for (const fixture of [...PLAN35_ADDITION_RECIPE_FIXTURES, ...PLAN35_PROOF_FIXTURES]) {
+   const key = identityKey(fixture.id, fixture.authoringRevision);
+   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
+   curatedFixturesByIdentity.set(key, fixture);
+@@ -87,12 +88,12 @@
+   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
+   curatedFixturesByIdentity.set(key, fixture);
+ }
+-for (const item of MATERIALIZED_PLAN36_SUBTRACTIONS) {
+-  const key = identityKey(item.fixtureId, item.authoringRevision);
+-  if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
+-  curatedFixturesByIdentity.set(key, item.fixture);
+-}
+-const plan35RecipeContentByIdentity = new Map(PLAN35_ADDITION_RECIPE_RECORDS
++for (const item of [...MATERIALIZED_PLAN36_SUBTRACTIONS, ...MATERIALIZED_PLAN36_PROOF]) {
++  const key = identityKey(item.fixtureId, item.authoringRevision);
++  if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
++  curatedFixturesByIdentity.set(key, item.fixture);
++}
++const plan35RecipeContentByIdentity = new Map([...PLAN35_ADDITION_RECIPE_RECORDS, ...PLAN35_PROOF_RECORDS]
+   .filter((record) => record.fixtureProfileId)
+   .map((record) => {
+   const key = identityKey(record.fixtureId, record.authoringRevision);
+--- a/src/interaction/replay.js
++++ b/src/interaction/replay.js
+@@ -53,6 +53,7 @@
+ export const REPLAY_V3_SCHEMA_VERSION = 'fractionflow.episode-replay/v3';
+ export const REPLAY_V4_SCHEMA_VERSION = 'fractionflow.episode-replay/v4';
+ export const REPLAY_V5_SCHEMA_VERSION = 'fractionflow.episode-replay/v5';
++export const REPLAY_V39_SCHEMA_VERSION = 'fractionflow.episode-replay/v39';
+ export const REPLAY_V6_SCHEMA_VERSION = 'fractionflow.episode-replay/v6';
+ export const REPLAY_V7_SCHEMA_VERSION = 'fractionflow.episode-replay/v7';
+ export const REPLAY_V8_SCHEMA_VERSION = 'fractionflow.episode-replay/v8';
+@@ -208,6 +209,7 @@
+   const v3 = envelope?.schemaVersion === REPLAY_V3_SCHEMA_VERSION;
+   const v4 = envelope?.schemaVersion === REPLAY_V4_SCHEMA_VERSION;
+   const v5 = envelope?.schemaVersion === REPLAY_V5_SCHEMA_VERSION;
++  const v39 = envelope?.schemaVersion === REPLAY_V39_SCHEMA_VERSION;
+   const v6 = envelope?.schemaVersion === REPLAY_V6_SCHEMA_VERSION;
+   const v7 = envelope?.schemaVersion === REPLAY_V7_SCHEMA_VERSION;
+   const v8 = envelope?.schemaVersion === REPLAY_V8_SCHEMA_VERSION;
+@@ -220,7 +222,7 @@
+     'support',
+     'activeCondition',
+     'learnerIntents',
+-    ...(v2 || v3 || v4 || v5 || v6 || v7 || v8 || v9 || v10 ? ['taskContext'] : []),
++    ...(v2 || v3 || v4 || v5 || v39 || v6 || v7 || v8 || v9 || v10 ? ['taskContext'] : []),
+   ], 'replay envelope');
+   assertContentIdentityShape(envelope.contentIdentity);
+   assertExactKeys(envelope.episodeDefinition, ['id', 'revision'], 'episodeDefinition');
+@@ -258,7 +260,7 @@
+       throw new TypeError('replay v4 is reserved for exact Plan 35 recipe context');
+     }
+   }
+-  if (v5) {
++  if (v5 || v39) {
+     const c = envelope.taskContext;
+     assertExactKeys(c, [
+       'practiceSetId', 'practiceSetRevision', 'itemId', 'fixtureId', 'authoringRevision',
+@@ -274,7 +276,7 @@
+       || c.taskDataId !== 'plan36-like-denominator-takeaway'
+       || c.taskDataRevision !== '1'
+       || c.practiceSetId !== 'like-denominator-subtraction-vetted-set'
+-      || c.practiceSetRevision !== '1'
++      || c.practiceSetRevision !== (v39 ? '2' : '1')
+       || c.authoringRevision !== 'plan36-record-v1') {
+       throw new TypeError('replay v5 is reserved for exact Plan 36 subtraction context');
+     }
+@@ -637,7 +639,7 @@
+       : state.episodeDefinition.id === 'phase-3-reusable-subtraction-recipes'
+       ? REPLAY_V6_SCHEMA_VERSION
+       : state.episodeDefinition.id === 'phase-3-like-denominator-takeaway-subtraction'
+-        ? REPLAY_V5_SCHEMA_VERSION
++        ? (state.taskContext?.practiceSetRevision === '2' ? REPLAY_V39_SCHEMA_VERSION : REPLAY_V5_SCHEMA_VERSION)
+         : state.episodeDefinition.id === 'phase-3-nested-renaming-addition'
+           ? REPLAY_V3_SCHEMA_VERSION
+           : state.episodeDefinition.id === 'phase-3-reusable-addition-recipes'
+@@ -818,7 +820,7 @@
+     for (const intent of envelope.learnerIntents) state = applyIntent(state,intent);
+     return state;
+   }
+-  if (![REPLAY_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
++  if (![REPLAY_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V39_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
+     throw new Error('unsupported replay envelope version');
+   }
+   assertReplayEnvelopeShape(envelope);
+@@ -854,6 +856,7 @@
+       || envelope.schemaVersion === REPLAY_V3_SCHEMA_VERSION
+       || envelope.schemaVersion === REPLAY_V4_SCHEMA_VERSION
+       || envelope.schemaVersion === REPLAY_V5_SCHEMA_VERSION
++      || envelope.schemaVersion === REPLAY_V39_SCHEMA_VERSION
+       || envelope.schemaVersion === REPLAY_V6_SCHEMA_VERSION
+       || envelope.schemaVersion === REPLAY_V7_SCHEMA_VERSION
+       || envelope.schemaVersion === REPLAY_V8_SCHEMA_VERSION
+@@ -862,6 +865,7 @@
+       taskContext: envelope.taskContext,
+       allowCompatibilityPair: envelope.schemaVersion !== REPLAY_V4_SCHEMA_VERSION
+         && envelope.schemaVersion !== REPLAY_V5_SCHEMA_VERSION
++        && envelope.schemaVersion !== REPLAY_V39_SCHEMA_VERSION
+         && envelope.schemaVersion !== REPLAY_V6_SCHEMA_VERSION
+         && envelope.schemaVersion !== REPLAY_V9_SCHEMA_VERSION
+         && envelope.taskContext.practiceSetId === null
+--- /dev/null
++++ b/tests/plan113-fixture-proof.test.js
+@@ -0,0 +1,9 @@
++import {test,expect} from 'vitest';
++import {PLAN35_PROOF_RECORDS,PLAN35_PROOF_SET,PLAN35_ADDITION_RECIPE_RECORDS,findPlan35RecipeAssociationSet} from '../src/content/data/plan35-addition-recipe-records.js';import {PLAN36_PROOF_RECORDS,PLAN36_PROOF_SET,PLAN36_SUBTRACTION_RECORDS,findPlan36SubtractionAssociationSet} from '../src/content/data/plan36-like-denominator-subtraction-records.js';
++import {resolveCuratedFixture,resolveAuthoredContent} from '../src/content/authored-content-catalog.js';import {buildCuratedProblem} from '../src/content/generator.js';import {resolvePlan35AdditionRecipeContext} from '../src/content/plan35-addition-recipe-task.js';import {resolvePlan36LikeDenominatorSubtractionContext} from '../src/content/plan36-like-denominator-takeaway-task.js';
++import {PLAN35_REUSABLE_ADDITION_RECIPES_EPISODE_DEFINITION as d35,PLAN36_LIKE_DENOMINATOR_SUBTRACTION_EPISODE_DEFINITION as d36} from '../src/interaction/episode-definition.js';import {createEpisode,applyIntent} from '../src/interaction/episode.js';import {createReplayEnvelope,replayEpisode} from '../src/interaction/replay.js';import {addAtCommonDenominator,convertToDenominator,equalFractions} from '../src/math/index.js';
++const m=x=>({kind:'fraction',numerator:BigInt(x.numerator),denominator:BigInt(x.denominator)}),f=x=>({kind:'fraction',numerator:String(x.numerator),denominator:String(x.denominator)});
++test('15 additive records complete and replay under v8 preserving v7',()=>{expect(PLAN35_PROOF_SET.itemIds).toHaveLength(36);expect(findPlan35RecipeAssociationSet('plan35-construct-half-fifth-10').revision).toBe('7');for(const r of [...PLAN35_ADDITION_RECIPE_RECORDS.filter(r=>PLAN35_PROOF_SET.itemIds.includes(r.itemId)),...PLAN35_PROOF_RECORDS]){const fixture=resolveCuratedFixture(r.fixtureId,r.authoringRevision);expect(fixture).toBeTruthy();let instance=buildCuratedProblem({fixture,selector:fixture.selector,overlays:fixture.overlays,profileId:fixture.profileId,candidate:{left:fixture.left,right:fixture.right,reviewedTransitions:[]}}),ctx=resolvePlan35AdditionRecipeContext(instance,r.itemId,{practiceSetId:PLAN35_PROOF_SET.id,practiceSetRevision:'8'});if(PLAN35_PROOF_RECORDS.includes(r))expect(()=>resolvePlan35AdditionRecipeContext(instance,r.itemId,{practiceSetId:PLAN35_PROOF_SET.id,practiceSetRevision:'7'})).toThrow();let s=createEpisode({instance,episodeDefinition:d35,taskContext:ctx});s=applyIntent(s,{type:'acknowledge-encounter'});if(ctx.patternId.endsWith('identify-side-construct'))s=applyIntent(s,{type:'select-renaming-side',side:ctx.requiredSides[0]});for(const side of ctx.requiredSides){let converted=f(convertToDenominator(m(instance.operands[side].initialForm),BigInt(ctx.targetDenominator)));if(ctx.patternId.endsWith('inspect-keep-repair')){let ok=equalFractions(m(ctx.candidates[side]),m(instance.operands[side].initialForm));s=applyIntent(s,ok?{type:'keep-inspected-form'}:{type:'repair-inspected-form',numerator:converted.numerator});}else s=applyIntent(s,{type:'submit-equivalent-form',proposed:converted});}let sum=addAtCommonDenominator(m(instance.operands.left.initialForm),m(instance.operands.right.initialForm),BigInt(ctx.targetDenominator));s=applyIntent(s,{type:'submit-operation-result',proposed:f(sum)});s=applyIntent(s,{type:'finish-compact-episode'});expect(replayEpisode(createReplayEnvelope(s))).toEqual(s);}});
++test('26 subtraction candidates use v2 and v39 without widening old v5',()=>{expect(PLAN36_PROOF_SET.itemIds).toHaveLength(34);expect(findPlan36SubtractionAssociationSet(PLAN36_SUBTRACTION_RECORDS[0].itemId).revision).toBe('1');for(const r of [...PLAN36_SUBTRACTION_RECORDS,...PLAN36_PROOF_RECORDS]){const a=resolveAuthoredContent(r.fixtureId,r.authoringRevision);expect(a).toBeTruthy();const ctx=resolvePlan36LikeDenominatorSubtractionContext(a.instance,r.itemId,{practiceSetId:PLAN36_PROOF_SET.id,practiceSetRevision:'2'});if(PLAN36_PROOF_RECORDS.includes(r))expect(()=>resolvePlan36LikeDenominatorSubtractionContext(a.instance,r.itemId,{practiceSetId:PLAN36_PROOF_SET.id,practiceSetRevision:'1'})).toThrow();let s=createEpisode({instance:a.instance,episodeDefinition:d36,taskContext:ctx});s=applyIntent(s,{type:'mark-subtrahend-amount'});s=applyIntent(s,{type:'submit-subtraction-result',proposed:{kind:'fraction',numerator:String(+r.leftNumerator- +r.rightNumerator),denominator:r.denominator}});s=applyIntent(s,{type:'finish-compact-episode'});const env=createReplayEnvelope(s);expect(env.schemaVersion).toBe('fractionflow.episode-replay/v39');expect(replayEpisode(env)).toEqual(s);expect(()=>replayEpisode({...env,schemaVersion:'fractionflow.episode-replay/v5'})).toThrow();}});
++import {materializePlan36LikeDenominatorSubtractionRecords,materializePlan36ProofRecords} from '../src/content/authored-problem-materializer.js';
++test('strict old and candidate batch contracts reject padding and alterations',()=>{expect(()=>materializePlan36LikeDenominatorSubtractionRecords([...PLAN36_SUBTRACTION_RECORDS,...PLAN36_PROOF_RECORDS])).toThrow();let changed=structuredClone(PLAN36_PROOF_RECORDS);changed[0].rightNumerator='99';expect(()=>materializePlan36ProofRecords(changed)).toThrow();expect(()=>materializePlan36ProofRecords([...PLAN36_PROOF_RECORDS,PLAN36_PROOF_RECORDS[0]])).toThrow();expect(materializePlan36ProofRecords()).toHaveLength(26);});

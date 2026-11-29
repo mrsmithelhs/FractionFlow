@@ -10,10 +10,11 @@ import {
   MATERIALIZED_PLAN32_ADDITIONS,
   MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS,
   MATERIALIZED_PLAN36_SUBTRACTIONS,
+  MATERIALIZED_PLAN36_PLAN113,
 } from './authored-problem-materializer.js';
 import { deepFreeze } from './schema.js';
 import { PLAN18_NESTED_ADDITION_RECORDS } from './data/plan18-nested-addition-records.js';
-import { PLAN35_ADDITION_RECIPE_FIXTURES, PLAN35_ADDITION_RECIPE_RECORDS } from './data/plan35-addition-recipe-records.js';
+import { PLAN35_ADDITION_RECIPE_FIXTURES, PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PLAN113_FIXTURES, PLAN35_PLAN113_RECORDS } from './data/plan35-addition-recipe-records.js';
 import { PLAN40_SUBTRACTION_RECIPE_FIXTURES, PLAN40_SUBTRACTION_RECIPE_RECORDS } from './data/plan40-reusable-subtraction-recipes-records.js';
 import {
   PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
@@ -44,7 +45,7 @@ const plan18ByIdentity = new Map(PLAN18_NESTED_ADDITION_RECORDS.map((record) => 
   const content = buildCuratedProblem({ fixture, selector: fixture.selector, overlays: [], profileId: 'curated-review', candidate: { left: fixture.left, right: fixture.right, reviewedTransitions: [] } });
   return [identityKey(record.fixtureId, record.authoringRevision), deepFreeze({ itemId: record.itemId, fixtureId: record.fixtureId, authoringRevision: record.authoringRevision, taskDataRevision: record.taskDataRevision, fixture, content })];
 }));
-const plan36ByIdentity = new Map(MATERIALIZED_PLAN36_SUBTRACTIONS.map((entry) => [
+const plan36ByIdentity = new Map([...MATERIALIZED_PLAN36_SUBTRACTIONS, ...MATERIALIZED_PLAN36_PLAN113].map((entry) => [
   identityKey(entry.fixtureId, entry.authoringRevision), entry,
 ]));
 const legacyByIdentity = new Map(LEGACY_AUTHORED_IDENTITIES.map((entry) => [
@@ -77,7 +78,7 @@ for (const item of MATERIALIZED_PLAN17_ADDITIONS) {
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, item.fixture);
 }
-for (const fixture of PLAN35_ADDITION_RECIPE_FIXTURES) {
+for (const fixture of [...PLAN35_ADDITION_RECIPE_FIXTURES, ...PLAN35_PLAN113_FIXTURES]) {
   const key = identityKey(fixture.id, fixture.authoringRevision);
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, fixture);
@@ -87,12 +88,12 @@ for (const fixture of PLAN40_SUBTRACTION_RECIPE_FIXTURES) {
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, fixture);
 }
-for (const item of MATERIALIZED_PLAN36_SUBTRACTIONS) {
+for (const item of [...MATERIALIZED_PLAN36_SUBTRACTIONS, ...MATERIALIZED_PLAN36_PLAN113]) {
   const key = identityKey(item.fixtureId, item.authoringRevision);
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, item.fixture);
 }
-const plan35RecipeContentByIdentity = new Map(PLAN35_ADDITION_RECIPE_RECORDS
+const plan35RecipeContentByIdentity = new Map([...PLAN35_ADDITION_RECIPE_RECORDS, ...PLAN35_PLAN113_RECORDS]
   .filter((record) => record.fixtureProfileId)
   .map((record) => {
   const key = identityKey(record.fixtureId, record.authoringRevision);

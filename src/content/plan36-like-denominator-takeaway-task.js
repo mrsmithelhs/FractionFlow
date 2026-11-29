@@ -16,6 +16,7 @@ import {
   PLAN36_SUBTRACTION_RECIPE_ID,
   PLAN36_SUBTRACTION_RECIPE_REVISION,
   PLAN36_SUBTRACTION_RECORDS,
+  PLAN36_PLAN113_RECORDS,
   PLAN36_SUBTRACTION_SELECTOR,
   PLAN36_SUBTRACTION_TASK_DATA_ID,
   PLAN36_SUBTRACTION_TASK_DATA_REVISION,
@@ -116,7 +117,7 @@ export function validatePlan36LikeDenominatorSubtractionRecord(instance, record)
 }
 
 function recordFor(instance, itemId) {
-  const matches = PLAN36_SUBTRACTION_RECORDS.filter((record) => (
+  const matches = [...PLAN36_SUBTRACTION_RECORDS, ...PLAN36_PLAN113_RECORDS].filter((record) => (
     record.itemId === itemId
       && record.fixtureId === instance?.provenance?.fixtureId
       && record.authoringRevision === instance?.provenance?.authoringRevision
