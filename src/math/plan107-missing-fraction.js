@@ -10,3 +10,22 @@ export function gradePlan107(task,draft){
  const correct=sum*b[1]===b[0]*left[1]*right[1];
  return {status:correct?'correct':'unequal',submitted:correct?{numerator:n,denominator:d||null}:null};
 }
+
+// The chosen denominator has already passed common-denominator validation.
+// Keep scale and equivalence arithmetic in the math layer.
+export function plan107RenameFactors(task, chosen) {
+  const denominator = BigInt(chosen);
+  return Object.fromEntries(['first', 'second'].map((key) => {
+    const original = BigInt(task[key].denominator);
+    if (denominator <= 0n || denominator % original !== 0n) {
+      throw new TypeError('Invalid common denominator for rename');
+    }
+    return [key, Number(denominator / original)];
+  }));
+}
+
+export function plan107RenameMatches(task, chosen, key, numerator) {
+  const factors = plan107RenameFactors(task, chosen);
+  if (!Object.hasOwn(factors, key)) throw new TypeError('Invalid rename field');
+  return numerator === BigInt(task[key].numerator) * BigInt(factors[key]);
+}
