@@ -2,6 +2,8 @@
 
 The owner requested more steps when the given fractions have unlike denominators and flagged the numeric fields and house styling at `eb71826`. The symbolic blank, exact equivalence, missing-role contrast and standalone zero remain part of the task.
 
+The owner subsequently said “I adopt the staged Plan 107 approach and house-style repair for implementation” at design pin `574b057`. Requirement 0 will verify the mechanism and fit limits before source work. Rendered acceptance, default exposure and release remain separate.
+
 ## What the pinned browser shows
 
 At 360×740, the numerator and denominator are stacked inside a large, default-bordered fieldset. The fields use browser-default borders and the review-wave sizing, with neither field carrying the shared `fraction-control` class. Check and Help also use generic review-wave button styling inside the ordinary app shell. See [baseline screenshot](repair-01-baseline-360.png). This explains the obvious presentation mismatch. The report did not specify which numeric action failed.
