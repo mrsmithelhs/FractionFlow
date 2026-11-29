@@ -7,8 +7,9 @@ export function mount107Staged(
   apply,
   onNext,
   nextLabel = 'Next problem',
+  project = project107Staged,
 ) {
-  const { task, factors } = project107Staged(state),
+  const { task, factors } = project(state),
     el = (tag, text) => {
       const x = document.createElement(tag);
       if (text !== undefined) {
@@ -24,7 +25,7 @@ export function mount107Staged(
   const dispatch = (intent, focus) => {
     const prior = state.stage;
     state = apply(intent);
-    mount107Staged(root, state, apply, onNext, nextLabel);
+    mount107Staged(root, state, apply, onNext, nextLabel, project);
     root
       .querySelector(
         `[data-focus="${state.stage !== prior ? 'heading' : focus}"]`,

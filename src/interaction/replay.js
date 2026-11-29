@@ -1,3 +1,4 @@
+import { createPlan113Missing, applyPlan113Missing } from './plan113-missing-bank.js';
 import { createPlan112Staged, applyPlan112Staged } from './plan112-staged.js';
 import {createMeasureR2,applyMeasureR2} from './plan108-measure-r2.js';
 import {create107Staged,apply107Staged} from './plan107-staged.js';
@@ -512,6 +513,7 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if (state?.plan113Missing === true) { const envelope={schemaVersion:'fractionflow.episode-replay/v36',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 113 missing state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
   if (state?.plan108measureR2 === true) { const envelope={schemaVersion:'fractionflow.episode-replay/v34',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Revised measuring state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
   if(state?.plan107staged===true){const envelope={schemaVersion:'fractionflow.episode-replay/v33',identity:state.identity,learnerIntents:state.intents};if(!sameJson(replayEpisode(envelope),state))throw new TypeError('Plan 107 staged state does not match intents');assertJsonSafe(envelope,'replay envelope');return deepFreeze(envelope);}
   if (state?.plan108division===true) { const envelope={schemaVersion:'fractionflow.episode-replay/v32',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 108 state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
@@ -660,6 +662,7 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v36') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v36'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 113 intents'); return envelope.learnerIntents.reduce(applyPlan113Missing,createPlan113Missing(envelope.identity)); }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v34') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v34'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid revised measuring intents'); return envelope.learnerIntents.reduce(applyMeasureR2,createMeasureR2(envelope.identity)); }
   if(envelope.schemaVersion==='fractionflow.episode-replay/v33'){assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v33');if(!Array.isArray(envelope.learnerIntents))throw new TypeError('Invalid staged Plan 107 intents');return envelope.learnerIntents.reduce(apply107Staged,create107Staged(envelope.identity));}
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v32') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v32'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 108 intents'); return envelope.learnerIntents.reduce(applyDivision,createDivision(envelope.identity)); }
@@ -746,7 +749,7 @@ export function replayEpisode(envelope) {
     if (envelope.episodeDefinition.id !== PLAN72_ID || envelope.episodeDefinition.revision !== '1') throw new TypeError('invalid v16 definition');
     const c=validatePlan72Context(envelope.taskContext);
     if (!sameJson(plan72Identity(c),envelope.contentIdentity) || !Array.isArray(envelope.learnerIntents)) throw new TypeError('invalid v16 identity or intents');
-    let state=createEpisode({episodeDefinition:getEpisodeDefinition(PLAN72_ID,'1'),taskContext:resolvePlan72Context(c.itemId),support:envelope.support,activeCondition:envelope.activeCondition});
+    let state=createEpisode({episodeDefinition:getEpisodeDefinition(PLAN72_ID,'1'),taskContext:resolvePlan72Context(c.itemId,c.setRevision),support:envelope.support,activeCondition:envelope.activeCondition});
     for (const intent of envelope.learnerIntents) state=applyIntent(state,intent);
     return state;
   }
@@ -757,7 +760,7 @@ export function replayEpisode(envelope) {
     const context = validatePlan59Context(envelope.taskContext);
     if (!sameJson(plan59Identity(context), envelope.contentIdentity) || !Array.isArray(envelope.learnerIntents)) throw new TypeError('invalid v15 identity or intents');
     let state = createEpisode({ episodeDefinition: getEpisodeDefinition('phase-4-directed-number-line-endpoint', '1'),
-      taskContext: resolvePlan59Context(context.itemId), support: envelope.support, activeCondition: envelope.activeCondition });
+      taskContext: resolvePlan59Context(context.itemId,context.setRevision), support: envelope.support, activeCondition: envelope.activeCondition });
     for (const intent of envelope.learnerIntents) state = applyIntent(state, intent);
     return state;
   }
@@ -798,7 +801,7 @@ export function replayEpisode(envelope) {
     assertExactKeys(envelope.contentIdentity, ['schemaVersion', 'id', 'source', 'reconstruction'], 'replay v12 identity');
     assertExactKeys(envelope.contentIdentity.reconstruction, ['kind', 'setId', 'setRevision', 'itemId', 'itemRevision'], 'replay v12 reconstruction');
     if (!sameJson(plan51Identity(c), envelope.contentIdentity) || !Array.isArray(envelope.learnerIntents)) throw new TypeError('invalid v12 identity or intents');
-    let state = createEpisode({ episodeDefinition: getEpisodeDefinition('phase-4-fraction-distance', '1'), taskContext: resolvePlan51Context(c.itemId), support: envelope.support, activeCondition: envelope.activeCondition });
+    let state = createEpisode({ episodeDefinition: getEpisodeDefinition('phase-4-fraction-distance', '1'), taskContext: resolvePlan51Context(c.itemId,c.setRevision), support: envelope.support, activeCondition: envelope.activeCondition });
     for (const intent of envelope.learnerIntents) state = applyIntent(state, intent);
     return state;
   }
@@ -811,7 +814,7 @@ export function replayEpisode(envelope) {
     assertExactKeys(envelope.contentIdentity.reconstruction,['kind','setId','setRevision','itemId','itemRevision'],'replay v11 reconstruction');
     if (!sameJson(plan50Identity(c),envelope.contentIdentity)) throw new TypeError('invalid v11 identity');
     if (!Array.isArray(envelope.learnerIntents)) throw new TypeError('invalid v11 intents');
-    let state = createEpisode({episodeDefinition:getEpisodeDefinition('phase-4-number-line-collection','1'),taskContext:resolvePlan50Context(c.itemId),support:envelope.support,activeCondition:envelope.activeCondition});
+    let state = createEpisode({episodeDefinition:getEpisodeDefinition('phase-4-number-line-collection','1'),taskContext:resolvePlan50Context(c.itemId,c.setRevision),support:envelope.support,activeCondition:envelope.activeCondition});
     for (const intent of envelope.learnerIntents) state = applyIntent(state,intent);
     return state;
   }

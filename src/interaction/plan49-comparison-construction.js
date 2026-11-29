@@ -12,8 +12,8 @@ const form = f => createFraction(BigInt(f.numerator), BigInt(f.denominator));
 const whole = value => typeof value === 'string' && /^(0|[1-9][0-9]{0,29})$/.test(value);
 const fail = message => { throw new TypeError(message); };
 
-export function resolvePlan49Context(itemId) {
-  return deepFreeze({ ...resolvePlan45ComparisonContext(itemId), definitionRevision: '2' });
+export function resolvePlan49Context(itemId, setOptions = {}) {
+  return deepFreeze({ ...resolvePlan45ComparisonContext(itemId, setOptions), definitionRevision: '2' });
 }
 export function validatePlan49Context(context) {
   if (!context || context.definitionRevision !== '2') fail('Plan 49 requires revision 2 context');
