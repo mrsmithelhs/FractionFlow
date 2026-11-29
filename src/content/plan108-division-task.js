@@ -15,3 +15,22 @@ export function resolveDivision(identity){
  if(!record) throw new TypeError('Unknown division item');
  return record;
 }
+
+const revisedMeasures = [
+  [3, 1, 4], [1, 1, 2], [2, 1, 3], [2, 2, 3], [2, 1, 4],
+  [2, 2, 5], [3, 1, 2], [3, 3, 4], [1, 1, 5],
+];
+export const PLAN108_MEASURE_R2 = Object.freeze(revisedMeasures.map(([total, numerator, divisor], index) => Object.freeze({
+  itemId: `division-measure-r2-${String(index + 1).padStart(2, '0')}`,
+  revision: '2', mode: 'measure', total, numerator, divisor,
+})));
+export const PLAN108_MEASURE_R2_TYPE = Object.freeze({
+  id: 'plan108-measure-r2', family: 'introductory-division',
+  items: Object.freeze(PLAN108_MEASURE_R2.map(record => Object.freeze({id: record.itemId, revision: record.revision}))),
+});
+export function resolveMeasureR2(identity) {
+  if (!identity || Object.keys(identity).sort().join(',') !== 'itemId,revision' || identity.revision !== '2') throw new TypeError('Invalid revised measuring identity');
+  const task = PLAN108_MEASURE_R2.find(record => record.itemId === identity.itemId);
+  if (!task) throw new TypeError('Unknown revised measuring item');
+  return task;
+}

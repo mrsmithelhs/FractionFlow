@@ -18,3 +18,21 @@ export function gradeDivision(task,draft){
  const target=createFraction(BigInt(answer.numerator),BigInt(answer.denominator));
  return {status:compareFractions(candidate,target)===0?'correct':'unequal',submitted:{numerator:draft.numerator,denominator:draft.denominator}};
 }
+
+export function projectMeasureR2(task) {
+  const {total, numerator, divisor} = task || {};
+  if (![total, numerator, divisor].every(Number.isSafeInteger) || total < 1 || total > 3 || divisor < 2 || divisor > 5 || numerator < 1 || numerator >= divisor) throw new TypeError('Invalid measuring operands');
+  const cells = total * divisor;
+  if (cells > 12 || cells % numerator !== 0) throw new TypeError('Measuring task requires a bounded whole count');
+  const count = cells / numerator;
+  const meterMarks = Array.from({length: total + 1}, (_, index) => index * divisor);
+  const groupMarks = Array.from({length: count + 1}, (_, index) => index * numerator);
+  const crossings = meterMarks.slice(1, -1).filter(mark => mark % numerator !== 0);
+  return {cells, count, partsPerLength: numerator, partsPerMeter: divisor, meterMarks, groupMarks, crossings};
+}
+export function gradeMeasureR2(task, draft) {
+  if (typeof draft.count !== 'string') throw new TypeError('Invalid measuring draft');
+  if (!draft.count) return {status: 'incomplete'};
+  if (!digits.test(draft.count)) return {status: 'malformed'};
+  return {status: BigInt(draft.count) === BigInt(projectMeasureR2(task).count) ? 'correct' : 'unequal', submitted: draft.count};
+}

@@ -1,3 +1,5 @@
+import {PLAN108_MEASURE_R2_TYPE} from '../content/plan108-division-task.js';
+import {createMeasureR2,applyMeasureR2} from '../interaction/plan108-measure-r2.js';
 import {PLAN107_STAGED_TYPE,create107Staged,apply107Staged} from '../interaction/plan107-staged.js';
 import {mount107Staged} from '../render/plan107-staged.js';
 import {PLAN108_TYPES} from '../content/plan108-division-task.js';
@@ -474,12 +476,14 @@ export function createFractionFlowApp({
   stagedReview = null,
   missingReview = null,
   divisionReview = null,
+  measureR2Review = null,
   initialSupportLevelId = getDefaultSupportLevel().id,
 } = {}) {
   const sessionHooks = { ...practiceRecordHooks, ...sessionTestHooks };
   if (!root) throw new Error('app root element is required');
   if (stagedReview && (!import.meta.env.DEV || !['fd','df'].includes(stagedReview.direction) || !Number.isInteger(stagedReview.sample))) throw new TypeError('Invalid staged review');
   if (missingReview && (!import.meta.env.DEV || (missingReview.staged !== undefined && typeof missingReview.staged !== 'boolean') || !Number.isInteger(missingReview.sample) || missingReview.sample < 1 || missingReview.sample > 6)) throw new TypeError('Invalid missing fraction review');
+  if (measureR2Review && (!import.meta.env.DEV || !Number.isInteger(measureR2Review.sample) || measureR2Review.sample < 1 || measureR2Review.sample > 9)) throw new TypeError('Invalid revised measuring review');
   if (divisionReview && (!import.meta.env.DEV || !['share','measure'].includes(divisionReview.mode) || !Number.isInteger(divisionReview.sample) || divisionReview.sample < 1 || divisionReview.sample > 6)) throw new TypeError('Invalid division review');
   if (!['compact', 'historical-flat'].includes(entryMode)) throw new TypeError('unknown entry mode');
   const rotationDay = entryTestHooks.rotationDay ?? DOCUMENT_ROTATION_DAY;
@@ -1110,6 +1114,7 @@ export function createFractionFlowApp({
       ariaLabel: STRINGS.app.readSteps,
       className: 'app-secondary-button',
       onClick: () => {
+        if(state?.plan108measureR2){state=applyMeasureR2(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan108division){state=applyDivision(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan109staged){state=applyStaged(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         captureDecideDraft();
@@ -1383,6 +1388,7 @@ export function createFractionFlowApp({
   function registeredItemEpisode(practiceType, index) {
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
+    if (measureR2Review && practiceType === PLAN108_MEASURE_R2_TYPE) return {item,instance:null,state:createMeasureR2({itemId:item.id,revision:item.revision})};
     if (divisionReview && PLAN108_TYPES.includes(practiceType) && practiceType.id===`plan108-${divisionReview.mode}`) return {item,instance:null,state:createDivision({itemId:item.id,revision:item.revision})};
     if (missingReview?.staged && practiceType === PLAN107_STAGED_TYPE) return {item,instance:null,state:create107Staged({itemId:item.id,revision:item.revision})};
     if (missingReview && practiceType === PLAN107_TYPE) return {item,instance:null,state:createPlan107({itemId:item.id,revision:item.revision})};
@@ -1410,8 +1416,8 @@ export function createFractionFlowApp({
     selectedPracticeType = practiceType;
     activePracticeItemIndex = itemIndex;
     state = candidateState;
-    if (state.plan104 || state.plan109staged || state.plan107 || state.plan107staged || state.plan108division) recordController?.retire();
-    if (!deferRecord && !state.plan104 && !state.plan109staged && !state.plan107 && !state.plan107staged && !state.plan108division) {
+    if (state.plan104 || state.plan109staged || state.plan107 || state.plan107staged || state.plan108division || state.plan108measureR2) recordController?.retire();
+    if (!deferRecord && !state.plan104 && !state.plan109staged && !state.plan107 && !state.plan107staged && !state.plan108division && !state.plan108measureR2) {
       const remembering = recordController?.install(state, magnitudeSession);
       if (recordEpisodeNotice) recordEpisodeNotice.textContent = isPlan45ComparisonEpisode(state) && recordController?.snapshot().enabled && !remembering ? 'A new problem is needed before activity can be remembered.' : '';
     }
@@ -1517,7 +1523,7 @@ export function createFractionFlowApp({
   }
 
   function computeProgressionDescriptor() {
-    if ((state?.plan104 || state?.plan109staged || state?.plan107 || state?.plan107staged || state?.plan108division) && selectedPracticeType && activePracticeItemIndex !== null && ((state.plan107 || state.plan107staged || state.plan108division) ? state.status==='resolved' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
+    if ((state?.plan104 || state?.plan109staged || state?.plan107 || state?.plan107staged || state?.plan108division || state?.plan108measureR2) && selectedPracticeType && activePracticeItemIndex !== null && ((state.plan107 || state.plan107staged || state.plan108division || state.plan108measureR2) ? state.status==='resolved' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
       const generation=currentEpisodeGeneration, hasNext=activePracticeItemIndex<selectedPracticeType.items.length-1;
       return {phase:'resolved-comparison',actionKind:hasNext?'advance':'return',label:hasNext?STRINGS.app.nextProblemButton:STRINGS.app.returnButton,notice:hasNext?null:STRINGS.app.problemsExhausted,onAction:()=>hasNext?advanceToNextItem(generation):returnFromCompletedSet(generation)};
     }
@@ -2189,12 +2195,12 @@ export function createFractionFlowApp({
 
   function render({ skipDraftCapture = false } = {}) {
     if (!mounted || !state) return;
-    if (state.plan108division) {
+    if (state.plan108division || state.plan108measureR2) {
       setHidden(appRoot.querySelector('.app-view-controls'),false);setHidden(helpButton,true);setHidden(replayButton,true);
       visualView=state.view==='picture';updateViewVisibility();
       const host=visualView?visualHost:linearHost,other=visualView?linearHost:visualHost;other.replaceChildren();host.replaceChildren();const scene=makeElement('div','review-wave plan108-division');host.append(scene);
       const generation=currentEpisodeGeneration;
-      const apply=intent=>{if(generation!==currentEpisodeGeneration || !scene.isConnected || !host.contains(scene))throw new Error('stale episode');state=applyDivision(state,intent);return state;};
+      const apply=intent=>{if(generation!==currentEpisodeGeneration || !scene.isConnected || !host.contains(scene))throw new Error('stale episode');state=state.plan108measureR2 ? applyMeasureR2(state,intent) : applyDivision(state,intent);return state;};
       const onNext=()=>{if(generation===currentEpisodeGeneration)computeProgressionDescriptor().onAction?.();};
       mountDivision108(scene,state,apply,onNext,activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton);return;
     }
@@ -2875,6 +2881,7 @@ export function createFractionFlowApp({
         }
       }
       mounted = true;
+      if(measureR2Review){const index=measureR2Review.sample-1,prepared=registeredItemEpisode(PLAN108_MEASURE_R2_TYPE,index);installFreshEpisode(PLAN108_MEASURE_R2_TYPE,index,prepared.state,{focusEpisode:true});return this;}
       if(divisionReview){const type=PLAN108_TYPES.find(t=>t.id===`plan108-${divisionReview.mode}`),index=divisionReview.sample-1,prepared=registeredItemEpisode(type,index);installFreshEpisode(type,index,prepared.state,{focusEpisode:true});return this;}
       if(missingReview){const type=missingReview.staged?PLAN107_STAGED_TYPE:PLAN107_TYPE,index=missingReview.sample-1,prepared=registeredItemEpisode(type,index);installFreshEpisode(type,index,prepared.state,{focusEpisode:true});return this;}
       if(stagedReview){const type=PLAN109_STAGED_TYPES[stagedReview.direction==='fd'?0:1],index=stagedReview.sample-1;if(index<0||index>=type.items.length)throw new TypeError('Invalid staged sample');const prepared=registeredItemEpisode(type,index);installFreshEpisode(type,index,prepared.state,{focusEpisode:true});return this;}
