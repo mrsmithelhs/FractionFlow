@@ -1,3 +1,6 @@
+import {PLAN107_TYPE} from '../content/plan107-missing-fraction-task.js';
+import {createPlan107,applyPlan107} from '../interaction/plan107-missing-fraction-episode.js';
+import {mountPlan107} from '../render/plan107-missing-fraction.js';
 import {PLAN109_STAGED_TYPES,createStaged,applyStaged} from '../interaction/plan109-staged.js';
 import {mountStaged109} from '../render/plan109-staged.js';
 import { resolvePlan82Context } from '../content/plan82-mixed-subtraction-task.js';
@@ -464,11 +467,13 @@ export function createFractionFlowApp({
   rendererPreflight = false,
   reviewStartIndex = 0,
   stagedReview = null,
+  missingReview = null,
   initialSupportLevelId = getDefaultSupportLevel().id,
 } = {}) {
   const sessionHooks = { ...practiceRecordHooks, ...sessionTestHooks };
   if (!root) throw new Error('app root element is required');
   if (stagedReview && (!import.meta.env.DEV || !['fd','df'].includes(stagedReview.direction) || !Number.isInteger(stagedReview.sample))) throw new TypeError('Invalid staged review');
+  if (missingReview && (!import.meta.env.DEV || !Number.isInteger(missingReview.sample) || missingReview.sample < 1 || missingReview.sample > 6)) throw new TypeError('Invalid missing fraction review');
   if (!['compact', 'historical-flat'].includes(entryMode)) throw new TypeError('unknown entry mode');
   const rotationDay = entryTestHooks.rotationDay ?? DOCUMENT_ROTATION_DAY;
 
@@ -1370,6 +1375,7 @@ export function createFractionFlowApp({
   function registeredItemEpisode(practiceType, index) {
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
+    if (missingReview && practiceType === PLAN107_TYPE) return {item,instance:null,state:createPlan107({itemId:item.id,revision:item.revision})};
     if (stagedReview && PLAN109_STAGED_TYPES.includes(practiceType)) return {item,instance:null,state:createStaged({itemId:item.id,revision:item.revision})};
     if (practiceType.family && practiceType.id.startsWith('plan104-')) {const definition=getEpisodeDefinition(item.episodeDefinitionId,item.episodeDefinitionRevision);if(definition.adapter!=='plan104'||definition.family!==practiceType.family)throw new TypeError('Invalid Plan 104 definition');return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};}
     const definition = getEpisodeDefinition(item.episodeDefinitionId, item.episodeDefinitionRevision);
@@ -1394,8 +1400,8 @@ export function createFractionFlowApp({
     selectedPracticeType = practiceType;
     activePracticeItemIndex = itemIndex;
     state = candidateState;
-    if (state.plan104 || state.plan109staged) recordController?.retire();
-    if (!deferRecord && !state.plan104 && !state.plan109staged) {
+    if (state.plan104 || state.plan109staged || state.plan107) recordController?.retire();
+    if (!deferRecord && !state.plan104 && !state.plan109staged && !state.plan107) {
       const remembering = recordController?.install(state, magnitudeSession);
       if (recordEpisodeNotice) recordEpisodeNotice.textContent = isPlan45ComparisonEpisode(state) && recordController?.snapshot().enabled && !remembering ? 'A new problem is needed before activity can be remembered.' : '';
     }
@@ -1501,7 +1507,7 @@ export function createFractionFlowApp({
   }
 
   function computeProgressionDescriptor() {
-    if ((state?.plan104 || state?.plan109staged) && selectedPracticeType && activePracticeItemIndex !== null && (state.plan109staged ? state.stage==='done' : completePlan104(state))) {
+    if ((state?.plan104 || state?.plan109staged || state?.plan107) && selectedPracticeType && activePracticeItemIndex !== null && (state.plan107 ? state.status==='resolved' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
       const generation=currentEpisodeGeneration, hasNext=activePracticeItemIndex<selectedPracticeType.items.length-1;
       return {phase:'resolved-comparison',actionKind:hasNext?'advance':'return',label:hasNext?STRINGS.app.nextProblemButton:STRINGS.app.returnButton,notice:hasNext?null:STRINGS.app.problemsExhausted,onAction:()=>hasNext?advanceToNextItem(generation):returnFromCompletedSet(generation)};
     }
@@ -2173,6 +2179,14 @@ export function createFractionFlowApp({
 
   function render({ skipDraftCapture = false } = {}) {
     if (!mounted || !state) return;
+    if (state.plan107) {
+      setHidden(appRoot.querySelector('.app-view-controls'),true);setHidden(helpButton,true);setHidden(replayButton,true);
+      setHidden(visualHost,false);setHidden(linearHost,true);visualHost.replaceChildren();linearHost.replaceChildren();
+      const scene=makeElement('div','review-wave plan107');visualHost.append(scene);const generation=currentEpisodeGeneration;
+      const apply=intent=>{if(generation!==currentEpisodeGeneration||!scene.isConnected||!visualHost.contains(scene))throw new Error('stale episode');state=applyPlan107(state,intent);return state;};
+      const onNext=()=>{if(generation===currentEpisodeGeneration)computeProgressionDescriptor().onAction?.();};
+      mountPlan107(scene,state,apply,onNext,activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton);return;
+    }
     if (state.plan109staged) {
       setHidden(appRoot.querySelector('.app-view-controls'),false);setHidden(helpButton,true);setHidden(replayButton,true);
       visualView=state.view==='picture';updateViewVisibility();
@@ -2835,6 +2849,7 @@ export function createFractionFlowApp({
         }
       }
       mounted = true;
+      if(missingReview){const index=missingReview.sample-1,prepared=registeredItemEpisode(PLAN107_TYPE,index);installFreshEpisode(PLAN107_TYPE,index,prepared.state,{focusEpisode:true});return this;}
       if(stagedReview){const type=PLAN109_STAGED_TYPES[stagedReview.direction==='fd'?0:1],index=stagedReview.sample-1;if(index<0||index>=type.items.length)throw new TypeError('Invalid staged sample');const prepared=registeredItemEpisode(type,index);installFreshEpisode(type,index,prepared.state,{focusEpisode:true});return this;}
       const fragmentPracticeType = rendererPreflight ? null : visiblePracticeTypeFromFragment();
       if (fragmentPracticeType) launchEntryPractice(fragmentPracticeType, { focusEpisode: true });
