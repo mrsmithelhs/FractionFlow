@@ -1,4 +1,4 @@
-import { createPlan100Episode, updatePlan100Episode, plan100Explanation } from '../interaction/plan100-products.js';
+import { createPlan100Episode, updatePlan100Episode, plan100Explanation, plan100GroupingProjection } from '../interaction/plan100-products.js';
 import { stackFractions } from './review-fractions.js';
 const el=(tag,text,attrs={})=>{const e=document.createElement(tag); if(text!==null)e.textContent=text; for(const [k,v] of Object.entries(attrs)) e.setAttribute(k,v); return e;};
 // A scattered set avoids suggesting a particular grouping or selected subset.
@@ -10,16 +10,44 @@ function setPicture(quantity) {
  for(const [cx,cy] of counterPositions.slice(0,quantity)) { const circle=document.createElementNS('http://www.w3.org/2000/svg','circle'); circle.setAttribute('cx',cx); circle.setAttribute('cy',cy); circle.setAttribute('r','8'); svg.append(circle); }
  return svg;
 }
+function arrangeCounters(svg, projection) {
+ const dots=svg.querySelectorAll('circle');
+ const offsets=[[0,0],[-14,-12],[14,-12],[-14,12],[14,12],[0,22]];
+ for (const [groupIndex, group] of projection.groups.entries()) for (const [index, dotIndex] of group.entries()) {
+  // The admitted recipe allows up to 15 counters in a group; compact those
+  // larger clusters instead of assuming the current records' maximum of six.
+  const offset=group.length<=offsets.length ? offsets[index] : [(index%5-2)*10,(Math.floor(index/5)-1)*10];
+  const [x,y]=projection.grouped ? [40+(groupIndex%4)*80+offset[0],40+Math.floor(groupIndex/4)*90+offset[1]] : counterPositions[dotIndex];
+  dots[dotIndex].setAttribute('cx',x); dots[dotIndex].setAttribute('cy',y);
+  dots[dotIndex].setAttribute('r',projection.grouped && group.length>offsets.length?'4':'8');
+ }
+ svg.setAttribute('aria-label',projection.grouped?projection.summary:`${dots.length} ungrouped counters.`);
+}
+function animateCounters(svg, previous) {
+ if(!previous || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ svg.querySelectorAll('circle').forEach((dot,index)=>{
+  const dx=previous[index][0]-Number(dot.getAttribute('cx'));
+  const dy=previous[index][1]-Number(dot.getAttribute('cy'));
+  dot.animate([{transform:`translate(${dx}px, ${dy}px)`},{transform:'translate(0px, 0px)'}],{duration:320,easing:'ease-in-out'});
+ });
+}
 export function mountPlan100(root,{kind,record,onNext=()=>{}}) {
- let state=createPlan100Episode(kind,record,kind==='product'?'structured':'legacy');
- const dispatch=a=>{state=updatePlan100Episode(state,a); draw(); stackFractions(root); const target=a.type==='check' ? (state.status==='accepted'?'next':'check') : a.type==='form'?'form':a.type==='view'?(a.view==='visual'?'linear':'visual'):a.type==='help'?'help':null; if(target) root.querySelector(`[data-focus="${target}"]`)?.focus();};
+ let state=createPlan100Episode(kind,record,kind==='product'?'structured':'grouping');
+ const picture=kind==='set'?setPicture(record.quantity):null;
+ const live=el('p','',{class:'p100-announcement','aria-live':'polite','aria-atomic':'true'});
+ const dispatch=a=>{const previous=a.type==='group' && state.view==='visual' ? [...picture.querySelectorAll('circle')].map(dot=>[Number(dot.getAttribute('cx')),Number(dot.getAttribute('cy'))]) : null; state=updatePlan100Episode(state,a); draw(); stackFractions(root); if(a.type==='group' && state.view==='visual') animateCounters(picture,previous); const target=a.type==='check' ? (state.status==='accepted'?'next':'check') : a.type==='form'?'form':a.type==='view'?(a.view==='visual'?'linear':'visual'):a.type==='help'?'help':a.type==='group'?'group':null; if(target) root.querySelector(`[data-focus="${target}"]`)?.focus(); if(a.type==='group' && state.grouped) requestAnimationFrame(()=>{if(state.grouped && live.isConnected) live.textContent=plan100GroupingProjection(state).summary;});};
  function draw(){
   root.replaceChildren(); const r=record, accepted=state.status==='accepted';
   root.append(el('h1',kind==='product'?`How long are ${r.quantity} lengths that each measure ${r.a}/${r.b} meter?`:`What is ${r.a}/${r.b} of ${r.quantity} counters?`));
   const view=state.view==='visual'?'linear':'visual'; const toggle=el('button',view==='linear'?'Read the steps':'Show the picture',{type:'button','data-focus':view}); toggle.addEventListener('click',()=>dispatch({type:'view',view})); root.append(toggle);
   if(state.view==='visual' && kind==='product') { const figure=el('div',null,{class:'reference',role:'img','aria-label':`One length is ${r.a} of ${r.b} equal parts of one meter. There are ${r.quantity} equal lengths.`}); for(let i=0;i<r.b;i++)figure.append(el('span',null,{class:i<r.a?'part filled':'part'})); root.append(el('p','One length, shown against one meter:'),figure,el('p',`${r.quantity} equal lengths`)); }
-  else if(state.view==='visual' && kind==='set' && !accepted) root.append(setPicture(r.quantity));
+  else if(state.view==='visual' && kind==='set' && !accepted) { arrangeCounters(picture,plan100GroupingProjection(state)); root.append(picture); }
   else if(state.view==='linear' && (kind==='product' || !accepted)) root.append(el('p',kind==='product'?`One length is ${r.a}/${r.b} of one meter. There are ${r.quantity} equal lengths.`:`Make ${r.b} equal groups. Work out how many counters go in one group, then find the total in ${r.a} of those groups.`));
+  if(kind==='set' && !accepted) {
+   const group=el('button','Group counters',{type:'button','aria-pressed':String(state.grouped),'data-focus':'group'}); group.addEventListener('click',()=>dispatch({type:'group'})); root.append(group);
+   if(state.grouped && state.view==='linear') root.append(el('p',plan100GroupingProjection(state).summary));
+   live.textContent=''; root.append(live);
+  }
   if(accepted){
    const result=el('section',null,{'aria-live':'polite'}); result.append(el('p',"That's right.",{class:'plan50-success'}));
    if(kind==='set'){const {count,perGroup:per}=plan100Explanation(kind,r.a,r.b,r.quantity); result.append(el('p',`${r.quantity} counters split into ${r.b} equal groups make ${per} counters in each group. Taking ${r.a} groups gives ${count} counters.`)); if(state.view==='visual'){const group=el('div',null,{class:'groups','aria-hidden':'true'}); for(let i=0;i<r.b;i++){const g=el('div',null,{class:'group'+(i<r.a?' selected':'')}); g.append(el('span',i<r.a?'Taken':'Not taken')); for(let j=0;j<per;j++)g.append(el('span','●',{class:'counter'})); group.append(g);} result.append(group);}}

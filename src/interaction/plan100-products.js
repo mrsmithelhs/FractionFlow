@@ -38,12 +38,18 @@ export function checkPlan100(kind,record,form,fields) {
  if(parsed.error) return {status:parsed.error};
  return {status:(kind==='set' ? parsed.count===target : plan100Equivalent(parsed.value.numerator,parsed.value.denominator,target))?'accepted':'incorrect'};
 }
-export function createPlan100Episode(kind,record,mode='legacy') { validatePlan100Record(kind,record); if(!['legacy','structured'].includes(mode) || (mode==='structured' && kind!=='product')) throw new TypeError('Unknown Plan 100 mode'); const pinned=resolvePlan100(kind,record.itemId); for(const key of ['itemRevision','a','b','quantity','context']) if(pinned[key]!==record[key]) throw new TypeError('Unknown Plan 100 revision'); const state={kind,record:pinned,status:'active',feedback:'',help:false,view:'visual',form:kind==='set'?'count':mode==='structured'?'structured':'',fields:{count:'',whole:mode==='structured'?'0':'',numerator:'',denominator:'',text:''},intents:[]}; if(mode==='structured') state.mode=mode; return state; }
+export function createPlan100Episode(kind,record,mode='legacy') { validatePlan100Record(kind,record); if(!['legacy','structured','grouping'].includes(mode) || (mode==='structured' && kind!=='product') || (mode==='grouping' && kind!=='set')) throw new TypeError('Unknown Plan 100 mode'); const pinned=resolvePlan100(kind,record.itemId); for(const key of ['itemRevision','a','b','quantity','context']) if(pinned[key]!==record[key]) throw new TypeError('Unknown Plan 100 revision'); const state={kind,record:pinned,status:'active',feedback:'',help:false,view:'visual',form:kind==='set'?'count':mode==='structured'?'structured':'',fields:{count:'',whole:mode==='structured'?'0':'',numerator:'',denominator:'',text:''},intents:[]}; if(mode!=='legacy') state.mode=mode; if(mode==='grouping') state.grouped=false; return state; }
+export function plan100GroupingProjection(state) {
+ if(state.mode!=='grouping' || state.kind!=='set') throw new TypeError('Grouping unavailable');
+ const {b,quantity}=state.record; const perGroup=quantity/b;
+ return {grouped:state.grouped, groups:Array.from({length:b},(_,group)=>Array.from({length:perGroup},(_,index)=>group*perGroup+index)), summary:`${b} equal groups, ${perGroup} ${perGroup===1?'counter':'counters'} in each group.`};
+}
 export function updatePlan100Episode(state,action) {
  if(!action || typeof action!=='object') throw new TypeError('Invalid action');
  const keys=Object.keys(action).sort().join(',');
  if(state.status==='accepted' && action.type!=='view') throw new TypeError('Episode already accepted');
  const withIntent = next => ({...next,intents:[...state.intents,{...action}]});
+ if(action.type==='group' && keys==='type' && state.mode==='grouping') return withIntent({...state,grouped:!state.grouped});
  if(action.type==='edit' && keys==='name,type,value' && (state.mode==='structured'?['whole','numerator','denominator']:['count','whole','numerator','denominator','text']).includes(action.name) && typeof action.value==='string' && action.value.length<=128) return withIntent({...state,fields:{...state.fields,[action.name]:action.value},feedback:''});
  if(action.type==='form' && keys==='form,type' && state.kind==='product' && state.mode!=='structured' && ['whole','fraction','mixed','text'].includes(action.form)) return withIntent({...state,form:action.form,feedback:''});
  if(action.type==='view' && keys==='type,view' && ['visual','linear'].includes(action.view)) return withIntent({...state,view:action.view});

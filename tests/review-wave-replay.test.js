@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { resolvePlan100 } from '../src/content/plan100-products.js';
-import { createPlan100Episode, updatePlan100Episode } from '../src/interaction/plan100-products.js';
+import { createPlan100Episode, updatePlan100Episode, plan100GroupingProjection } from '../src/interaction/plan100-products.js';
 import { createPlan101, applyPlan101 } from '../src/interaction/plan101-decimal-episode.js';
 import { createReplayEnvelope, replayEpisode } from '../src/interaction/replay.js';
 import { PLAN102_RECORDS, identityPlan102 } from '../src/content/plan102-construct-improper.js';
@@ -8,6 +8,22 @@ import { createPlan102, applyPlan102 } from '../src/interaction/plan102-construc
 import { createPlan103, applyPlan103 } from '../src/interaction/plan103-benchmark-episode.js';
 
 describe('review wave shared replay',()=>{
+  it('replays grouping separately from legacy set semantics',()=>{
+    const record=resolvePlan100('set','set-03');
+    let state=createPlan100Episode('set',record,'grouping');
+    for(const action of [{type:'edit',name:'count',value:'2'},{type:'check'},{type:'group'},{type:'view',view:'linear'}]) state=updatePlan100Episode(state,action);
+    expect(state.feedback).toBe('incorrect'); expect(state.fields.count).toBe('2');
+    expect(plan100GroupingProjection(state)).toEqual({grouped:true,groups:[[0,1,2,3,4,5],[6,7,8,9,10,11],[12,13,14,15,16,17]],summary:'3 equal groups, 6 counters in each group.'});
+    const envelope=createReplayEnvelope(state); expect(envelope.schemaVersion).toBe('fractionflow.episode-replay/v26');
+    expect(replayEpisode(JSON.parse(JSON.stringify(envelope)))).toEqual(state);
+    expect(()=>replayEpisode({...envelope,schemaVersion:'fractionflow.episode-replay/v21'})).toThrow();
+    expect(()=>replayEpisode({...envelope,kind:'product',identity:{itemId:'product-01',itemRevision:'1'}})).toThrow();
+    const old=createPlan100Episode('set',record); expect(replayEpisode(createReplayEnvelope(old))).toEqual(old);
+    state=updatePlan100Episode(state,{type:'group'}); expect(state.grouped).toBe(false);
+    const larger=plan100GroupingProjection({...state,record:{...record,b:2,quantity:30}});
+    expect(larger.groups.map(group=>group.length)).toEqual([15,15]);
+    expect(larger.groups.flat()).toEqual(Array.from({length:30},(_,i)=>i));
+  });
   it('reconstructs Plan 100 draft, retry, help and accepted state from pinned identity',()=>{
     let state=createPlan100Episode('product',resolvePlan100('product','product-01'));
     for(const action of [{type:'form',form:'fraction'},{type:'edit',name:'numerator',value:'2'},{type:'edit',name:'denominator',value:'4'},{type:'check'},{type:'help'},{type:'edit',name:'numerator',value:'3'},{type:'check'}]) state=updatePlan100Episode(state,action);
