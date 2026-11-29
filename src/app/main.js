@@ -21,11 +21,14 @@ const stagedSample = Number(params.get('sample') ?? '1');
 const stagedReview = ['fd','df'].includes(stagedDirection) && Number.isInteger(stagedSample) && stagedSample>=1 && stagedSample<=(stagedDirection==='fd'?36:35) ? {direction:stagedDirection,sample:stagedSample} : null;
 const missingSample = Number(params.get('sample') ?? '1');
 const missingReview = import.meta.env.DEV && params.get('review-plan107') === '1' && Number.isInteger(missingSample) && missingSample >= 1 && missingSample <= 6 ? {sample:missingSample} : null;
+const divisionMode = import.meta.env.DEV && params.get('review-plan108') === '1' ? params.get('mode') : null;
+const divisionSample = Number(params.get('sample') ?? '1');
+const divisionReview = ['share','measure'].includes(divisionMode) && Number.isInteger(divisionSample) && divisionSample >= 1 && divisionSample <= 6 ? {mode:divisionMode,sample:divisionSample} : null;
 const review104 = import.meta.env.DEV && new URLSearchParams(location.search).get('review-plan104') === '1';
 const sample = Number(new URLSearchParams(location.search).get('sample') ?? '1');
 const reviewStartIndex = review104 && Number.isInteger(sample) && sample>=1 && sample<=30 ? sample-1 : 0;
 const reviewTypes = review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
-createFractionFlowApp({ root, ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex} : {}), practiceRecordHooks: {
+createFractionFlowApp({ root, ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(divisionReview ? {divisionReview} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex} : {}), practiceRecordHooks: {
   ...practiceRecord.hooks,
   mountPracticeRecord(host, onClear) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge, onClear }); void panel.refresh(); },
   setPracticeRecordNotice: handler => practiceRecord.setNotice(handler),
