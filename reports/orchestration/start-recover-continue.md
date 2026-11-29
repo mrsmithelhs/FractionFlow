@@ -18,6 +18,7 @@ Launched November 29, 2026. Ordinary learner baseline built from `fa49977e89f6af
 - Plan 104 decimal review at `8b1d5d5`: hundredths examples, support and the two-dimensional model worked well. The owner requested mixed-denominator progression and cases outside the powers of ten. The [follow-up design](../development/plan-104-shared-catalog-and-practice-integration/decimal-progression-follow-up.md) documents the current sequence and proposes exact tenths/hundredths-renaming cases with optional support. This extends the adopted task and returns for design review before source changes.
 - The owner then adopted the mixed-denominator extension and optional renaming support at `f447a70`. [Plan 109](../../docs/development/plan-109-decimal-renaming-and-mixed-progression.md) carries implementation and a distinct rendered gate while protecting the existing records.
 - Plan 104 integrated improper-fraction review at `8b1d5d5`: the owner said “The integrated improper-fraction practice looks good.” This records acceptance of that specific review item. Full Plan 104 acceptance, default exposure and release remain open.
+- Plan 104 integrated benchmark at `b75e594`: the owner said “The integrated benchmark activity and its sequence look good. I accept them.” The benchmark checkpoint is accepted.
 - Plan 105 fixed-denominator construction and conditional eighths were adopted. Plan 106 carries the mounted review separately.
 - The owner accepted Plan 106’s isolated rendered activity at `b75e594`, including eighths and the text alternative. They require house styling and surrounding app UI when the task moves to ordinary practice. Record this as a follow-up before admission.
 - Record later decisions relayed from FF Owner Review here with their exact scope and related gate. Treat new work outside this goal as follow-up until sequenced.
@@ -32,7 +33,7 @@ The first desktop walkthrough reached a numeric field but the original driver co
 
 At 1280×800, the cold player started directly. On the first item the linear view hid the bars and retained the generic “Look at these two fractions” prompt. The repeat completed `1/2 − 1/8` and entered the next item. The driver could append digits but could not yet clear the supplied numerator. The latest driver adds a bounded replacement action. Keep these observations separate from app error recovery and full-visit evidence.
 
-The full Vitest run during Plan 104 review passed 859 of 861 tests. The two failures were both in `dev-console.test.js`, an isolated-server timeout and an unsuccessful startup-cancellation cleanup assertion. The modified practice-history tests passed. The result does not establish a clean full-suite run; keep the dev-console failures separate from rendered practice evidence.
+The full Vitest run during Plan 104 review passed 859 of 861 tests. The two failures were both in `dev-console.test.js`, an isolated-server timeout and an unsuccessful startup-cancellation cleanup assertion. With loopback process access in an isolated rerun, all 17 lifecycle tests passed, including both earlier failures. The modified practice-history tests passed in the original run. These results do not constitute a single clean full-suite run.
 
 ## Seeded recovery baseline
 

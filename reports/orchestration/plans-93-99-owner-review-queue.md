@@ -94,6 +94,8 @@ The owner accepted the revised gear menu at `b75e594`: “The revised history me
 
 The owner accepted the revised set sequence at `b75e594`: “The revised set progression provides a better mix for learners. I accept it.” Remaining integration and release decisions stay open.
 
+The owner accepted the integrated benchmark activity at `b75e594`: “The integrated benchmark activity and its sequence look good. I accept them.” This is the benchmark checkpoint.
+
 At the integrated hundredths review, the owner liked the worked examples and grid and requested mixed-denominator progression beyond powers of ten. The owner later said “I adopt the mixed-denominator extension with optional renaming support and a mixed progression” at `f447a70`. [Plan 109](../../docs/development/plan-109-decimal-renaming-and-mixed-progression.md) carries the adopted [decimal extension](../development/plan-104-shared-catalog-and-practice-integration/decimal-progression-follow-up.md). Mounted acceptance, default exposure and release remain separate.
 
 The owner said the integrated improper-fraction practice looked good at `8b1d5d5`. This applies to that rendered item. Overall Plan 104 acceptance, default exposure and production release remain separate.
