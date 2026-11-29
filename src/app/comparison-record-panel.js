@@ -1,9 +1,9 @@
 import { createSymbolicFraction } from '../render/symbolic.js';
 
-export function createComparisonRecordPanel({ host, controller, practice, clearIncludesExpanded = false }) {
+export function createComparisonRecordPanel({ host, controller, practice, clearIncludesExpanded = false, sharedClear = false }) {
   const doc=host.ownerDocument ?? globalThis.document;
   const box=doc.createElement('details'); box.className='comparison-record-panel';
-  const summary=doc.createElement('summary'); summary.textContent='Practice record'; box.appendChild(summary);
+  const summary=doc.createElement('summary'); summary.textContent='Comparison record'; box.appendChild(summary);
   const content=doc.createElement('div'); box.appendChild(content); host.appendChild(box);
   let alive=true, busy=false, view=false, confirmation=null, renderVersion=0, actionEpoch=0;
   const button=(key,label,fn)=>{
@@ -33,7 +33,7 @@ export function createComparisonRecordPanel({ host, controller, practice, clearI
       if(!s.enabled && s.entries.length)paragraph('Earlier activity remains until cleared.');
       button('toggle',s.enabled?'Stop remembering':'Start remembering',()=>s.enabled?(confirmation='stop',render('confirm')):perform('enable'));
       button('view',view?'Hide record':'View record',async()=>{const ticket=actionEpoch;view=!view;if(view)await controller.refresh();if(alive && ticket===actionEpoch)render('view');});
-      if(s.entries.length)button('clear','Clear record',()=>{confirmation='clear';render('confirm');});
+      if(s.entries.length && !sharedClear)button('clear','Clear record',()=>{confirmation='clear';render('confirm');});
       if(view){
         paragraph('Comparison activity on this browser');if(!s.entries.length)paragraph('No recorded comparison activity.');
         const list=doc.createElement('ol');content.appendChild(list);

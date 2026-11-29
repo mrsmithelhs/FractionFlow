@@ -21,7 +21,7 @@ const reviewStartIndex = review104 && Number.isInteger(sample) && sample>=1 && s
 const reviewTypes = review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
 createFractionFlowApp({ root, ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex} : {}), practiceRecordHooks: {
   ...practiceRecord.hooks,
-  mountPracticeRecord(host) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge }); void panel.refresh(); },
+  mountPracticeRecord(host, onClear) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge, onClear }); void panel.refresh(); },
   setPracticeRecordNotice: handler => practiceRecord.setNotice(handler),
   destroyPracticeRecord() { panel?.destroy(); practiceRecord.destroy(); },
 } }).mount();

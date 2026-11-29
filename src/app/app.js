@@ -826,7 +826,7 @@ export function createFractionFlowApp({
     });
 
     const heading = makeElement('h2', 'app-display-menu-heading');
-    heading.textContent = 'Reviewer settings';
+    heading.textContent = 'Settings';
     displayMenu.appendChild(heading);
 
     const conditionLabel = makeElement('p', 'app-display-menu-label');
@@ -943,6 +943,8 @@ export function createFractionFlowApp({
     entryHeader.appendChild(entryLine);
     entryPage.appendChild(entryHeader);
 
+    const historyArea = makeElement('details', 'app-history-settings');
+    const historySummary = makeElement('summary'); historySummary.textContent = 'Practice history'; historyArea.appendChild(historySummary);
     chooserButton = chooserRegion = null;
     if (entryMode === 'historical-flat') {
       const practiceList = makeElement('div', 'app-practice-list');
@@ -977,7 +979,7 @@ export function createFractionFlowApp({
       entryPage.appendChild(sessionEntryList);
       const sessionCue = makeElement('p', 'app-session-cue'); sessionCue.id = 'fractionflow-session-cue'; sessionCue.textContent = 'Your place in this practice is not saved.'; entryPage.appendChild(sessionCue);
       sessionEntryNotice = makeElement('p', 'app-session-entry-notice'); sessionEntryNotice.setAttribute('role', 'status'); sessionEntryNotice.tabIndex = -1; setHidden(sessionEntryNotice, true); entryPage.appendChild(sessionEntryNotice);
-      if (!rendererPreflight) recordPanel = createComparisonRecordPanel({ host: entryPage, controller: recordController, clearIncludesExpanded:sessionHooks.comparisonClearIncludesExpanded===true, practice: () => { const type = practiceTypes.find(t => t.id === 'symbolic-fraction-comparison'); if (type) startPractice(type, { focusEpisode: true, updateFragment: true }); } });
+      if (!rendererPreflight) recordPanel = createComparisonRecordPanel({ host: historyArea, controller: recordController, clearIncludesExpanded:sessionHooks.comparisonClearIncludesExpanded===true, sharedClear: !!sessionHooks.mountPracticeRecord, practice: () => { const type = practiceTypes.find(t => t.id === 'symbolic-fraction-comparison'); if (type) startPractice(type, { focusEpisode: true, updateFragment: true }); } });
     } else {
       const projection = projectEntryCapabilities(practiceTypes, MAGNITUDE_SESSION_MANIFEST, rotationDay);
       const makePracticeButton = (type, role) => {
@@ -1036,9 +1038,14 @@ export function createFractionFlowApp({
       }
       entryPage.appendChild(createDisplayMenu());
       sessionEntryNotice = makeElement('p', 'app-session-entry-notice'); sessionEntryNotice.setAttribute('role', 'status'); sessionEntryNotice.tabIndex = -1; setHidden(sessionEntryNotice, true); entryPage.appendChild(sessionEntryNotice);
-      if (!rendererPreflight) recordPanel = createComparisonRecordPanel({ host: entryPage, controller: recordController, clearIncludesExpanded:sessionHooks.comparisonClearIncludesExpanded===true, practice: () => { const type = practiceTypes.find(t => t.id === 'symbolic-fraction-comparison'); if (type) launchEntryPractice(type, { focusEpisode: true, updateFragment: true }); } });
+      if (!rendererPreflight) recordPanel = createComparisonRecordPanel({ host: historyArea, controller: recordController, clearIncludesExpanded:sessionHooks.comparisonClearIncludesExpanded===true, sharedClear: !!sessionHooks.mountPracticeRecord, practice: () => { const type = practiceTypes.find(t => t.id === 'symbolic-fraction-comparison'); if (type) launchEntryPractice(type, { focusEpisode: true, updateFragment: true }); } });
     }
-    if (!rendererPreflight) sessionHooks.mountPracticeRecord?.(entryPage);
+    if (!rendererPreflight) {
+      sessionHooks.mountPracticeRecord?.(historyArea, () => recordController.refresh());
+      const expanded = historyArea.querySelector('.plan92-record-panel');
+      if (expanded) historyArea.insertBefore(expanded, historyArea.querySelector('.comparison-record-panel'));
+      displayMenu.appendChild(historyArea);
+    }
     const aboutLink = makeElement('a', 'app-about-link');
     aboutLink.setAttribute('href', './about.html');
     aboutLink.textContent = 'About FractionFlow';

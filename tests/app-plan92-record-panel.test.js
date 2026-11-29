@@ -22,14 +22,17 @@ describe('Plan 92 isolated expanded history panel', () => {
     let on=false;const meta={enabled:true,epoch:'x'};const bridge={readHistory:vi.fn(),readExpandedMeta:vi.fn(async()=>({enabled:on})),enableExpanded:vi.fn(async()=>{on=true;return meta;}),stopExpanded:vi.fn(async()=>{on=false;return 'stopped';}),clear:vi.fn(async()=>({legacyEnabled:true,expandedEnabled:false}))};
     const ask=vi.fn(()=>true), panel=createPlan92RecordPanel({root,bridge,confirm:ask});
     expect(panel.elements.section.textContent).toContain('Clear removes both records.');
+    expect(panel.elements.enableButton.hidden).toBe(false); expect(panel.elements.stopButton.hidden).toBe(true);
     await panel.elements.enableButton.click();
     await settle();
+    expect(panel.elements.enableButton.hidden).toBe(true); expect(panel.elements.stopButton.hidden).toBe(false);
     expect(bridge.enableExpanded).toHaveBeenCalledTimes(1);
     await panel.elements.stopButton.click();await settle();expect(bridge.stopExpanded).toHaveBeenCalledTimes(1);
+    expect(panel.elements.enableButton.hidden).toBe(false); expect(panel.elements.stopButton.hidden).toBe(true);
     expect(panel.elements.status.textContent).toContain('Earlier entries remain until you clear');
     await panel.elements.clearButton.click();await settle();expect(ask).toHaveBeenCalledTimes(1);expect(bridge.clear).toHaveBeenCalledTimes(1);
-    expect(panel.elements.status.textContent).toContain('Expanded history was cleared if present');
-    expect(panel.elements.status.textContent).toContain('remembering choices were kept');
+    expect(panel.elements.status.textContent).toBe('Practice records cleared.');
+    expect(ask.mock.calls[0][0]).toContain('remembering settings will stay the same');
   });
   it('reports failed storage operations without claiming success', async()=>{
     const doc=setupMockDOM(),root=doc.createElement('div');doc.body.appendChild(root);
@@ -47,7 +50,7 @@ describe('Plan 92 isolated expanded history panel', () => {
     const pending=panel.elements.enableButton.click();expect(panel.elements.enableButton.disabled).toBe(true);
     await panel.elements.enableButton.click();expect(bridge.enableExpanded).toHaveBeenCalledTimes(1);
     on=true;resolveEnable({enabled:true});await pending;await settle();
-    expect(bridge.readExpandedMeta).toHaveBeenCalledTimes(1);expect(panel.elements.status.textContent).toContain('Expanded remembering is on');
+    expect(bridge.readExpandedMeta).toHaveBeenCalledTimes(1);expect(panel.elements.status.textContent).toContain('Remembering is on');
   });
   it('does not inspect off-state history automatically, but View can inspect stored entries after Stop', async()=>{
     const doc=setupMockDOM(),root=doc.createElement('div');doc.body.appendChild(root);
@@ -57,7 +60,7 @@ describe('Plan 92 isolated expanded history panel', () => {
     expect(await panel.refresh()).toBe(false);expect(bridge.inspectHistory).not.toHaveBeenCalled();expect(bridge.readHistory).not.toHaveBeenCalled();
     await panel.elements.inspectButton.click();await settle();
     expect(bridge.inspectHistory).toHaveBeenCalledTimes(1);expect(bridge.readHistory).not.toHaveBeenCalled();
-    expect(panel.elements.status.textContent).toContain('Remembering is off. Earlier expanded entries');
+    expect(panel.elements.status.textContent).toContain('Remembering is off. These are earlier entries');
     expect(panel.elements.list.textContent).toContain('first response was accepted');
   });
   it('uses authoritative consent before Stop when this tab has stale off-state', async()=>{
@@ -66,7 +69,7 @@ describe('Plan 92 isolated expanded history panel', () => {
     const panel=createPlan92RecordPanel({root,bridge,consentEnabled:false});
     await panel.elements.stopButton.click();await settle();
     expect(bridge.stopExpanded).toHaveBeenCalledTimes(1);expect(bridge.readExpandedMeta).toHaveBeenCalledTimes(2);
-    expect(panel.elements.status.textContent).toContain('Expanded remembering stopped');
+    expect(panel.elements.status.textContent).toContain('Remembering stopped');
   });
   it('announces recorder contention in learner language without exposing internal identifiers', async()=>{
     const doc=setupMockDOM(),root=doc.createElement('div');doc.body.appendChild(root);
