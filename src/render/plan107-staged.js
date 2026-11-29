@@ -61,13 +61,13 @@ export function mount107Staged(
   );
   const blank = () =>
     !done
-      ? el('span', '□')
+      ? el('span', '\u25a1')
       : state.submitted.denominator === null
         ? el('span', '0')
         : frac(state.submitted);
   equation.append(
     task.unknown === 'left' ? blank() : frac(a),
-    task.relation === 'add' ? ' + ' : ' − ',
+    task.relation === 'add' ? ' + ' : ' \u2212 ',
     task.unknown === 'left' ? frac(a) : blank(),
     ' = ',
     frac(b),
@@ -199,7 +199,7 @@ export function mount107Staged(
             section.append(
               el(
                 'p',
-                `${task[key].denominator} � ${factor} = ${state.chosen}. Multiply the numerator of ${task[key].numerator}/${task[key].denominator} by ${factor}, too.`,
+                `${task[key].denominator} \u00d7 ${factor} = ${state.chosen}. Multiply the numerator of ${task[key].numerator}/${task[key].denominator} by ${factor}, too.`,
               ),
             );
           }
