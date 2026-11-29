@@ -33,7 +33,7 @@ const stagedDirection = import.meta.env.DEV && params.get('review-plan109') === 
 const stagedSample = Number(params.get('sample') ?? '1');
 const stagedReview = ['fd','df'].includes(stagedDirection) && Number.isInteger(stagedSample) && stagedSample>=1 && stagedSample<=(stagedDirection==='fd'?36:35) ? {direction:stagedDirection,sample:stagedSample} : null;
 const missingSample = Number(params.get('sample') ?? '1');
-const missingReview = import.meta.env.DEV && params.get('review-plan107') === '1' && Number.isInteger(missingSample) && missingSample >= 1 && missingSample <= 6 ? {sample:missingSample} : null;
+const missingReview = import.meta.env.DEV && params.get('review-plan107') === '1' && Number.isInteger(missingSample) && missingSample >= 1 && missingSample <= 6 ? {sample:missingSample, staged:params.get('staged') === '1'} : null;
 const divisionMode = import.meta.env.DEV && params.get('review-plan108') === '1' ? params.get('mode') : null;
 const divisionSample = Number(params.get('sample') ?? '1');
 const divisionReview = ['share','measure'].includes(divisionMode) && Number.isInteger(divisionSample) && divisionSample >= 1 && divisionSample <= 6 ? {mode:divisionMode,sample:divisionSample} : null;

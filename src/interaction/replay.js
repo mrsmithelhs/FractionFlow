@@ -1,3 +1,4 @@
+import {create107Staged,apply107Staged} from './plan107-staged.js';
 import {createDivision,applyDivision} from './plan108-division-episode.js';
 import {createPlan107,applyPlan107} from './plan107-missing-fraction-episode.js';
 import {createStaged,applyStaged} from './plan109-staged.js';
@@ -509,6 +510,7 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if(state?.plan107staged===true){const envelope={schemaVersion:'fractionflow.episode-replay/v33',identity:state.identity,learnerIntents:state.intents};if(!sameJson(replayEpisode(envelope),state))throw new TypeError('Plan 107 staged state does not match intents');assertJsonSafe(envelope,'replay envelope');return deepFreeze(envelope);}
   if (state?.plan108division===true) { const envelope={schemaVersion:'fractionflow.episode-replay/v32',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 108 state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
   if (state?.plan107===true) { const envelope={schemaVersion:'fractionflow.episode-replay/v31',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 107 state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
   if (state?.plan109staged===true) { const envelope={schemaVersion:'fractionflow.episode-replay/v30',identity:state.identity,learnerIntents:state.intents}; if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Staged state does not match intents'); assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope); }
@@ -654,6 +656,7 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if(envelope.schemaVersion==='fractionflow.episode-replay/v33'){assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v33');if(!Array.isArray(envelope.learnerIntents))throw new TypeError('Invalid staged Plan 107 intents');return envelope.learnerIntents.reduce(apply107Staged,create107Staged(envelope.identity));}
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v32') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v32'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 108 intents'); return envelope.learnerIntents.reduce(applyDivision,createDivision(envelope.identity)); }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v31') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v31'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 107 intents'); return envelope.learnerIntents.reduce(applyPlan107,createPlan107(envelope.identity)); }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v30') { assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v30'); if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid staged intents'); return envelope.learnerIntents.reduce(applyStaged,createStaged(envelope.identity)); }
