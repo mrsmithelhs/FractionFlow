@@ -1,0 +1,11 @@
+{
+  "method": "pinned 10742c4 with illustrative six draft bars injected after 4/16; not implemented projection",
+  "result": {
+    "body": 345,
+    "viewport": 360,
+    "draftWidth": 247,
+    "draftHeight": 511.625,
+    "bars": 6,
+    "shaded": 48
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "pin": "10742c4",
+  "rows": [
+    {
+      "view": "visual",
+      "whole": "3",
+      "pieces": "0",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 0",
+      "bars": 3,
+      "shaded": 24
+    },
+    {
+      "view": "visual",
+      "whole": "3",
+      "pieces": "1",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 1",
+      "bars": 0,
+      "shaded": 0
+    },
+    {
+      "view": "visual",
+      "whole": "3",
+      "pieces": "8",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 8",
+      "bars": 0,
+      "shaded": 0
+    },
+    {
+      "view": "visual",
+      "whole": "3",
+      "pieces": "9",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 9",
+      "bars": 0,
+      "shaded": 0
+    },
+    {
+      "view": "linear",
+      "whole": "3",
+      "pieces": "9",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 9",
+      "bars": 0
+    },
+    {
+      "view": "visual checked",
+      "whole": "3",
+      "pieces": "1",
+      "feedback": "Check both amounts and try again.",
+      "bars": 0,
+      "draft": "Your draft\n\nWhole units: 3\n\neighth pieces: 1"
+    }
+  ]
+}

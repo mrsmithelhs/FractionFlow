@@ -15,12 +15,12 @@ export function projectPlan74Addition(state) {
     return { ...form, name:`${form.whole} and ${count} ${singular}`, description:`${whole} whole ${whole===1?'unit':'units'} and ${count} ${singular}`,
       rows:[...Array.from({length:whole},()=>Array.from({length:d},()=>true)),Array.from({length:d},(_,i)=>i<count)] };
   });
-  // Limit the draft graphic to three rows; the complete count summary is always present.
-  const rowCount=(regions.whole.value ?? 0)+(regions.pieces.value > 0 ? Math.ceil(regions.pieces.value / d) : 0);
-  const draftRows=rowCount<=3 ? {
+  // Represent each valid entered region independently; missing or invalid values
+  // remain unknown, not zero. Existing bounds limit this to six eighth-bar rows.
+  const draftRows={
     whole:regions.whole.status==='valid' ? Array.from({length:regions.whole.value},()=>Array.from({length:d},()=>true)) : [],
     pieces:regions.pieces.status==='valid' && regions.pieces.value>0 ? [Array.from({length:Math.ceil(regions.pieces.value/d)},(_,row)=>Array.from({length:d},(_,i)=>row*d+i<regions.pieces.value))].flat() : [],
-  } : null;
+  };
   const grouping=resolved?state.established.grouping:null;
   const notation=grouping?{whole:grouping.whole,remainder:grouping.remainder,hasWhole:true,hasRemainder:grouping.remainder.numerator !== '0',name:grouping.remainder.numerator === '0' ? grouping.whole : `${grouping.whole} and ${grouping.remainder.numerator} ${grouping.remainder.numerator === '1' ? unit.slice(0,-1) : unit}`} : null;
   return deepFreeze({context:plan74IntentContext(state),status:state.status,draftRevision:state.draftRevision,operands,unit,pieceUnit,pieceLimit:d,draftLimit:16,grouping: resolved ? { originalWholes: Number(context.operands[0].whole)+Number(context.operands[1].whole), sourcePieces: Number(context.operands[0].numerator)+Number(context.operands[1].numerator), firstPieces: Number(context.operands[0].numerator), secondGrouped: 8-Number(context.operands[0].numerator), remainder: Number(grouping.remainder.numerator), totalWholes: Number(grouping.whole) } : null,draft:structuredClone(state.draft),regions,draftRows,evaluation:structuredClone(state.evaluation),support:state.support,helpRequested:state.assistanceHistory.length>0,notation});

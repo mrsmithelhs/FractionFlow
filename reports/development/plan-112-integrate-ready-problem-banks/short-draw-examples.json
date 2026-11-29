@@ -1,0 +1,581 @@
+{
+  "method": "report-local diagnostic simulation, Plan87 canonical seeded permutation then category coverage then unique key fill, reordered in seeded permutation order; not an approved policy",
+  "out": [
+    {
+      "bank": "regrouping",
+      "seed": 0,
+      "plain": [
+        {
+          "itemId": "plan74-add-30",
+          "display": "1 7/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-16",
+          "display": "1 4/8 + 1 6/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-24",
+          "display": "1 5/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-04",
+          "display": "1 1/8 + 2 7/8",
+          "category": "exact whole"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "plan74-add-30",
+          "display": "1 7/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-16",
+          "display": "1 4/8 + 1 6/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-24",
+          "display": "1 5/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-04",
+          "display": "1 1/8 + 2 7/8",
+          "category": "exact whole"
+        }
+      ]
+    },
+    {
+      "bank": "regrouping",
+      "seed": 1,
+      "plain": [
+        {
+          "itemId": "plan74-add-21",
+          "display": "1 4/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-01",
+          "display": "1 3/8 + 2 5/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-28",
+          "display": "1 5/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-06",
+          "display": "1 2/8 + 1 7/8",
+          "category": "remainder"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "plan74-add-21",
+          "display": "1 4/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-01",
+          "display": "1 3/8 + 2 5/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-28",
+          "display": "1 5/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-06",
+          "display": "1 2/8 + 1 7/8",
+          "category": "remainder"
+        }
+      ]
+    },
+    {
+      "bank": "regrouping",
+      "seed": 2,
+      "plain": [
+        {
+          "itemId": "plan74-add-28",
+          "display": "1 5/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-14",
+          "display": "1 4/8 + 1 4/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-07",
+          "display": "1 2/8 + 2 6/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-03",
+          "display": "1 1/8 + 1 7/8",
+          "category": "exact whole"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "plan74-add-28",
+          "display": "1 5/8 + 2 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-14",
+          "display": "1 4/8 + 1 4/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-07",
+          "display": "1 2/8 + 2 6/8",
+          "category": "exact whole"
+        },
+        {
+          "itemId": "plan74-add-03",
+          "display": "1 1/8 + 1 7/8",
+          "category": "exact whole"
+        }
+      ]
+    },
+    {
+      "bank": "regrouping",
+      "seed": 5,
+      "plain": [
+        {
+          "itemId": "plan74-add-22",
+          "display": "1 5/8 + 1 5/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-20",
+          "display": "1 4/8 + 2 6/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-24",
+          "display": "1 5/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-08",
+          "display": "1 2/8 + 2 7/8",
+          "category": "remainder"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "plan74-add-22",
+          "display": "1 5/8 + 1 5/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-20",
+          "display": "1 4/8 + 2 6/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-24",
+          "display": "1 5/8 + 1 7/8",
+          "category": "remainder"
+        },
+        {
+          "itemId": "plan74-add-03",
+          "display": "1 1/8 + 1 7/8",
+          "category": "exact whole"
+        }
+      ]
+    },
+    {
+      "bank": "set",
+      "seed": 0,
+      "plain": [
+        {
+          "itemId": "p104-set-9",
+          "display": "1/2 of 4",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-23",
+          "display": "2/5 of 25",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-30",
+          "display": "1/3 of 3",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-12",
+          "display": "1/8 of 16",
+          "category": "larger groups"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p104-set-9",
+          "display": "1/2 of 4",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-23",
+          "display": "2/5 of 25",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-30",
+          "display": "1/3 of 3",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-12",
+          "display": "1/8 of 16",
+          "category": "larger groups"
+        }
+      ]
+    },
+    {
+      "bank": "set",
+      "seed": 1,
+      "plain": [
+        {
+          "itemId": "p104-set-28",
+          "display": "1/2 of 20",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-1",
+          "display": "3/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-7",
+          "display": "5/6 of 6",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-14",
+          "display": "2/5 of 15",
+          "category": "larger groups"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p104-set-28",
+          "display": "1/2 of 20",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-1",
+          "display": "3/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-7",
+          "display": "5/6 of 6",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-14",
+          "display": "2/5 of 15",
+          "category": "larger groups"
+        }
+      ]
+    },
+    {
+      "bank": "set",
+      "seed": 2,
+      "plain": [
+        {
+          "itemId": "p104-set-7",
+          "display": "5/6 of 6",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-21",
+          "display": "1/2 of 10",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-15",
+          "display": "5/6 of 18",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-11",
+          "display": "5/6 of 12",
+          "category": "larger groups"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p104-set-7",
+          "display": "5/6 of 6",
+          "category": "one per group"
+        },
+        {
+          "itemId": "p104-set-21",
+          "display": "1/2 of 10",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-15",
+          "display": "5/6 of 18",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-11",
+          "display": "5/6 of 12",
+          "category": "larger groups"
+        }
+      ]
+    },
+    {
+      "bank": "set",
+      "seed": 6,
+      "plain": [
+        {
+          "itemId": "p104-set-14",
+          "display": "2/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-9",
+          "display": "1/2 of 4",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-1",
+          "display": "3/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-15",
+          "display": "5/6 of 18",
+          "category": "larger groups"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p104-set-14",
+          "display": "2/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-9",
+          "display": "1/2 of 4",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-1",
+          "display": "3/5 of 15",
+          "category": "larger groups"
+        },
+        {
+          "itemId": "p104-set-5",
+          "display": "1/2 of 2",
+          "category": "one per group"
+        }
+      ]
+    },
+    {
+      "bank": "benchmark",
+      "seed": 0,
+      "plain": [
+        {
+          "itemId": "p103-p104-9",
+          "display": "3/4 + 1/4",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-23",
+          "display": "7/9 + 2/9",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-30",
+          "display": "7/8 + 2/9",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-12",
+          "display": "1/10 + 3/6",
+          "category": "less"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p103-p104-9",
+          "display": "3/4 + 1/4",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-23",
+          "display": "7/9 + 2/9",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-30",
+          "display": "7/8 + 2/9",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-12",
+          "display": "1/10 + 3/6",
+          "category": "less"
+        }
+      ]
+    },
+    {
+      "bank": "benchmark",
+      "seed": 1,
+      "plain": [
+        {
+          "itemId": "p103-p104-28",
+          "display": "1/8 + 7/8",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-1",
+          "display": "4/8 + 1/4",
+          "category": "less"
+        },
+        {
+          "itemId": "p103-p104-7",
+          "display": "3/6 + 5/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-14",
+          "display": "5/10 + 7/9",
+          "category": "greater"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p103-p104-28",
+          "display": "1/8 + 7/8",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-1",
+          "display": "4/8 + 1/4",
+          "category": "less"
+        },
+        {
+          "itemId": "p103-p104-7",
+          "display": "3/6 + 5/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-14",
+          "display": "5/10 + 7/9",
+          "category": "greater"
+        }
+      ]
+    },
+    {
+      "bank": "benchmark",
+      "seed": 2,
+      "plain": [
+        {
+          "itemId": "p103-p104-7",
+          "display": "3/6 + 5/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-21",
+          "display": "4/10 + 3/4",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-15",
+          "display": "2/10 + 8/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-11",
+          "display": "2/5 + 1/8",
+          "category": "less"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p103-p104-7",
+          "display": "3/6 + 5/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-21",
+          "display": "4/10 + 3/4",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-15",
+          "display": "2/10 + 8/10",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-11",
+          "display": "2/5 + 1/8",
+          "category": "less"
+        }
+      ]
+    },
+    {
+      "bank": "benchmark",
+      "seed": 3,
+      "plain": [
+        {
+          "itemId": "p103-p104-13",
+          "display": "2/5 + 3/5",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-30",
+          "display": "7/8 + 2/9",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-10",
+          "display": "3/4 + 4/8",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-26",
+          "display": "2/7 + 5/7",
+          "category": "equal"
+        }
+      ],
+      "stratified": [
+        {
+          "itemId": "p103-p104-13",
+          "display": "2/5 + 3/5",
+          "category": "equal"
+        },
+        {
+          "itemId": "p103-p104-30",
+          "display": "7/8 + 2/9",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-10",
+          "display": "3/4 + 4/8",
+          "category": "greater"
+        },
+        {
+          "itemId": "p103-p104-1",
+          "display": "4/8 + 1/4",
+          "category": "less"
+        }
+      ]
+    }
+  ]
+}
