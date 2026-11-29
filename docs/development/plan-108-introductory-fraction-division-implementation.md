@@ -1,7 +1,7 @@
 ---
 id: plan-108
 title: Introductory Fraction Division Implementation
-status: ready
+status: in-progress
 depends_on: [plan-99]
 gate: "Stop at Requirement 0 for orchestration approval before source changes. Rendered acceptance, default exposure and production release remain separate owner decisions."
 summary: Introduce equal sharing and counting groups separately within one family.
