@@ -1,0 +1,655 @@
+{
+  "notice": "24 proposed records inserted into a temporary copied fixed resolver; all follow staged checks and v33 replay there. This does not supply production versioned admission, mounting or fit.",
+  "rows": [
+    {
+      "id": "p113-107-6",
+      "key": "add|left|1/2|1/2",
+      "detail": {
+        "itemId": "p113-107-6",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-7",
+      "key": "add|left|1/2|2/3",
+      "detail": {
+        "itemId": "p113-107-7",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 2,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-8",
+      "key": "add|left|1/2|3/4",
+      "detail": {
+        "itemId": "p113-107-8",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 3,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-13",
+      "key": "add|left|1/3|2/3",
+      "detail": {
+        "itemId": "p113-107-13",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 2,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-69",
+      "key": "subtract|left|1/2|1/2",
+      "detail": {
+        "itemId": "p113-107-69",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-70",
+      "key": "subtract|left|1/2|1/3",
+      "detail": {
+        "itemId": "p113-107-70",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-71",
+      "key": "subtract|left|1/2|1/4",
+      "detail": {
+        "itemId": "p113-107-71",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-133",
+      "key": "subtract|right|1/2|1/2",
+      "detail": {
+        "itemId": "p113-107-133",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-134",
+      "key": "subtract|right|1/2|1/3",
+      "detail": {
+        "itemId": "p113-107-134",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-135",
+      "key": "subtract|right|1/2|1/4",
+      "detail": {
+        "itemId": "p113-107-135",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-141",
+      "key": "subtract|right|2/3|1/3",
+      "detail": {
+        "itemId": "p113-107-141",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 2,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-14",
+      "key": "add|left|2/3|2/3",
+      "detail": {
+        "itemId": "p113-107-14",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 2,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 2,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-12",
+      "key": "add|left|1/3|1/2",
+      "detail": {
+        "itemId": "p113-107-12",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-9",
+      "key": "add|left|1/2|5/6",
+      "detail": {
+        "itemId": "p113-107-9",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 5,
+          "denominator": 6
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-27",
+      "key": "add|left|1/4|3/4",
+      "detail": {
+        "itemId": "p113-107-27",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 4
+        },
+        "second": {
+          "numerator": 3,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-76",
+      "key": "subtract|left|1/3|1/3",
+      "detail": {
+        "itemId": "p113-107-76",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-75",
+      "key": "subtract|left|1/3|1/2",
+      "detail": {
+        "itemId": "p113-107-75",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-72",
+      "key": "subtract|left|1/2|1/6",
+      "detail": {
+        "itemId": "p113-107-72",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 6
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-140",
+      "key": "subtract|right|1/3|1/3",
+      "detail": {
+        "itemId": "p113-107-140",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 3
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-139",
+      "key": "subtract|right|2/3|1/2",
+      "detail": {
+        "itemId": "p113-107-139",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 2,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-136",
+      "key": "subtract|right|1/2|1/6",
+      "detail": {
+        "itemId": "p113-107-136",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 6
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-154",
+      "key": "subtract|right|3/4|1/4",
+      "detail": {
+        "itemId": "p113-107-154",
+        "revision": "1",
+        "relation": "subtract",
+        "unknown": "right",
+        "first": {
+          "numerator": 3,
+          "denominator": 4
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-26",
+      "key": "add|left|1/4|1/4",
+      "detail": {
+        "itemId": "p113-107-26",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 4
+        },
+        "second": {
+          "numerator": 1,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    },
+    {
+      "id": "p113-107-15",
+      "key": "add|left|1/3|3/4",
+      "detail": {
+        "itemId": "p113-107-15",
+        "revision": "1",
+        "relation": "add",
+        "unknown": "left",
+        "first": {
+          "numerator": 1,
+          "denominator": 3
+        },
+        "second": {
+          "numerator": 3,
+          "denominator": 4
+        }
+      },
+      "origin": "proposed"
+    }
+  ],
+  "results": [
+    {
+      "id": "p113-107-6",
+      "key": "add|left|1/2|1/2",
+      "role": "add-left",
+      "lcm": 2,
+      "renames": 0,
+      "zero": true
+    },
+    {
+      "id": "p113-107-7",
+      "key": "add|left|1/2|2/3",
+      "role": "add-left",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-8",
+      "key": "add|left|1/2|3/4",
+      "role": "add-left",
+      "lcm": 4,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-13",
+      "key": "add|left|1/3|2/3",
+      "role": "add-left",
+      "lcm": 3,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-69",
+      "key": "subtract|left|1/2|1/2",
+      "role": "subtract-left",
+      "lcm": 2,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-70",
+      "key": "subtract|left|1/2|1/3",
+      "role": "subtract-left",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-71",
+      "key": "subtract|left|1/2|1/4",
+      "role": "subtract-left",
+      "lcm": 4,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-133",
+      "key": "subtract|right|1/2|1/2",
+      "role": "subtract-right",
+      "lcm": 2,
+      "renames": 0,
+      "zero": true
+    },
+    {
+      "id": "p113-107-134",
+      "key": "subtract|right|1/2|1/3",
+      "role": "subtract-right",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-135",
+      "key": "subtract|right|1/2|1/4",
+      "role": "subtract-right",
+      "lcm": 4,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-141",
+      "key": "subtract|right|2/3|1/3",
+      "role": "subtract-right",
+      "lcm": 3,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-14",
+      "key": "add|left|2/3|2/3",
+      "role": "add-left",
+      "lcm": 3,
+      "renames": 0,
+      "zero": true
+    },
+    {
+      "id": "p113-107-12",
+      "key": "add|left|1/3|1/2",
+      "role": "add-left",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-9",
+      "key": "add|left|1/2|5/6",
+      "role": "add-left",
+      "lcm": 6,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-27",
+      "key": "add|left|1/4|3/4",
+      "role": "add-left",
+      "lcm": 4,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-76",
+      "key": "subtract|left|1/3|1/3",
+      "role": "subtract-left",
+      "lcm": 3,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-75",
+      "key": "subtract|left|1/3|1/2",
+      "role": "subtract-left",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-72",
+      "key": "subtract|left|1/2|1/6",
+      "role": "subtract-left",
+      "lcm": 6,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-140",
+      "key": "subtract|right|1/3|1/3",
+      "role": "subtract-right",
+      "lcm": 3,
+      "renames": 0,
+      "zero": true
+    },
+    {
+      "id": "p113-107-139",
+      "key": "subtract|right|2/3|1/2",
+      "role": "subtract-right",
+      "lcm": 6,
+      "renames": 2,
+      "zero": false
+    },
+    {
+      "id": "p113-107-136",
+      "key": "subtract|right|1/2|1/6",
+      "role": "subtract-right",
+      "lcm": 6,
+      "renames": 1,
+      "zero": false
+    },
+    {
+      "id": "p113-107-154",
+      "key": "subtract|right|3/4|1/4",
+      "role": "subtract-right",
+      "lcm": 4,
+      "renames": 0,
+      "zero": false
+    },
+    {
+      "id": "p113-107-26",
+      "key": "add|left|1/4|1/4",
+      "role": "add-left",
+      "lcm": 4,
+      "renames": 0,
+      "zero": true
+    },
+    {
+      "id": "p113-107-15",
+      "key": "add|left|1/3|3/4",
+      "role": "add-left",
+      "lcm": 12,
+      "renames": 2,
+      "zero": false
+    }
+  ]
+}

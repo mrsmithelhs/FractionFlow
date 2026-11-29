@@ -1,0 +1,255 @@
+{
+  "notice": "Plan20 proposed bound and exact instance/eligibility probe; Plan72 temporary membership injection only. Neither demonstrates versioned production admission or fit.",
+  "plan20": [
+    {
+      "row": {
+        "id": "p113-20-1",
+        "key": "1/3|1/3",
+        "detail": {
+          "a": 1,
+          "b": 1,
+          "d": 3
+        },
+        "origin": "proposed"
+      },
+      "evidence": {
+        "canonical": {
+          "pathKind": "canonical",
+          "mathematicalValidity": "valid",
+          "mathClassification": "valid-least",
+          "rendering": "eligible",
+          "targetDenominator": "3",
+          "scaleFactors": {
+            "left": "1",
+            "right": "1"
+          },
+          "leastCommonDenominator": "3",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "row": {
+        "id": "p113-20-5",
+        "key": "1/5|2/5",
+        "detail": {
+          "a": 1,
+          "b": 2,
+          "d": 5
+        },
+        "origin": "proposed"
+      },
+      "evidence": {
+        "canonical": {
+          "pathKind": "canonical",
+          "mathematicalValidity": "valid",
+          "mathClassification": "valid-least",
+          "rendering": "eligible",
+          "targetDenominator": "5",
+          "scaleFactors": {
+            "left": "1",
+            "right": "1"
+          },
+          "leastCommonDenominator": "5",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "row": {
+        "id": "p113-20-22",
+        "key": "1/4|1/8",
+        "detail": {
+          "a": 1,
+          "b": 2,
+          "d": 8
+        },
+        "origin": "proposed"
+      },
+      "evidence": {
+        "canonical": {
+          "pathKind": "canonical",
+          "mathematicalValidity": "valid",
+          "mathClassification": "valid-least",
+          "rendering": "eligible",
+          "targetDenominator": "8",
+          "scaleFactors": {
+            "left": "1",
+            "right": "1"
+          },
+          "leastCommonDenominator": "8",
+          "reasons": []
+        }
+      }
+    },
+    {
+      "row": {
+        "id": "p113-20-90",
+        "key": "1/12|1/3",
+        "detail": {
+          "a": 1,
+          "b": 4,
+          "d": 12
+        },
+        "origin": "proposed"
+      },
+      "evidence": {
+        "canonical": {
+          "pathKind": "canonical",
+          "mathematicalValidity": "valid",
+          "mathClassification": "valid-least",
+          "rendering": "eligible",
+          "targetDenominator": "12",
+          "scaleFactors": {
+            "left": "1",
+            "right": "1"
+          },
+          "leastCommonDenominator": "12",
+          "reasons": []
+        }
+      }
+    }
+  ],
+  "plan20Negative": [
+    "zero denominator",
+    "sum >= whole",
+    "negative numerator",
+    "denominator beyond proposed 12"
+  ],
+  "plan72": {
+    "rows": [
+      {
+        "id": "p113-72-4",
+        "key": "4/3|4/3",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "3"
+            },
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "3"
+            }
+          ]
+        },
+        "origin": "proposed"
+      },
+      {
+        "id": "p113-72-6",
+        "key": "3/2|5/4",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "4"
+            },
+            {
+              "whole": "1",
+              "numerator": "2",
+              "denominator": "4"
+            }
+          ]
+        },
+        "origin": "proposed"
+      },
+      {
+        "id": "p113-72-38",
+        "key": "17/8|17/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed"
+      },
+      {
+        "id": "p113-72-21",
+        "key": "17/8|9/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed"
+      }
+    ],
+    "isolatedRegisteredAccepted": [
+      "p113-72-4",
+      "p113-72-5",
+      "p113-72-6",
+      "p113-72-7",
+      "p113-72-8",
+      "p113-72-9",
+      "p113-72-10",
+      "p113-72-11",
+      "p113-72-12",
+      "p113-72-13",
+      "p113-72-14",
+      "p113-72-15",
+      "p113-72-16",
+      "p113-72-17",
+      "p113-72-18",
+      "p113-72-19",
+      "p113-72-20",
+      "p113-72-21",
+      "p113-72-22",
+      "p113-72-23",
+      "p113-72-24",
+      "p113-72-25",
+      "p113-72-26",
+      "p113-72-27",
+      "p113-72-28",
+      "p113-72-29",
+      "p113-72-30",
+      "p113-72-31",
+      "p113-72-32",
+      "p113-72-33",
+      "p113-72-34",
+      "p113-72-35",
+      "p113-72-36",
+      "p113-72-37",
+      "p113-72-38",
+      "p113-72-39",
+      "p113-72-40",
+      "p113-72-41",
+      "p113-72-42",
+      "p113-72-43",
+      "p113-72-44",
+      "p113-72-45",
+      "p113-72-46",
+      "p113-72-47"
+    ],
+    "productionRejected": [
+      "p113-72-4",
+      "p113-72-6",
+      "p113-72-38",
+      "p113-72-21"
+    ],
+    "negative": [
+      "modified numerator",
+      "modified denominator"
+    ]
+  }
+}
