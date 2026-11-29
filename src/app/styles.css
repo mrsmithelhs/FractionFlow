@@ -1295,3 +1295,13 @@ body,
 .review-wave .p109-parts span { flex:1; min-width:0; border-right:1px solid var(--app-border); }
 .review-wave .p109-parts span:last-child { border-right:0; }
 .review-wave .p109-equation { display:flex; align-items:center; gap:.3rem; flex-wrap:wrap; }
+
+.plan109-staged .p109-stage-parts { display:grid; grid-template-columns:repeat(5,minmax(1.5rem,1fr)); width:min(100%,20rem); gap:2px; margin:1rem 0; }
+.plan109-staged .p109-stage-parts[data-parts="10"], .plan109-staged .p109-stage-parts[data-parts="20"], .plan109-staged .p109-stage-parts[data-parts="100"] { grid-template-columns:repeat(10,minmax(0,1fr)); }
+.plan109-staged .p109-stage-parts span { min-height:1.3rem; border:1px solid var(--app-border); }
+.plan109-staged .p109-stage-parts .shade { background:#82b6a4; }
+.plan109-staged fieldset { border:0; padding:0; }
+.plan109-staged fieldset label { display:inline-flex; align-items:center; justify-content:center; gap:.3rem; min-width:2.75rem; min-height:2.75rem; }
+.plan109-staged input[type="radio"] { width:1.25rem; min-height:1.25rem; }
+.plan109-staged .p109-fixed-entry { display:flex; flex-direction:column; width:7rem; }
+.plan109-staged .p109-fixed-denominator { border-top:2px solid currentColor; text-align:center; }
