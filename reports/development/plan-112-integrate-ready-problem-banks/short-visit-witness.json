@@ -1,0 +1,151 @@
+{
+  "method": "root-served working-tree DEV standalone review harness; disposable browser; actual controls",
+  "results": [
+    {
+      "width": 360,
+      "n": 74,
+      "manifest": {
+        "schemaVersion": "fractionflow.short-visit-review/v1",
+        "policy": "plan112-reviewed-mixed@1",
+        "fitEvidence": "plan112-exact-11@1",
+        "seed": 0,
+        "bank": "mixed-number-addition-with-regrouping",
+        "items": [
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-04"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-06"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-30"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-01"
+          }
+        ]
+      },
+      "unknownRefusal": true,
+      "draftPreserved": true,
+      "retrySame": true,
+      "resolvedResizeChecked": true,
+      "returned": true,
+      "errors": []
+    },
+    {
+      "width": 1093,
+      "n": 74,
+      "manifest": {
+        "schemaVersion": "fractionflow.short-visit-review/v1",
+        "policy": "plan112-reviewed-mixed@1",
+        "fitEvidence": "plan112-exact-11@1",
+        "seed": 0,
+        "bank": "mixed-number-addition-with-regrouping",
+        "items": [
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-04"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-06"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-30"
+          },
+          {
+            "setId": "mixed-number-addition-with-regrouping",
+            "revision": "2",
+            "itemId": "plan74-add-01"
+          }
+        ]
+      },
+      "unknownRefusal": true,
+      "draftPreserved": true,
+      "retrySame": true,
+      "resolvedResizeChecked": true,
+      "returned": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "n": 78,
+      "manifest": {
+        "schemaVersion": "fractionflow.short-visit-review/v1",
+        "policy": "plan112-reviewed-mixed@1",
+        "fitEvidence": "plan112-exact-11@1",
+        "seed": 0,
+        "bank": "mixed-number-subtraction-without-decomposition",
+        "items": [
+          {
+            "setId": "mixed-number-subtraction-without-decomposition",
+            "revision": "2",
+            "itemId": "plan78-subtract-30"
+          },
+          {
+            "setId": "mixed-number-subtraction-without-decomposition",
+            "revision": "2",
+            "itemId": "plan78-subtract-01"
+          },
+          {
+            "setId": "mixed-number-subtraction-without-decomposition",
+            "revision": "2",
+            "itemId": "plan78-subtract-15"
+          }
+        ]
+      },
+      "unknownRefusal": true,
+      "draftPreserved": true,
+      "retrySame": true,
+      "resolvedResizeChecked": false,
+      "returned": true,
+      "errors": []
+    },
+    {
+      "width": 1093,
+      "n": 82,
+      "manifest": {
+        "schemaVersion": "fractionflow.short-visit-review/v1",
+        "policy": "plan112-reviewed-mixed@1",
+        "fitEvidence": "plan112-exact-11@1",
+        "seed": 0,
+        "bank": "mixed-number-subtraction-with-decomposition",
+        "items": [
+          {
+            "setId": "mixed-number-subtraction-with-decomposition",
+            "revision": "2",
+            "itemId": "plan82-subtract-30"
+          },
+          {
+            "setId": "mixed-number-subtraction-with-decomposition",
+            "revision": "2",
+            "itemId": "plan82-subtract-01"
+          },
+          {
+            "setId": "mixed-number-subtraction-with-decomposition",
+            "revision": "2",
+            "itemId": "plan82-subtract-15"
+          }
+        ]
+      },
+      "unknownRefusal": true,
+      "draftPreserved": true,
+      "retrySame": true,
+      "resolvedResizeChecked": false,
+      "returned": true,
+      "errors": []
+    }
+  ]
+}
