@@ -1,0 +1,65 @@
+{
+  "method": "immutable 4a904e2 archive, real controls and resize",
+  "rows": [
+    {
+      "label": "3/0",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 0",
+      "bars": 3,
+      "shaded": 24,
+      "body": 1078,
+      "viewport": 1093,
+      "height": 226.5
+    },
+    {
+      "label": "3/1",
+      "text": "Your draft\n\nWhole units: 3\n\neighth pieces: 1",
+      "bars": 4,
+      "shaded": 25,
+      "body": 1078,
+      "viewport": 1093,
+      "height": 274.5
+    },
+    {
+      "label": "wrong",
+      "feedback": "Check both amounts and try again."
+    },
+    {
+      "label": "4/16 desktop",
+      "text": "Your draft\n\nWhole units: 4\n\neighth pieces: 16",
+      "bars": 6,
+      "shaded": 48,
+      "body": 1078,
+      "viewport": 1093,
+      "height": 351.28125
+    },
+    {
+      "label": "4/16 360 enlarged",
+      "text": "Your draft\n\nWhole units: 4\n\neighth pieces: 16",
+      "bars": 6,
+      "shaded": 48,
+      "body": 345,
+      "viewport": 360,
+      "height": 511.625
+    },
+    {
+      "label": "linear",
+      "text": "Your draft\n\nWhole units: 4\n\neighth pieces: 16",
+      "values": [
+        "4",
+        "16"
+      ]
+    },
+    {
+      "label": "restored",
+      "values": [
+        "4",
+        "16"
+      ],
+      "bars": 6
+    },
+    {
+      "label": "correct next",
+      "item": "plan74-add-02"
+    }
+  ]
+}
