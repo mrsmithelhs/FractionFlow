@@ -23,6 +23,7 @@
 .review-wave h1 { font-size: 1.5rem; }
 .review-wave button, .review-wave input, .review-wave select { font: inherit; box-sizing: border-box; min-height: 44px; }
 .review-wave button { padding: .5rem 1rem; margin: .4rem .4rem .4rem 0; border: 1px solid var(--app-border); border-radius: .5rem; background: var(--app-accent-soft); color: var(--app-ink); }
+.review-wave button[data-focus="group"][aria-pressed="true"] { background: var(--app-accent); border-color: var(--app-accent); color: #fff; }
 .review-wave button.control-btn:hover { background: var(--app-accent); color: #fff; }
 .review-wave button, .review-wave label, .review-wave h1 { max-width: 100%; overflow-wrap: anywhere; }
 .review-wave label { display: inline-flex; flex-direction: column; margin: .5rem .75rem .5rem 0; }
