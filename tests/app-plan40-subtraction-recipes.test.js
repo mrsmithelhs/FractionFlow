@@ -67,6 +67,27 @@ describe('Plan 40 app shell subtraction recipes integration', () => {
   });
 
   describe('Mounted episode journeys across recipes', () => {
+    it.each([
+      ['plan40-identify-five-sixths-one-third-6', false],
+      ['plan40-identify-five-sixths-one-third-6', true],
+      ['plan40-inspect-two-thirds-one-fourth-12', false],
+      ['plan40-inspect-two-thirds-one-fourth-12', true],
+    ])('focuses the new question after encounter for %s (linear %s)', (id, linear) => {
+      const document = setupMockDOM();
+      const root = document.createElement('div'); document.body.appendChild(root);
+      const item = PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE.items.find(value => value.id === id);
+      const type = {...PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE, items:[item]};
+      const app = createFractionFlowApp({root,practiceTypes:[type],presentationMode:'instant-test',navigationMode:'legacy-acknowledged'});
+      app.mount(); openChooser(root); root.querySelector('[data-practice-type="unlike-denominator-subtraction"]').click();
+      if (linear) root.querySelector('.app-view-toggle').click();
+      const host = root.querySelector(linear ? '.app-linear-view' : '.app-visual-view');
+      host.querySelector('.active-beat-controls .control-btn').click();
+      expect(document.activeElement.classList.contains('active-beat-prompt')).toBe(true);
+      expect(document.activeElement.textContent.trim()).not.toBe('');
+      expect(document.activeElement.tabIndex).toBe(-1);
+      expect(host.querySelectorAll('.active-beat-controls button').length).toBeGreaterThan(1);
+      app.destroy();
+    });
     it('runs construct-equivalent journey with Option B focus, draft preservation, subtraction help, recovery, and completion', () => {
       const document = setupMockDOM();
       const root = document.createElement('div');

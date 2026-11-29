@@ -2700,6 +2700,14 @@ export function createFractionFlowApp({
         const renderer = visualView ? visualNumberLineRenderer : linearNumberLineRenderer;
         renderer?.focusControl('candidate');
       }
+      if (action.type === 'acknowledge-encounter'
+        && isPlan40SubtractionRecipeDefinition(state.episodeDefinition)) {
+        const host = visualView ? visualHost : linearHost;
+        const question = [...(host?.querySelectorAll('.active-beat-prompt') ?? [])]
+          .find(element => element.textContent.trim() && isVisibleControlInHost(element, host));
+        if (question) { question.tabIndex = -1; question.focus(); }
+        else focusEpisodeLandmark();
+      }
       if (action.type === 'propose-number-line-location') {
         const renderer = visualView ? visualNumberLineRenderer : linearNumberLineRenderer;
         const focusTarget = state.beat === 'resolve' ? 'finish' : 'candidate';
