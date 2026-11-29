@@ -8,9 +8,14 @@ import {createPlan103,applyPlan103} from './plan103-benchmark-episode.js';
 import {PLAN104_DEFINITIONS} from './plan104-definitions.js';
 import {getEpisodeDefinition} from './episode-definition.js';
 
+// Curated review progression separates the one-counter-per-group cases while
+// retaining the first four review samples. Bank identities remain unchanged.
+const setReviewOrder = [1,2,3,4,5,9,6,13,7,17,8,21,30,10,11,12,14,15,16,18,19,20,22,23,24,25,26,27,28,29];
+const orderedSets = setReviewOrder.map(position => PLAN104_SETS[position - 1]);
+
 const rows = [
   ['product','Multiply a fraction by a whole number',PLAN104_PRODUCTS],
-  ['set','Find a fraction of a set',PLAN104_SETS],
+  ['set','Find a fraction of a set',orderedSets],
   ['decimal-forward','Write a fraction as a decimal',PLAN104_DECIMALS.filter(r=>r.direction==='fraction-to-decimal')],
   ['decimal-reverse','Write a decimal as a fraction',PLAN104_DECIMALS.filter(r=>r.direction==='decimal-to-fraction')],
   ['improper','Write an improper fraction',PLAN104_IMPROPER],

@@ -14,6 +14,20 @@ import {recordPlan101,replayPlan101} from '../src/interaction/plan101-decimal-ep
 import {recordPlan102,replayPlan102} from '../src/interaction/plan102-construct-improper.js';
 import {recordPlan103,replayPlan103} from '../src/interaction/plan103-benchmark-episode.js';
 
+describe('Plan 104 set review progression', () => {
+ it('keeps all bank members, sample four, and separates unit-group runs', () => {
+  const type=PLAN104_TYPES.find(t=>t.family==='set');
+  const ids=type.items.map(item=>item.id);
+  expect(ids).toHaveLength(30);
+  expect(new Set(ids).size).toBe(30);
+  expect(new Set(ids)).toEqual(new Set(PLAN104_SETS.map(r=>r.itemId)));
+  expect(ids[3]).toBe(PLAN104_SETS[3].itemId);
+  const records=ids.map(id=>PLAN104_SETS.find(r=>r.itemId===id));
+  let run=0;
+  for (const r of records) { run=r.quantity/r.b===1 ? run+1 : 0; expect(run).toBeLessThanOrEqual(2); }
+ });
+});
+
 describe('Plan 104 admitted review banks',()=>{
  it('validates all memberships and replay versions without cross-admission',()=>{
   for(const type of PLAN104_TYPES) {
