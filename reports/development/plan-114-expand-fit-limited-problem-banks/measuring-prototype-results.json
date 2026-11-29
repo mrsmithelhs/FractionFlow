@@ -1,0 +1,179 @@
+[
+  {
+    "tier": 3,
+    "i": 2,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "1 ÷ \n1\n3\n = 3 lengths.\n\nMeter 1",
+    "label": "1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths.",
+    "ticks": [],
+    "linear": "1 ÷ \n1\n3\n = 3 lengths.\n\n1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths.",
+    "overflow": -15
+  },
+  {
+    "tier": 3,
+    "i": 4,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "2 ÷ \n2\n3\n = 3 lengths.\n\nHeavy lines separate lengths. Ticks above mark meters.\n\n0 m\n1 m\n2 m",
+    "label": "2 meters contain 6 thirds. Each length uses 2 parts, making 3 lengths. One length crosses a meter mark.",
+    "ticks": [
+      {
+        "text": "0 m",
+        "x": 27,
+        "right": 69.875
+      },
+      {
+        "text": "1 m",
+        "x": 154.0625,
+        "right": 196.9375
+      },
+      {
+        "text": "2 m",
+        "x": 281.125,
+        "right": 324
+      }
+    ],
+    "linear": "2 ÷ \n2\n3\n = 3 lengths.\n\n2 meters contain 6 thirds. Each length uses 2 parts, making 3 lengths. One length crosses a meter mark.",
+    "overflow": -15
+  },
+  {
+    "tier": 4,
+    "i": 1,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "3 ÷ \n3\n5\n = 5 lengths.\n\nHeavy lines separate lengths. Numbered ticks above mark meters.\n\n0\n1\n2\n3",
+    "label": "3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "ticks": [
+      {
+        "text": "0",
+        "x": 27,
+        "right": 40.8125
+      },
+      {
+        "text": "1",
+        "x": 119.09375,
+        "right": 132.90625
+      },
+      {
+        "text": "2",
+        "x": 218.09375,
+        "right": 231.90625
+      },
+      {
+        "text": "3",
+        "x": 310.1875,
+        "right": 324
+      }
+    ],
+    "linear": "3 ÷ \n3\n5\n = 5 lengths.\n\n3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "overflow": -15
+  },
+  {
+    "tier": 4,
+    "i": 2,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "4 ÷ \n2\n5\n = 10 lengths.\n\nHeavy lines separate lengths. Numbered ticks above mark meters.\n\n0\n1\n2\n3\n4",
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "ticks": [
+      {
+        "text": "0",
+        "x": 27,
+        "right": 40.8125
+      },
+      {
+        "text": "1",
+        "x": 94.34375,
+        "right": 108.15625
+      },
+      {
+        "text": "2",
+        "x": 168.59375,
+        "right": 182.40625
+      },
+      {
+        "text": "3",
+        "x": 242.84375,
+        "right": 256.65625
+      },
+      {
+        "text": "4",
+        "x": 310.1875,
+        "right": 324
+      }
+    ],
+    "linear": "4 ÷ \n2\n5\n = 10 lengths.\n\n4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "overflow": -15
+  },
+  {
+    "tier": 4,
+    "i": 3,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "4 ÷ \n4\n5\n = 5 lengths.\n\nHeavy lines separate lengths. Numbered ticks above mark meters.\n\n0\n1\n2\n3\n4",
+    "label": "4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "ticks": [
+      {
+        "text": "0",
+        "x": 27,
+        "right": 40.8125
+      },
+      {
+        "text": "1",
+        "x": 94.34375,
+        "right": 108.15625
+      },
+      {
+        "text": "2",
+        "x": 168.59375,
+        "right": 182.40625
+      },
+      {
+        "text": "3",
+        "x": 242.84375,
+        "right": 256.65625
+      },
+      {
+        "text": "4",
+        "x": 310.1875,
+        "right": 324
+      }
+    ],
+    "linear": "4 ÷ \n4\n5\n = 5 lengths.\n\n4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "overflow": -15
+  },
+  {
+    "tier": 4,
+    "i": 4,
+    "wrong": "That number does not fit yet. Try again.",
+    "retained": "0",
+    "result": "That's right.",
+    "visual": "2 ÷ \n2\n8\n = 8 lengths.\n\nHeavy lines separate lengths. Numbered ticks above mark meters.\n\n0\n1\n2",
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "ticks": [
+      {
+        "text": "0",
+        "x": 27,
+        "right": 40.8125
+      },
+      {
+        "text": "1",
+        "x": 168.59375,
+        "right": 182.40625
+      },
+      {
+        "text": "2",
+        "x": 310.1875,
+        "right": 324
+      }
+    ],
+    "linear": "2 ÷ \n2\n8\n = 8 lengths.\n\n2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "overflow": -15
+  }
+]

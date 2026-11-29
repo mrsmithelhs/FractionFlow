@@ -1,3 +1,5 @@
+import {projectSharingPrototype} from '../interaction/plan108-sharing-prototype.js';
+import {projectMeasurePrototype} from '../interaction/plan108-measure-prototype.js';
 import {projectMeasureEpisodeR2} from '../interaction/plan108-measure-r2.js';
 import {projectDivision} from '../interaction/plan108-division-episode.js';
 import {createSymbolicFraction} from './symbolic.js';
@@ -22,17 +24,17 @@ function model(task,representation,description){
  }
  return model;
 }
-function continuousModel(projection, description) {
+function continuousModel(projection, description, numbered = false) {
  const model=document.createElement('div');model.className='p108-continuous-model';model.setAttribute('role','img');model.setAttribute('aria-label',description);
- const key=document.createElement('p');key.className='p108-key';key.textContent='Heavy lines separate lengths. Ticks above mark meters.';model.append(key);
+ const key=document.createElement('p');key.className='p108-key';key.textContent=numbered?'Heavy lines separate lengths. Numbered ticks above mark meters.':'Heavy lines separate lengths. Ticks above mark meters.';model.append(key);
  const strip=document.createElement('div');strip.className='p108-strip';
  for(let i=1;i<=projection.cells;i++) {const cell=document.createElement('span');cell.className='p108-cell';if(projection.groupMarks.includes(i)&&i<projection.cells)cell.classList.add('group-end');strip.append(cell);}
- projection.meterMarks.forEach((mark,index)=>{const tick=document.createElement('span');tick.className='p108-meter-mark';tick.style.left=`${100*mark/projection.cells}%`;const label=document.createElement('span');label.textContent=`${index} m`;if(index===0)label.style.transform='none';if(index===projection.meterMarks.length-1)label.style.transform='translateX(-100%)';tick.append(label);strip.append(tick);});
+ projection.meterMarks.forEach((mark,index)=>{const tick=document.createElement('span');tick.className='p108-meter-mark';tick.style.left=`${100*mark/projection.cells}%`;const label=document.createElement('span');label.textContent=numbered?String(index):`${index} m`;if(index===0)label.style.transform='none';if(index===projection.meterMarks.length-1)label.style.transform='translateX(-100%)';tick.append(label);strip.append(tick);});
  model.append(strip);return model;
 }
 export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem'){
  const el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;};
- const p=state.plan108measureR2 ? projectMeasureEpisodeR2(state) : projectDivision(state),task=p.task,done=state.status==='resolved';
+ const p=state.plan108sharingPrototype ? projectSharingPrototype(state) : state.plan108measurePrototype ? projectMeasurePrototype(state) : state.plan108measureR2 ? projectMeasureEpisodeR2(state) : projectDivision(state),task=p.task,done=state.status==='resolved';
  const dispatch=(intent,focus)=>{const next=apply(intent);mountDivision108(root,next,apply,onNext,nextLabel);root.querySelector(`[data-focus="${focus}"]`)?.focus();};
  root.replaceChildren();root.classList.add('p108-scene');const style=el('style',CSS);root.append(style);
  const title=el('h1',task.mode==='share'?'Share equally':'Count equal lengths');root.append(title);
@@ -55,8 +57,8 @@ export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem
    equation.append(' meters per person.');
   }else equation.append(`${task.total} \u00f7 `,createSymbolicFraction(task.numerator ?? 1,task.divisor,{variant:'compact'}),` = ${p.answer.count} lengths.`);
   result.append(equation);
-  const desc=state.plan108measureR2?p.description:task.mode==='share'?`Each of ${task.divisor} people gets ${p.answer.numerator}/${p.answer.denominator} meters. Each whole meter has the same width.`:`Each meter holds ${task.divisor} lengths of 1/${task.divisor} meter. ${task.total} ${task.total===1?'meter holds':'meters hold'} ${p.answer.count} lengths.`;
-  if(state.view==='text')result.append(el('p',desc));else result.append(state.plan108measureR2 && task.numerator>1 ? continuousModel(p.representation,desc) : model(task,state.plan108measureR2 ? p.unitRepresentation : p.representation,desc));root.append(result);
+  const desc=(state.plan108measureR2 || state.plan108measurePrototype)?p.description:task.mode==='share'?`Each of ${task.divisor} people gets ${p.answer.numerator}/${p.answer.denominator} meters. Each whole meter has the same width.`:`Each meter holds ${task.divisor} lengths of 1/${task.divisor} meter. ${task.total} ${task.total===1?'meter holds':'meters hold'} ${p.answer.count} lengths.`;
+  if(state.view==='text')result.append(el('p',desc));else result.append((state.plan108measureR2 || state.plan108measurePrototype) && task.numerator>1 ? continuousModel(p.representation,desc,state.plan108measurePrototype && task.revision==='4') : model(task,(state.plan108measureR2 || state.plan108measurePrototype) ? p.unitRepresentation : p.representation,desc));root.append(result);
   const next=el('button',nextLabel);next.type='button';next.onclick=onNext;root.append(next);
  }
  return state;

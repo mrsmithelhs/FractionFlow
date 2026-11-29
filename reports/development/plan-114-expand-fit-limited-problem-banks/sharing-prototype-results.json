@@ -1,0 +1,52 @@
+[
+  {
+    "i": 2,
+    "wrong": "That share does not fit yet. Try again.",
+    "retained": "99",
+    "result": "That's right.",
+    "label": "Each of 2 people gets 3/2 meters. Each whole meter has the same width.",
+    "rows": 2,
+    "linear": "3 ÷ 2 = \n6\n4\n = \n3\n2\n meters per person.\n\nEach of 2 people gets 3/2 meters. Each whole meter has the same width.",
+    "overflow": -15
+  },
+  {
+    "i": 7,
+    "wrong": "That share does not fit yet. Try again.",
+    "retained": "99",
+    "result": "That's right.",
+    "label": "Each of 2 people gets 1/1 meters. Each whole meter has the same width.",
+    "rows": 2,
+    "linear": "2 ÷ 2 = \n2\n2\n = \n1\n1\n meters per person.\n\nEach of 2 people gets 1/1 meters. Each whole meter has the same width.",
+    "overflow": -15
+  },
+  {
+    "i": 14,
+    "wrong": "That share does not fit yet. Try again.",
+    "retained": "99",
+    "result": "That's right.",
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width.",
+    "rows": 8,
+    "linear": "1 ÷ 8 = \n2\n16\n = \n1\n8\n meters per person.\n\nEach of 8 people gets 1/8 meters. Each whole meter has the same width.",
+    "overflow": -15
+  },
+  {
+    "i": 19,
+    "wrong": "That share does not fit yet. Try again.",
+    "retained": "99",
+    "result": "That's right.",
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "rows": 6,
+    "linear": "7 ÷ 6 = \n14\n12\n = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "overflow": -15
+  },
+  {
+    "i": 31,
+    "wrong": "That share does not fit yet. Try again.",
+    "retained": "99",
+    "result": "That's right.",
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "rows": 8,
+    "linear": "7 ÷ 8 = \n14\n16\n = \n7\n8\n meters per person.\n\nEach of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "overflow": -15
+  }
+]
