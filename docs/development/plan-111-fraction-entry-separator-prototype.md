@@ -1,7 +1,7 @@
 ---
 id: plan-111
 title: Fraction Entry Separator Prototype
-status: in-progress
+status: delivered
 depends_on: [plan-110]
 gate: "Approve Requirement 0 before source work. Pinned comparison and wider adoption are separate from exposure and release."
 summary: Prototype the owner-approved wider separator on representative editable stacked fraction controls.

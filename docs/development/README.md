@@ -117,7 +117,7 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-108` | Introductory Fraction Division Implementation | in-progress | Introduce equal sharing and counting groups separately within one family. |
 | `plan-109` | Decimal Renaming and Mixed Progression | complete | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 | `plan-110` | Numeric Enter to Check | complete | Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions. |
-| `plan-111` | Fraction Entry Separator Prototype | in-progress | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
+| `plan-111` | Fraction Entry Separator Prototype | delivered | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
 <!-- plan-index:end -->
 
 ## Report Folders
