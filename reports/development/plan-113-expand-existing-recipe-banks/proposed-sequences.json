@@ -105,7 +105,10 @@
       "rows": 30,
       "keys": 30,
       "buckets": {
-        "unspecified": 30
+        "unspecified": 11,
+        "1+1": 7,
+        "1+2": 6,
+        "2+2": 6
       }
     },
     "p107": {
@@ -3058,7 +3061,8 @@
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+1"
       },
       {
         "id": "plan72-add-02",
@@ -3074,6 +3078,65 @@
               "whole": "2",
               "numerator": "1",
               "denominator": "3"
+            }
+          ]
+        },
+        "origin": "live"
+      },
+      {
+        "id": "p113-72-21",
+        "key": "17/8|9/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "1+2"
+      },
+      {
+        "id": "p113-72-38",
+        "key": "17/8|17/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
+      },
+      {
+        "id": "plan72-add-03",
+        "key": "3/2|9/4",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "4"
+            },
+            {
+              "whole": "1",
+              "numerator": "2",
+              "denominator": "4"
             }
           ]
         },
@@ -3096,11 +3159,12 @@
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+1"
       },
       {
-        "id": "p113-72-13",
-        "key": "11/8|9/8",
+        "id": "p113-72-22",
+        "key": "9/4|9/8",
         "detail": {
           "operands": [
             {
@@ -3108,71 +3172,15 @@
               "numerator": "1",
               "denominator": "8"
             },
-            {
-              "whole": "1",
-              "numerator": "3",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "plan72-add-03",
-        "key": "3/2|9/4",
-        "detail": {
-          "operands": [
             {
               "whole": "2",
-              "numerator": "1",
-              "denominator": "4"
-            },
-            {
-              "whole": "1",
               "numerator": "2",
-              "denominator": "4"
-            }
-          ]
-        },
-        "origin": "live"
-      },
-      {
-        "id": "p113-72-14",
-        "key": "3/2|9/8",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
-              "numerator": "4",
               "denominator": "8"
             }
           ]
         },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-15",
-        "key": "13/8|9/8",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
-              "numerator": "5",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+2"
       },
       {
         "id": "p113-72-4",
@@ -3194,8 +3202,28 @@
         "origin": "proposed"
       },
       {
-        "id": "p113-72-16",
-        "key": "7/4|9/8",
+        "id": "p113-72-39",
+        "key": "17/8|9/4",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "2",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
+      },
+      {
+        "id": "p113-72-13",
+        "key": "11/8|9/8",
         "detail": {
           "operands": [
             {
@@ -3205,31 +3233,13 @@
             },
             {
               "whole": "1",
-              "numerator": "6",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-17",
-        "key": "11/8|5/4",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "2",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
               "numerator": "3",
               "denominator": "8"
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+1"
       },
       {
         "id": "p113-72-5",
@@ -3245,139 +3255,6 @@
               "whole": "2",
               "numerator": "1",
               "denominator": "3"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-18",
-        "key": "13/8|5/4",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "2",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
-              "numerator": "5",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-19",
-        "key": "11/8|11/8",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "3",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
-              "numerator": "3",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-6",
-        "key": "3/2|5/4",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "4"
-            },
-            {
-              "whole": "1",
-              "numerator": "2",
-              "denominator": "4"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-20",
-        "key": "11/8|3/2",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "3",
-              "denominator": "8"
-            },
-            {
-              "whole": "1",
-              "numerator": "4",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-21",
-        "key": "17/8|9/8",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "8"
-            },
-            {
-              "whole": "2",
-              "numerator": "1",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-7",
-        "key": "5/4|9/4",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "4"
-            },
-            {
-              "whole": "2",
-              "numerator": "1",
-              "denominator": "4"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-22",
-        "key": "9/4|9/8",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "1",
-              "denominator": "8"
-            },
-            {
-              "whole": "2",
-              "numerator": "2",
-              "denominator": "8"
             }
           ]
         },
@@ -3400,11 +3277,32 @@
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+2"
       },
       {
-        "id": "p113-72-8",
-        "key": "5/2|5/4",
+        "id": "p113-72-40",
+        "key": "17/8|19/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "3",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
+      },
+      {
+        "id": "p113-72-6",
+        "key": "3/2|5/4",
         "detail": {
           "operands": [
             {
@@ -3413,13 +3311,33 @@
               "denominator": "4"
             },
             {
-              "whole": "2",
+              "whole": "1",
               "numerator": "2",
               "denominator": "4"
             }
           ]
         },
         "origin": "proposed"
+      },
+      {
+        "id": "p113-72-14",
+        "key": "3/2|9/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "1",
+              "numerator": "4",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "1+1"
       },
       {
         "id": "p113-72-24",
@@ -3435,6 +3353,85 @@
               "whole": "2",
               "numerator": "5",
               "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "1+2"
+      },
+      {
+        "id": "p113-72-7",
+        "key": "5/4|9/4",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "4"
+            },
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "4"
+            }
+          ]
+        },
+        "origin": "proposed"
+      },
+      {
+        "id": "p113-72-41",
+        "key": "17/8|5/2",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "4",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
+      },
+      {
+        "id": "p113-72-15",
+        "key": "13/8|9/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "1",
+              "numerator": "5",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "1+1"
+      },
+      {
+        "id": "p113-72-8",
+        "key": "5/2|5/4",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "4"
+            },
+            {
+              "whole": "2",
+              "numerator": "2",
+              "denominator": "4"
             }
           ]
         },
@@ -3457,7 +3454,28 @@
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+2"
+      },
+      {
+        "id": "p113-72-42",
+        "key": "17/8|21/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "5",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
       },
       {
         "id": "p113-72-9",
@@ -3479,6 +3497,26 @@
         "origin": "proposed"
       },
       {
+        "id": "p113-72-16",
+        "key": "7/4|9/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "1",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "1",
+              "numerator": "6",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "1+1"
+      },
+      {
         "id": "p113-72-26",
         "key": "17/8|5/4",
         "detail": {
@@ -3495,26 +3533,8 @@
             }
           ]
         },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-27",
-        "key": "19/8|5/4",
-        "detail": {
-          "operands": [
-            {
-              "whole": "1",
-              "numerator": "2",
-              "denominator": "8"
-            },
-            {
-              "whole": "2",
-              "numerator": "3",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+2"
       },
       {
         "id": "p113-72-10",
@@ -3536,8 +3556,28 @@
         "origin": "proposed"
       },
       {
-        "id": "p113-72-28",
-        "key": "21/8|5/4",
+        "id": "p113-72-43",
+        "key": "11/4|17/8",
+        "detail": {
+          "operands": [
+            {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "8"
+            },
+            {
+              "whole": "2",
+              "numerator": "6",
+              "denominator": "8"
+            }
+          ]
+        },
+        "origin": "proposed",
+        "bucket": "2+2"
+      },
+      {
+        "id": "p113-72-17",
+        "key": "11/8|5/4",
         "detail": {
           "operands": [
             {
@@ -3546,32 +3586,14 @@
               "denominator": "8"
             },
             {
-              "whole": "2",
-              "numerator": "5",
-              "denominator": "8"
-            }
-          ]
-        },
-        "origin": "proposed"
-      },
-      {
-        "id": "p113-72-29",
-        "key": "11/8|17/8",
-        "detail": {
-          "operands": [
-            {
               "whole": "1",
               "numerator": "3",
               "denominator": "8"
-            },
-            {
-              "whole": "2",
-              "numerator": "1",
-              "denominator": "8"
             }
           ]
         },
-        "origin": "proposed"
+        "origin": "proposed",
+        "bucket": "1+1"
       }
     ],
     "p107": [

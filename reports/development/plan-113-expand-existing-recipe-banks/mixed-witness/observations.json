@@ -1,0 +1,43 @@
+{
+  "method": "isolated real renderer, v2 local context, no app entry or replay",
+  "item": "p113-72-43",
+  "expected": "4 and 7/8",
+  "results": [
+    {
+      "sample": {
+        "view": "visual",
+        "scale": 1
+      },
+      "layout": {
+        "viewport": 360,
+        "scroll": 345,
+        "text": "The sum is \n4\n78"
+      },
+      "errors": []
+    },
+    {
+      "sample": {
+        "view": "linear",
+        "scale": 1
+      },
+      "layout": {
+        "viewport": 360,
+        "scroll": 345,
+        "text": "The sum is \n4\n78"
+      },
+      "errors": []
+    },
+    {
+      "sample": {
+        "view": "visual",
+        "scale": 2
+      },
+      "layout": {
+        "viewport": 360,
+        "scroll": 345,
+        "text": "The sum is \n4\n78"
+      },
+      "errors": []
+    }
+  ]
+}

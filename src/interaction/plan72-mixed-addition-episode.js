@@ -33,7 +33,7 @@ export function applyPlan72Intent(state,intent) {
     const d = Number(context.operands[0].denominator), fields = {whole:parsePlan58Field(state.draft.whole,4),pieces:parsePlan58Field(state.draft.pieces,d)};
     let status='input', grouping=null;
     if (fields.whole.status === 'valid' && fields.pieces.status === 'valid') {
-      const { result } = admitPlan72Record({itemId:context.itemId,itemRevision:context.itemRevision,operands:context.operands});
+      const { result } = admitPlan72Record({itemId:context.itemId,itemRevision:context.itemRevision,operands:context.operands}, context.setRevision);
       const candidate = createMixedNumber(fields.whole.value,createFraction(fields.pieces.value,d));
       status = equalMixedNumbers(candidate,result) ? 'accepted' : 'incorrect';
       if (status === 'accepted') grouping={whole:String(result.whole),remainder:{numerator:String(result.fraction.numerator),denominator:String(result.fraction.denominator)},exactValue:{numerator:String(result.whole * result.fraction.denominator + result.fraction.numerator),denominator:String(result.fraction.denominator)}};

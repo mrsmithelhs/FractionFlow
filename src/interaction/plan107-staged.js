@@ -25,7 +25,9 @@ export function resolve107Staged(identity) {
   return resolvePlan107({ itemId: identity.itemId, revision: '1' });
 }
 export function project107Staged(state) {
-  const task = resolve107Staged(state.identity);
+  return project107StagedForTask(state, resolve107Staged(state.identity));
+}
+export function project107StagedForTask(state, task) {
   return {
     task,
     factors:
@@ -33,7 +35,9 @@ export function project107Staged(state) {
   };
 }
 export function create107Staged(identity) {
-  const task = resolve107Staged(identity);
+  return create107StagedForTask(identity, resolve107Staged(identity));
+}
+export function create107StagedForTask(identity, task) {
   return {
     plan107staged: true,
     episodeDefinition: { id: 'plan107-staged', revision: '2' },
@@ -72,8 +76,10 @@ function integer(raw) {
   return { status: 'valid', value: BigInt(text) };
 }
 export function apply107Staged(state, intent) {
-  const task = resolve107Staged(state.identity),
-    keys = Object.keys(intent || {})
+  return apply107StagedForTask(state, intent, resolve107Staged(state.identity));
+}
+export function apply107StagedForTask(state, intent, task) {
+  const keys = Object.keys(intent || {})
       .sort()
       .join(',');
   const next = { ...state, draft: { ...state.draft } };

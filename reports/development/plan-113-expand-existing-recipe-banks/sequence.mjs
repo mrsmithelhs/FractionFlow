@@ -7,8 +7,8 @@ const listed=new Set([2,3,4,5,6,7,8,10,12]);
 seq.p20=balanced(curated.p20.proposal.filter(r=>listed.has(r.detail.d)),r=>r.detail.d).slice(0,30);
 const all72=inv.banks.p72, historical72=all72.filter(r=>r.origin==='live');
 const other72=all72.filter(r=>r.origin!=='live'&&r.detail.operands[0].denominator!=='8');
-const eighth72=all72.filter(r=>r.origin!=='live'&&r.detail.operands[0].denominator==='8');
-const selected72=[...historical72,...other72,...eighth72.slice(0,30-historical72.length-other72.length)];
+const eighthPool=balanced(all72.filter(r=>r.origin!=='live'&&r.detail.operands[0].denominator==='8'),r=>r.detail.operands.map(x=>x.whole).sort().join('+'));
+const selected72=[...historical72,...other72,...eighthPool.slice(0,30-historical72.length-other72.length)];
 let e=selected72.filter(r=>r.detail.operands[0].denominator==='8'), o=selected72.filter(r=>r.detail.operands[0].denominator!=='8');
 seq.p72=[];while(e.length||o.length){if(o.length)seq.p72.push(o.shift());for(let i=0;i<2&&e.length;i++)seq.p72.push(e.shift());}
 
