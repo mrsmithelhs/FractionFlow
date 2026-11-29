@@ -52,7 +52,13 @@ async function createVisualWalkthrough({
       const entry = { ...input, at: new Date().toISOString() };
       journal.actions.push(entry);
       try {
-        if (input.type === 'key') {
+        if (input.type === 'number') {
+          if (typeof input.text !== 'string' || !/^-?[0-9]{1,8}(?:[./][0-9]{1,8})?$/.test(input.text)) {
+            throw new Error('Enter a bounded numeric response');
+          }
+          if (input.replace === true) await page.keyboard.press('ControlOrMeta+a');
+          await page.keyboard.type(input.text);
+        } else if (input.type === 'key') {
           if (mode !== 'keyboard' || !['Tab', 'Shift+Tab', 'Enter', 'Space', 'Escape', 'ArrowLeft', 'ArrowRight',
             'ArrowUp', 'ArrowDown', 'PageDown', 'PageUp', 'Home', 'End'].includes(input.key)) throw new Error('Key not allowed in this run');
           await page.keyboard.press(input.key);
