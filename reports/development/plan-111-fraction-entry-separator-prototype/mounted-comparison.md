@@ -1,0 +1,23 @@
+# Plan 111 pinned mounted comparison
+
+2026-11-29. Source archive pin `5f4c699`, orchestration-managed DEV preview `http://127.0.0.1:5212/FractionFlow/`. Disposable headless Chrome channel, `--no-proxy-server`, separate fresh contexts. Matched baseline and `fraction-entry-preview=wide` queries use the routes in `mechanism.md`; full-page screenshots and raw bounding boxes are in this directory, and `mounted-measurements.json` includes names, values, focus and document width. 200% means root font-size override at a 360 CSS-pixel viewport, not actual browser zoom. Screenshots record the filled six-digit draft and final focused field. This is engineering evidence, not learner or physical-device evidence.
+
+| Sample and viewport | Baseline line / input (px) | Prototype line / input (px) | Prototype ratio | Result |
+| --- | --- | --- | --- | --- |
+| 108, 1280 and 360 | 96 / 96 | 115.19 / 96 | 1.20 | Both fields retain width. |
+| 108, 360 at 200% | 192 / 192 | 230.39 / 192 | 1.20 | Both fields retain width. |
+| 101, 1280 and 360 | 128 / 128 | 153.59 / 128 | 1.20 | Both fields retain width. |
+| 101, 360 at 200% | 247 / 247 | 247 / 247 | 1.00 | Available-width fallback, no field shrink. |
+| 106, 1280 and 360 | 80 / 80 | 96 / 80 | 1.20 | Fixed denominator stays present. |
+| 106, 360 at 200% | 160 / 160 | 192 / 160 | 1.20 | Input retains width. |
+| 100, 1280 and 360 | 112 / 112 | 134.39 / 112 | 1.20 | Whole input remains 112 px. |
+| 100, 360 at 200% | 107.5 / 107.5 | 107.5 / 107.5 | 1.00 | Whole input also remains 107.5 px; fallback. |
+
+All observed inputs were at least 44 px wide and 44 px high; document scroll widths did not exceed the viewport in the measured cases. The screenshot of Plan 100 at 360/200% shows the fraction and adjacent whole field separate, with focused outline visible. The bounding-box and screenshot checks do not establish physical touch accuracy or screen-reader performance. Keyboard Tab from each field moved to the next field, or the next control: Check for 108, 101 and 106; Help after Plan 100's denominator, then Check is available in sequence. At 360/200%, accessibility snapshots named the two fields Numerator and Denominator in 108 and 101, and Whole number, Top (numerator), Bottom (denominator) in 100. Plan 106 exposed `Numerator of a fraction in fourths` for the editable field; the visible fixed value `4` remained present, and its unit is included in the accessible name. This is a browser accessibility-tree observation, not a screen-reader session.
+
+For each sample, Enter on a six-digit partial/error draft produced identical visible feedback on baseline and wide preview: 108 and 101 requested completion, 106 reported whole-number digits, and 100 reported its 9999 maximum. Full six-digit draft strings remained in the measured inputs, and client/scroll widths were equal for 108, 101 and 106 across these measurements. Width and draft retention do not establish that an answer is accepted. For Plan 100, six digits exceed its 9999 entry bound; at 360/200%, all three input clients were 72 px and their six-digit content scroll width was 104 px in both versions. This is an existing internal-scroll limitation for an invalid retained draft, not an accepted-answer regression. A separate `9999` test on all three fields gave client width = scroll width = 72 px; Home, ArrowRight, Backspace and replacement preserved focus and restored the value in both versions. This corrects the earlier six-digit space requirement for this four-digit-bounded surface; it does not remove the need to evaluate readable editing for valid values.
+
+With opt-in, ordinary home, Plan 102 review wave, Plan 108 measuring, and a recognized Plan 102 review wave combined with Plan 108 parameters had no preview attribute. Prior production build at the same source candidate succeeded and its generated `dist` contained none of the preview markers; a production browser query was not separately exercised here. The opt-in is not an adoption or release decision. Visual owner review, actual zoom, physical touch and real assistive-technology checks remain separate. No source or Git edits were made during this comparison.
+## Independent production check
+
+At source pin `5f4c699`, the archived production build matched the preceding asset filenames and all four exact prototype URLs opened ordinary entry in disposable Chromium. The opt-in attribute was absent. In the DEV comparison, an independent repeat confirmed each of the twelve width/scale combinations and no document overflow. The owner preview remains local on port 5212. Wider adoption and production release are separate decisions.

@@ -1,0 +1,1728 @@
+[
+  {
+    "name": "108",
+    "w": 1280,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 121.5,
+      "y": 292.546875,
+      "w": 108,
+      "h": 189.59375,
+      "right": 229.5,
+      "bottom": 482.140625
+    },
+    "line": {
+      "x": 121.5,
+      "y": 300.546875,
+      "w": 96,
+      "h": 79.796875,
+      "right": 217.5,
+      "bottom": 380.34375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 121.5,
+          "y": 329.546875,
+          "w": 96,
+          "h": 44,
+          "right": 217.5,
+          "bottom": 373.546875
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 121.5,
+          "y": 430.140625,
+          "w": 96,
+          "h": 44,
+          "right": 217.5,
+          "bottom": 474.140625
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "108",
+    "w": 1280,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 121.5,
+      "y": 292.546875,
+      "w": 115.1875,
+      "h": 189.59375,
+      "right": 236.6875,
+      "bottom": 482.140625
+    },
+    "line": {
+      "x": 121.5,
+      "y": 300.546875,
+      "w": 115.1875,
+      "h": 79.796875,
+      "right": 236.6875,
+      "bottom": 380.34375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 131.09375,
+          "y": 329.546875,
+          "w": 96,
+          "h": 44,
+          "right": 227.09375,
+          "bottom": 373.546875
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 131.09375,
+          "y": 430.140625,
+          "w": 96,
+          "h": 44,
+          "right": 227.09375,
+          "bottom": 474.140625
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": "p108-share",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "108",
+    "w": 360,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 25,
+      "y": 267.15625,
+      "w": 108,
+      "h": 189.59375,
+      "right": 133,
+      "bottom": 456.75
+    },
+    "line": {
+      "x": 25,
+      "y": 275.15625,
+      "w": 96,
+      "h": 79.796875,
+      "right": 121,
+      "bottom": 354.953125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 25,
+          "y": 304.15625,
+          "w": 96,
+          "h": 44,
+          "right": 121,
+          "bottom": 348.15625
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 25,
+          "y": 404.75,
+          "w": 96,
+          "h": 44,
+          "right": 121,
+          "bottom": 448.75
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "108",
+    "w": 360,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 25,
+      "y": 267.15625,
+      "w": 115.1875,
+      "h": 189.59375,
+      "right": 140.1875,
+      "bottom": 456.75
+    },
+    "line": {
+      "x": 25,
+      "y": 275.15625,
+      "w": 115.1875,
+      "h": 79.796875,
+      "right": 140.1875,
+      "bottom": 354.953125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 34.59375,
+          "y": 304.15625,
+          "w": 96,
+          "h": 44,
+          "right": 130.59375,
+          "bottom": 348.15625
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 34.59375,
+          "y": 404.75,
+          "w": 96,
+          "h": 44,
+          "right": 130.59375,
+          "bottom": 448.75
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p108-share",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 76,
+        "scrollWidth": 76,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "108",
+    "w": 360,
+    "s": 2,
+    "wide": false,
+    "host": {
+      "x": 49,
+      "y": 867.5,
+      "w": 216,
+      "h": 379.1875,
+      "right": 265,
+      "bottom": 1246.6875
+    },
+    "line": {
+      "x": 49,
+      "y": 883.5,
+      "w": 192,
+      "h": 158.59375,
+      "right": 241,
+      "bottom": 1042.09375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 942.5,
+          "w": 192,
+          "h": 88,
+          "right": 241,
+          "bottom": 1030.5
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 49,
+          "y": 1142.6875,
+          "w": 192,
+          "h": 88,
+          "right": 241,
+          "bottom": 1230.6875
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 156,
+        "scrollWidth": 156,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 156,
+        "scrollWidth": 156,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "108",
+    "w": 360,
+    "s": 2,
+    "wide": true,
+    "host": {
+      "x": 49,
+      "y": 867.5,
+      "w": 230.390625,
+      "h": 379.1875,
+      "right": 279.390625,
+      "bottom": 1246.6875
+    },
+    "line": {
+      "x": 49,
+      "y": 883.5,
+      "w": 230.390625,
+      "h": 158.59375,
+      "right": 279.390625,
+      "bottom": 1042.09375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 68.1875,
+          "y": 942.5,
+          "w": 192,
+          "h": 88,
+          "right": 260.1875,
+          "bottom": 1030.5
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 68.1875,
+          "y": 1142.6875,
+          "w": 192,
+          "h": 88,
+          "right": 260.1875,
+          "bottom": 1230.6875
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p108-share",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 156,
+        "scrollWidth": 156,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 156,
+        "scrollWidth": 156,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 1280,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 249.5,
+      "y": 135.546875,
+      "w": 128,
+      "h": 153.59375,
+      "right": 377.5,
+      "bottom": 289.140625
+    },
+    "line": {
+      "x": 249.5,
+      "y": 139.546875,
+      "w": 128,
+      "h": 72.59375,
+      "right": 377.5,
+      "bottom": 212.140625
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 249.5,
+          "y": 160.546875,
+          "w": 128,
+          "h": 44,
+          "right": 377.5,
+          "bottom": 204.546875
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 249.5,
+          "y": 241.140625,
+          "w": 128,
+          "h": 44,
+          "right": 377.5,
+          "bottom": 285.140625
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 1280,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 249.5,
+      "y": 135.546875,
+      "w": 153.59375,
+      "h": 153.59375,
+      "right": 403.09375,
+      "bottom": 289.140625
+    },
+    "line": {
+      "x": 249.5,
+      "y": 139.546875,
+      "w": 153.59375,
+      "h": 72.59375,
+      "right": 403.09375,
+      "bottom": 212.140625
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 262.296875,
+          "y": 160.546875,
+          "w": 128,
+          "h": 44,
+          "right": 390.296875,
+          "bottom": 204.546875
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 262.296875,
+          "y": 241.140625,
+          "w": 128,
+          "h": 44,
+          "right": 390.296875,
+          "bottom": 285.140625
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": "p101-reverse",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 360,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 25,
+      "y": 121.15625,
+      "w": 128,
+      "h": 153.59375,
+      "right": 153,
+      "bottom": 274.75
+    },
+    "line": {
+      "x": 25,
+      "y": 125.15625,
+      "w": 128,
+      "h": 72.59375,
+      "right": 153,
+      "bottom": 197.75
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 25,
+          "y": 146.15625,
+          "w": 128,
+          "h": 44,
+          "right": 153,
+          "bottom": 190.15625
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 25,
+          "y": 226.75,
+          "w": 128,
+          "h": 44,
+          "right": 153,
+          "bottom": 270.75
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 360,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 25,
+      "y": 121.15625,
+      "w": 153.59375,
+      "h": 153.59375,
+      "right": 178.59375,
+      "bottom": 274.75
+    },
+    "line": {
+      "x": 25,
+      "y": 125.15625,
+      "w": 153.59375,
+      "h": 72.59375,
+      "right": 178.59375,
+      "bottom": 197.75
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 37.796875,
+          "y": 146.15625,
+          "w": 128,
+          "h": 44,
+          "right": 165.796875,
+          "bottom": 190.15625
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 37.796875,
+          "y": 226.75,
+          "w": 128,
+          "h": 44,
+          "right": 165.796875,
+          "bottom": 270.75
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p101-reverse",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 108,
+        "scrollWidth": 108,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 360,
+    "s": 2,
+    "wide": false,
+    "host": {
+      "x": 49,
+      "y": 369.3125,
+      "w": 247,
+      "h": 289.1875,
+      "right": 296,
+      "bottom": 658.5
+    },
+    "line": {
+      "x": 49,
+      "y": 377.3125,
+      "w": 247,
+      "h": 135.1875,
+      "right": 296,
+      "bottom": 512.5
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 420.3125,
+          "w": 247,
+          "h": 79,
+          "right": 296,
+          "bottom": 499.3125
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 49,
+          "y": 571.5,
+          "w": 247,
+          "h": 79,
+          "right": 296,
+          "bottom": 650.5
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 211,
+        "scrollWidth": 211,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 211,
+        "scrollWidth": 211,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "101",
+    "w": 360,
+    "s": 2,
+    "wide": true,
+    "host": {
+      "x": 49,
+      "y": 369.3125,
+      "w": 247,
+      "h": 289.1875,
+      "right": 296,
+      "bottom": 658.5
+    },
+    "line": {
+      "x": 49,
+      "y": 377.3125,
+      "w": 247,
+      "h": 135.1875,
+      "right": 296,
+      "bottom": 512.5
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 420.3125,
+          "w": 247,
+          "h": 79,
+          "right": 296,
+          "bottom": 499.3125
+        },
+        "name": "Numerator",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 49,
+          "y": 571.5,
+          "w": 247,
+          "h": 79,
+          "right": 296,
+          "bottom": 650.5
+        },
+        "name": "Denominator",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p101-reverse",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 211,
+        "scrollWidth": 211,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 211,
+        "scrollWidth": 211,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 1280,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 249.5,
+      "y": 385.203125,
+      "w": 80,
+      "h": 73,
+      "right": 329.5,
+      "bottom": 458.203125
+    },
+    "line": {
+      "x": 249.5,
+      "y": 429.203125,
+      "w": 80,
+      "h": 29,
+      "right": 329.5,
+      "bottom": 458.203125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 249.5,
+          "y": 385.203125,
+          "w": 80,
+          "h": 44,
+          "right": 329.5,
+          "bottom": 429.203125
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 60,
+        "scrollWidth": 60,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 1280,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 249.5,
+      "y": 385.203125,
+      "w": 96,
+      "h": 73,
+      "right": 345.5,
+      "bottom": 458.203125
+    },
+    "line": {
+      "x": 249.5,
+      "y": 429.203125,
+      "w": 96,
+      "h": 29,
+      "right": 345.5,
+      "bottom": 458.203125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 257.5,
+          "y": 385.203125,
+          "w": 80,
+          "h": 44,
+          "right": 337.5,
+          "bottom": 429.203125
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": "p106-fixed",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 60,
+        "scrollWidth": 60,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 360,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 25,
+      "y": 292.453125,
+      "w": 80,
+      "h": 73,
+      "right": 105,
+      "bottom": 365.453125
+    },
+    "line": {
+      "x": 25,
+      "y": 336.453125,
+      "w": 80,
+      "h": 29,
+      "right": 105,
+      "bottom": 365.453125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 25,
+          "y": 292.453125,
+          "w": 80,
+          "h": 44,
+          "right": 105,
+          "bottom": 336.453125
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 60,
+        "scrollWidth": 60,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 360,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 25,
+      "y": 292.453125,
+      "w": 96,
+      "h": 73,
+      "right": 121,
+      "bottom": 365.453125
+    },
+    "line": {
+      "x": 25,
+      "y": 336.453125,
+      "w": 96,
+      "h": 29,
+      "right": 121,
+      "bottom": 365.453125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 33,
+          "y": 292.453125,
+          "w": 80,
+          "h": 44,
+          "right": 113,
+          "bottom": 336.453125
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p106-fixed",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 60,
+        "scrollWidth": 60,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 360,
+    "s": 2,
+    "wide": false,
+    "host": {
+      "x": 49,
+      "y": 556.09375,
+      "w": 160,
+      "h": 134,
+      "right": 209,
+      "bottom": 690.09375
+    },
+    "line": {
+      "x": 49,
+      "y": 635.09375,
+      "w": 160,
+      "h": 55,
+      "right": 209,
+      "bottom": 690.09375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 556.09375,
+          "w": 160,
+          "h": 79,
+          "right": 209,
+          "bottom": 635.09375
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 124,
+        "scrollWidth": 124,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "106",
+    "w": 360,
+    "s": 2,
+    "wide": true,
+    "host": {
+      "x": 49,
+      "y": 556.09375,
+      "w": 192,
+      "h": 134,
+      "right": 241,
+      "bottom": 690.09375
+    },
+    "line": {
+      "x": 49,
+      "y": 635.09375,
+      "w": 192,
+      "h": 55,
+      "right": 241,
+      "bottom": 690.09375
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 65,
+          "y": 556.09375,
+          "w": 160,
+          "h": 79,
+          "right": 225,
+          "bottom": 635.09375
+        },
+        "name": "Numerator of a fraction in fourths\n4",
+        "mode": "numeric"
+      }
+    ],
+    "fixed": "4",
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p106-fixed",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 124,
+        "scrollWidth": 124,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 1280,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 249.5,
+      "y": 363.109375,
+      "w": 240,
+      "h": 153.59375,
+      "right": 489.5,
+      "bottom": 516.703125
+    },
+    "line": {
+      "x": 377.5,
+      "y": 367.109375,
+      "w": 112,
+      "h": 72.59375,
+      "right": 489.5,
+      "bottom": 439.703125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 249.5,
+          "y": 428.40625,
+          "w": 112,
+          "h": 44,
+          "right": 361.5,
+          "bottom": 472.40625
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 377.5,
+          "y": 388.109375,
+          "w": 112,
+          "h": 44,
+          "right": 489.5,
+          "bottom": 432.109375
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 377.5,
+          "y": 468.703125,
+          "w": 112,
+          "h": 44,
+          "right": 489.5,
+          "bottom": 512.703125
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 1280,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 249.5,
+      "y": 363.109375,
+      "w": 262.390625,
+      "h": 153.59375,
+      "right": 511.890625,
+      "bottom": 516.703125
+    },
+    "line": {
+      "x": 377.5,
+      "y": 367.109375,
+      "w": 134.390625,
+      "h": 72.59375,
+      "right": 511.890625,
+      "bottom": 439.703125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 249.5,
+          "y": 428.40625,
+          "w": 112,
+          "h": 44,
+          "right": 361.5,
+          "bottom": 472.40625
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 388.6875,
+          "y": 388.109375,
+          "w": 112,
+          "h": 44,
+          "right": 500.6875,
+          "bottom": 432.109375
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 388.6875,
+          "y": 468.703125,
+          "w": 112,
+          "h": 44,
+          "right": 500.6875,
+          "bottom": 512.703125
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      1265,
+      1280
+    ],
+    "attr": "p100-product",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 360,
+    "s": 1,
+    "wide": false,
+    "host": {
+      "x": 25,
+      "y": 380.71875,
+      "w": 240,
+      "h": 153.59375,
+      "right": 265,
+      "bottom": 534.3125
+    },
+    "line": {
+      "x": 153,
+      "y": 384.71875,
+      "w": 112,
+      "h": 72.59375,
+      "right": 265,
+      "bottom": 457.3125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 25,
+          "y": 446.015625,
+          "w": 112,
+          "h": 44,
+          "right": 137,
+          "bottom": 490.015625
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 153,
+          "y": 405.71875,
+          "w": 112,
+          "h": 44,
+          "right": 265,
+          "bottom": 449.71875
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 153,
+          "y": 486.3125,
+          "w": 112,
+          "h": 44,
+          "right": 265,
+          "bottom": 530.3125
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 360,
+    "s": 1,
+    "wide": true,
+    "host": {
+      "x": 25,
+      "y": 380.71875,
+      "w": 262.390625,
+      "h": 153.59375,
+      "right": 287.390625,
+      "bottom": 534.3125
+    },
+    "line": {
+      "x": 153,
+      "y": 384.71875,
+      "w": 134.390625,
+      "h": 72.59375,
+      "right": 287.390625,
+      "bottom": 457.3125
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 25,
+          "y": 446.015625,
+          "w": 112,
+          "h": 44,
+          "right": 137,
+          "bottom": 490.015625
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 164.1875,
+          "y": 405.71875,
+          "w": 112,
+          "h": 44,
+          "right": 276.1875,
+          "bottom": 449.71875
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 164.1875,
+          "y": 486.3125,
+          "w": 112,
+          "h": 44,
+          "right": 276.1875,
+          "bottom": 530.3125
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p100-product",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 92,
+        "scrollWidth": 92,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 360,
+    "s": 2,
+    "wide": false,
+    "host": {
+      "x": 49,
+      "y": 1068.5,
+      "w": 247,
+      "h": 289.1875,
+      "right": 296,
+      "bottom": 1357.6875
+    },
+    "line": {
+      "x": 188.5,
+      "y": 1076.5,
+      "w": 107.5,
+      "h": 135.1875,
+      "right": 296,
+      "bottom": 1211.6875
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 1195.09375,
+          "w": 107.5,
+          "h": 79,
+          "right": 156.5,
+          "bottom": 1274.09375
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 188.5,
+          "y": 1119.5,
+          "w": 107.5,
+          "h": 79,
+          "right": 296,
+          "bottom": 1198.5
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 188.5,
+          "y": 1270.6875,
+          "w": 107.5,
+          "h": 79,
+          "right": 296,
+          "bottom": 1349.6875
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": null,
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "name": "100",
+    "w": 360,
+    "s": 2,
+    "wide": true,
+    "host": {
+      "x": 49,
+      "y": 1068.5,
+      "w": 247,
+      "h": 289.1875,
+      "right": 296,
+      "bottom": 1357.6875
+    },
+    "line": {
+      "x": 188.5,
+      "y": 1076.5,
+      "w": 107.5,
+      "h": 135.1875,
+      "right": 296,
+      "bottom": 1211.6875
+    },
+    "inputs": [
+      {
+        "rect": {
+          "x": 49,
+          "y": 1195.09375,
+          "w": 107.5,
+          "h": 79,
+          "right": 156.5,
+          "bottom": 1274.09375
+        },
+        "name": "Whole number",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 188.5,
+          "y": 1119.5,
+          "w": 107.5,
+          "h": 79,
+          "right": 296,
+          "bottom": 1198.5
+        },
+        "name": "Top (numerator)",
+        "mode": "numeric"
+      },
+      {
+        "rect": {
+          "x": 188.5,
+          "y": 1270.6875,
+          "w": 107.5,
+          "h": 79,
+          "right": 296,
+          "bottom": 1349.6875
+        },
+        "name": "Bottom (denominator)",
+        "mode": "numeric"
+      }
+    ],
+    "scroll": [
+      345,
+      360
+    ],
+    "attr": "p100-product",
+    "edits": [
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      },
+      {
+        "value": "123456",
+        "focused": true,
+        "clientWidth": 72,
+        "scrollWidth": 104,
+        "outline": "3px",
+        "offset": "3px"
+      }
+    ]
+  },
+  {
+    "exclusion": "",
+    "attribute": null
+  },
+  {
+    "exclusion": "review-wave=102-group",
+    "attribute": null
+  },
+  {
+    "exclusion": "review-plan108=1&mode=measure",
+    "attribute": null
+  },
+  {
+    "exclusion": "review-wave=102-group&review-plan108=1&mode=share",
+    "attribute": null
+  }
+]
