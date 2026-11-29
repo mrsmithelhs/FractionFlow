@@ -1,0 +1,128 @@
+[
+  {
+    "i": 3,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "summary": "The line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.",
+    "svg": {
+      "x": 49,
+      "y": 305.3125,
+      "width": 247,
+      "height": 89.1875,
+      "top": 305.3125,
+      "right": 296,
+      "bottom": 394.5,
+      "left": 49
+    },
+    "circle": {
+      "x": 263.40264892578125,
+      "y": 336.87115478515625,
+      "width": 9.60479736328125,
+      "height": 9.60479736328125,
+      "top": 336.87115478515625,
+      "right": 273.0074462890625,
+      "bottom": 346.4759521484375,
+      "left": 263.40264892578125
+    },
+    "pointer": {
+      "x": 268.2050476074219,
+      "y": 346.4759521484375,
+      "width": 0,
+      "height": 3.4302978515625,
+      "top": 346.4759521484375,
+      "right": 268.2050476074219,
+      "bottom": 349.90625,
+      "left": 268.2050476074219
+    },
+    "tickSpacing": 10.633895874023438,
+    "point": "319.5",
+    "pointerX": "319.5",
+    "overflow": -15,
+    "linear": "Name the point in tenths.\n\nThe line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.\n\nShow picture\nNumerator of a fraction in tenths\n10\nCheck\nHelp"
+  },
+  {
+    "i": 4,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "summary": "The line starts at 0 and ends at 3. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.",
+    "svg": {
+      "x": 49,
+      "y": 305.3125,
+      "width": 247,
+      "height": 89.1875,
+      "top": 305.3125,
+      "right": 296,
+      "bottom": 394.5,
+      "left": 49
+    },
+    "circle": {
+      "x": 196.0546417236328,
+      "y": 336.87115478515625,
+      "width": 9.604812622070312,
+      "height": 9.60479736328125,
+      "top": 336.87115478515625,
+      "right": 205.65945434570312,
+      "bottom": 346.4759521484375,
+      "left": 196.0546417236328
+    },
+    "pointer": {
+      "x": 200.85704040527344,
+      "y": 346.4759521484375,
+      "width": 0,
+      "height": 3.4302978515625,
+      "top": 346.4759521484375,
+      "right": 200.85704040527344,
+      "bottom": 349.90625,
+      "left": 200.85704040527344
+    },
+    "tickSpacing": 7.089263916015625,
+    "point": "221.33333333333334",
+    "pointerX": "221.33333333333334",
+    "overflow": -15,
+    "linear": "Name the point in tenths.\n\nThe line starts at 0 and ends at 3. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.\n\nShow picture\nNumerator of a fraction in tenths\n10\nCheck\nHelp"
+  },
+  {
+    "i": 3,
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "summary": "The line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.",
+    "svg": {
+      "x": 249.5,
+      "y": 135.546875,
+      "width": 512,
+      "height": 184.875,
+      "top": 135.546875,
+      "right": 761.5,
+      "bottom": 320.421875,
+      "left": 249.5
+    },
+    "circle": {
+      "x": 693.9302978515625,
+      "y": 200.96417236328125,
+      "width": 19.90960693359375,
+      "height": 19.909622192382812,
+      "top": 200.96417236328125,
+      "right": 713.8399047851562,
+      "bottom": 220.87379455566406,
+      "left": 693.9302978515625
+    },
+    "pointer": {
+      "x": 703.8851318359375,
+      "y": 220.87379455566406,
+      "width": 0,
+      "height": 7.1105804443359375,
+      "top": 220.87379455566406,
+      "right": 703.8851318359375,
+      "bottom": 227.984375,
+      "left": 703.8851318359375
+    },
+    "tickSpacing": 22.04278564453125,
+    "point": "319.5",
+    "pointerX": "319.5",
+    "overflow": -15,
+    "linear": "Name the point in tenths.\n\nThe line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.\n\nShow picture\nNumerator of a fraction in tenths\n10\nCheck\nHelp"
+  }
+]
