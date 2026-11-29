@@ -2,6 +2,8 @@
 
 The owner reviewed `e9514068` and requested changes to both directions. Help should address the current denominator. Fractions given in other units should let the learner choose a power-of-ten denominator and then work through the conversion. The owner also asked to consider a multi-step reverse task and to use the ordinary FractionFlow shell when integrating the activity. The current build remains the reference for exact equivalence and its mixed order.
 
+The owner subsequently said “I adopt both proposed Plan 109 sequences for implementation” in FF Owner Review. The mechanism still needs to identify the ordinary-shell integration and replay paths before source work. Mounted review, default exposure and release remain separate.
+
 ## Fraction to decimal
 
 For a fraction already in tenths or hundredths, keep one response. Help names the given unit, such as “The denominator is 100. Each part is one hundredth. Use the hundredths place.” Include a worked value different from the active answer only if it adds a step the hint leaves unclear.
@@ -29,4 +31,4 @@ This version adds one decision about the decimal unit and preserves the accepted
 - Use the ordinary shell, house feedback, stacked fractions and navigation. Each active response gets one Check. Match the existing scoped Enter behavior where the region already supports it. Keep the project-wide Enter rule separate.
 - Preserve the draft, prior correct decisions and Help state through the picture/text switch. Test announcements, focus at each new question, keyboard and touch paths, 360px and enlarged text. Check that a wrong answer neither replaces prior work nor exposes a later answer.
 - Keep the existing amount mix unless identity-specific evidence warrants a change. Give the staged episode its own versioned intents and replay identity. Preserve Plan 101 and both earlier Plan 104/109 replay contracts. Use an isolated or explicitly gated normal-shell preview for review.
-- Before source work, ask whether the owner wants three forward decisions for other denominators and two reverse decisions with a flexible final answer. Use `7/20`, both `2/5` paths, `1/20`, `0.75` with both equivalent responses, and `0.40` for the mounted examples. Default exposure and release remain separate.
+- Use `7/20`, both `2/5` paths, `1/20`, `0.75` with both equivalent responses, and `0.40` for the mounted examples. Proceed after the mechanism gate, then return the pinned review. Default exposure and release remain separate.
