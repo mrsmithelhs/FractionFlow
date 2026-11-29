@@ -49,7 +49,17 @@ async function run() {
         const nextLinear = (await main.innerText()).split('\n').filter(Boolean);
         await page.getByRole('button', { name: 'Show the picture', exact: true }).click();
         assert.deepEqual((await main.innerText()).split('\n').filter(Boolean), next);
-        console.log(JSON.stringify({ width, height, seed, initial, wrongRetainedAfterHelp: true, help, next, nextLinear, geometry }));
+        let encounterFocus = null;
+        if (next.includes('Look at these two fractions.')) {
+          const target = main.getByRole('button', { name: 'Next', exact: true });
+          await target.focus();
+          await page.keyboard.press('Enter');
+          const focused = () => page.evaluate(() => ({ tag: document.activeElement.tagName, label: document.activeElement.getAttribute('aria-label') || document.activeElement.textContent.trim().slice(0, 60) }));
+          const afterEnter = await focused();
+          await page.keyboard.press('Tab');
+          encounterFocus = { afterEnter, afterTab: await focused() };
+        }
+        console.log(JSON.stringify({ width, height, seed, initial, wrongRetainedAfterHelp: true, help, next, nextLinear, geometry, encounterFocus }));
       } finally {
         await context.close();
       }

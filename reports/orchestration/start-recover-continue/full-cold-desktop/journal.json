@@ -1,0 +1,472 @@
+{
+  "startedAt": "2026-11-29T18:07:02.828Z",
+  "browserVersion": "158.0.8127.88",
+  "requestedViewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "mode": "mouse",
+  "url": "http://127.0.0.1:65166/FractionFlow/",
+  "maxActions": 60,
+  "maxCaptures": 64,
+  "interface": "Screenshots and coordinate/key actions only; other tool access remains instruction-restricted",
+  "actions": [
+    {
+      "type": "click",
+      "x": 179,
+      "y": 375,
+      "at": "2026-11-29T18:07:23.005Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 634,
+      "y": 556,
+      "at": "2026-11-29T18:07:28.972Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 355,
+      "y": 527,
+      "at": "2026-11-29T18:07:34.535Z",
+      "status": "executed"
+    },
+    {
+      "type": "type",
+      "x": 330,
+      "y": 519,
+      "text": "5",
+      "replace": true,
+      "at": "2026-11-29T18:07:39.744Z",
+      "status": "failed",
+      "error": "Unsupported action for this input mode"
+    },
+    {
+      "type": "click",
+      "x": 330,
+      "y": 519,
+      "at": "2026-11-29T18:07:43.881Z",
+      "status": "executed"
+    },
+    {
+      "type": "type",
+      "text": "5",
+      "replace": true,
+      "at": "2026-11-29T18:07:53.360Z",
+      "status": "failed",
+      "error": "Unsupported action for this input mode"
+    },
+    {
+      "type": "number",
+      "text": "5",
+      "replace": true,
+      "at": "2026-11-29T18:07:56.979Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 439,
+      "y": 519,
+      "at": "2026-11-29T18:08:01.857Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 332,
+      "y": 585,
+      "at": "2026-11-29T18:08:07.401Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "8",
+      "replace": true,
+      "at": "2026-11-29T18:08:07.452Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 434,
+      "y": 585,
+      "at": "2026-11-29T18:08:07.499Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 635,
+      "y": 589,
+      "at": "2026-11-29T18:08:12.283Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 629,
+      "y": 606,
+      "at": "2026-11-29T18:08:17.078Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 632,
+      "y": 653,
+      "at": "2026-11-29T18:08:22.468Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 334,
+      "y": 680,
+      "at": "2026-11-29T18:08:27.873Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "6",
+      "replace": true,
+      "at": "2026-11-29T18:08:27.914Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 489,
+      "y": 680,
+      "at": "2026-11-29T18:08:27.948Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 633,
+      "y": 590,
+      "at": "2026-11-29T18:08:33.077Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 332,
+      "y": 566,
+      "at": "2026-11-29T18:08:38.676Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "10",
+      "replace": true,
+      "at": "2026-11-29T18:08:38.717Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 438,
+      "y": 568,
+      "at": "2026-11-29T18:08:38.757Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 631,
+      "y": 571,
+      "at": "2026-11-29T18:08:43.416Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 630,
+      "y": 606,
+      "at": "2026-11-29T18:08:48.303Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 332,
+      "y": 501,
+      "at": "2026-11-29T18:08:53.413Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "5",
+      "replace": true,
+      "at": "2026-11-29T18:08:53.445Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 437,
+      "y": 501,
+      "at": "2026-11-29T18:08:53.482Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 333,
+      "y": 501,
+      "at": "2026-11-29T18:08:58.558Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "2",
+      "replace": true,
+      "at": "2026-11-29T18:08:58.614Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 438,
+      "y": 501,
+      "at": "2026-11-29T18:08:58.669Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 333,
+      "y": 567,
+      "at": "2026-11-29T18:09:03.737Z",
+      "status": "executed"
+    },
+    {
+      "type": "number",
+      "text": "7",
+      "replace": true,
+      "at": "2026-11-29T18:09:03.771Z",
+      "status": "executed"
+    },
+    {
+      "type": "click",
+      "x": 438,
+      "y": 568,
+      "at": "2026-11-29T18:09:03.807Z",
+      "status": "executed"
+    }
+  ],
+  "captures": [
+    {
+      "file": "screen-01.png",
+      "note": "Command-tool session ready",
+      "at": "2026-11-29T18:07:04.293Z",
+      "afterAction": 0,
+      "sha256": "2c04b6f9efb053201832e9a473d1972c2f9ba2795254d207fce62f637d7de035"
+    },
+    {
+      "file": "screen-02.png",
+      "note": "click",
+      "at": "2026-11-29T18:07:23.286Z",
+      "afterAction": 1,
+      "sha256": "13206aa5687994d2965b9fcdadcc1080cd6361c568e2d0aa21f8a7ca520b5901"
+    },
+    {
+      "file": "screen-03.png",
+      "note": "click",
+      "at": "2026-11-29T18:07:29.053Z",
+      "afterAction": 2,
+      "sha256": "791bea075acf7aba6a36b8f412b5c3e2287f4067e281f01af1bd0a3dbc1bb4fc"
+    },
+    {
+      "file": "screen-04.png",
+      "note": "click",
+      "at": "2026-11-29T18:07:34.585Z",
+      "afterAction": 3,
+      "sha256": "148e2df0002e28152cc770c6f7cd10907fc26d99259de38dad683360dae9d43c"
+    },
+    {
+      "file": "screen-05.png",
+      "note": "click",
+      "at": "2026-11-29T18:07:44.020Z",
+      "afterAction": 5,
+      "sha256": "13cdd386814d8117d8b03561ac0dba04ab3fdbf7b952c5aa850fdc8d4e67d73d"
+    },
+    {
+      "file": "screen-06.png",
+      "note": "number",
+      "at": "2026-11-29T18:07:57.017Z",
+      "afterAction": 7,
+      "sha256": "9d5c7bb4a30639b45e48ba912ceb0ed6ba5e8b515686c4c15bd483e628d31984"
+    },
+    {
+      "file": "screen-07.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:01.911Z",
+      "afterAction": 8,
+      "sha256": "553b2a52661f5e47817b03f44eaa4b294b376926004a6ed1fd3271513d4c54a0"
+    },
+    {
+      "file": "screen-08.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:07.451Z",
+      "afterAction": 9,
+      "sha256": "7e7e6205b827d78a77fdcc1e11d4fb8ffe33f685d6e6f18e6bd10d36fd58b1d3"
+    },
+    {
+      "file": "screen-09.png",
+      "note": "number",
+      "at": "2026-11-29T18:08:07.498Z",
+      "afterAction": 10,
+      "sha256": "00dd4cd7bfbb846785fb0f96600ff280577482ac7f3cda404a7406d03938abeb"
+    },
+    {
+      "file": "screen-10.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:07.549Z",
+      "afterAction": 11,
+      "sha256": "a1a0fb50e24a56f3db47004eb399590edebbe79036a7837dbcb92253f944d72f"
+    },
+    {
+      "file": "screen-11.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:12.350Z",
+      "afterAction": 12,
+      "sha256": "1ec265b591d9adbf2a63d2c23f3dc8250a39ceef36d360a73588d2115b91aec2"
+    },
+    {
+      "file": "screen-12.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:17.120Z",
+      "afterAction": 13,
+      "sha256": "8753a78ed5e80a47d2fe3db72ead695ffdf6ac515aabb2a03994b147cb3e3624"
+    },
+    {
+      "file": "screen-13.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:22.582Z",
+      "afterAction": 14,
+      "sha256": "3960528aba3c3859c4ae81c72a110a7ae2a49843f83013803a0dcbb6953d4c0c"
+    },
+    {
+      "file": "screen-14.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:27.913Z",
+      "afterAction": 15,
+      "sha256": "3960528aba3c3859c4ae81c72a110a7ae2a49843f83013803a0dcbb6953d4c0c"
+    },
+    {
+      "file": "screen-15.png",
+      "note": "number",
+      "at": "2026-11-29T18:08:27.947Z",
+      "afterAction": 16,
+      "sha256": "2769373198f9e97184b003dec6b969483c1d17cb9fb7a7ea919ce38f06cbd9f6"
+    },
+    {
+      "file": "screen-16.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:27.988Z",
+      "afterAction": 17,
+      "sha256": "b932f1adb59bf2390708b985a6e6261a2f1b312769ac67a088725369d62738a4"
+    },
+    {
+      "file": "screen-17.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:33.115Z",
+      "afterAction": 18,
+      "sha256": "5b1ce4f344eb50c0591baeb5abf99cd1871b604bb412a20b8b0280cdb9c9a698"
+    },
+    {
+      "file": "screen-18.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:38.716Z",
+      "afterAction": 19,
+      "sha256": "72d2ec4b04ff097d5a6e43b8c1ffa98d1007a920f6058a92f2c427994bc57987"
+    },
+    {
+      "file": "screen-19.png",
+      "note": "number",
+      "at": "2026-11-29T18:08:38.756Z",
+      "afterAction": 20,
+      "sha256": "6412ff81ed89e6e87d0a7400838557fe7e26008109ade81652d2129d46fc7c0d"
+    },
+    {
+      "file": "screen-20.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:38.802Z",
+      "afterAction": 21,
+      "sha256": "72fc822b1b3ee5c08216465e39d85ef153bbbacaae3f106b95e97d0d0bd0dae6"
+    },
+    {
+      "file": "screen-21.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:43.468Z",
+      "afterAction": 22,
+      "sha256": "5459042fac9ad9fd6d1655e9066974ba6d415286e633f1a71c329c0e1846ffb5"
+    },
+    {
+      "file": "screen-22.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:48.340Z",
+      "afterAction": 23,
+      "sha256": "1009f4116eb36d047f0bbdceab48938d5ab1282e76f5701574ec1e6e5bf4010c"
+    },
+    {
+      "file": "screen-23.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:53.444Z",
+      "afterAction": 24,
+      "sha256": "0d4f112d93b6306a482f73a452f3a17dd82941e63da45a884ebdff80ee4b7adf"
+    },
+    {
+      "file": "screen-24.png",
+      "note": "number",
+      "at": "2026-11-29T18:08:53.481Z",
+      "afterAction": 25,
+      "sha256": "b502109f8b664eebf0cc4cca0a5b80e81a7a18217d4cca115982c666021098b3"
+    },
+    {
+      "file": "screen-25.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:53.522Z",
+      "afterAction": 26,
+      "sha256": "4b58c43b9d21b439030fba952a0903c144ef4da62f86f1f6fee205f963b01ca5"
+    },
+    {
+      "file": "screen-26.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:58.613Z",
+      "afterAction": 27,
+      "sha256": "deb73d6a4c2a982b7080fba546a9ed05e60f98f381397f5e6544e9bc29abd89e"
+    },
+    {
+      "file": "screen-27.png",
+      "note": "number",
+      "at": "2026-11-29T18:08:58.667Z",
+      "afterAction": 28,
+      "sha256": "59d8890ad22b9fa69e0989b428642d7ee3c10314ba91a67e162ed72c23cf8eb4"
+    },
+    {
+      "file": "screen-28.png",
+      "note": "click",
+      "at": "2026-11-29T18:08:58.724Z",
+      "afterAction": 29,
+      "sha256": "b79df298428ea78a934adb2a6c3c965e3b65de1ec57e80a74b54b61eba821f4a"
+    },
+    {
+      "file": "screen-29.png",
+      "note": "click",
+      "at": "2026-11-29T18:09:03.771Z",
+      "afterAction": 30,
+      "sha256": "28d6c04a9e4c57b2d804cfc88f67b655c5753542bbb828fa57a507db1bb06083"
+    },
+    {
+      "file": "screen-30.png",
+      "note": "number",
+      "at": "2026-11-29T18:09:03.806Z",
+      "afterAction": 31,
+      "sha256": "b4a1e6e2bda05b5eab3323aca68125eec7bbb5c134e98696fa63c3366dd46f0b"
+    },
+    {
+      "file": "screen-31.png",
+      "note": "click",
+      "at": "2026-11-29T18:09:03.839Z",
+      "afterAction": 32,
+      "sha256": "35243078ce7d54c717310ac22adb020b1d949eeaa18f73c65563a4cc66ed6c66"
+    },
+    {
+      "file": "screen-32.png",
+      "note": "Practice complete after three problems; first-time desktop learner route, no help opened",
+      "at": "2026-11-29T18:09:09.253Z",
+      "afterAction": 32,
+      "sha256": "35243078ce7d54c717310ac22adb020b1d949eeaa18f73c65563a4cc66ed6c66"
+    }
+  ],
+  "pageErrors": [],
+  "finishedAt": "2026-11-29T18:09:09.254Z",
+  "closeNote": "Stopped at Practice complete as requested"
+}

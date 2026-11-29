@@ -90,9 +90,17 @@ As of November 29, the owner has accepted all rendered activities in Plans 100�
 
 **Follow-up preview at `b75e594d5bbab3c874a8af010ac59a6ec8a88d97`.** [Open practice history and the revised set sequence](http://127.0.0.1:5202/FractionFlow/?review-plan104=1&sample=4). On the home page, open the gear and **Practice history**. For the sequence, choose **Choose what to practice** and **Find a fraction of a set**. Sample 4 remains the 30-counter example. Subsequent set samples mix group sizes. Use a disposable profile to try Clear. [History storage witness](../development/plan-104-shared-catalog-and-practice-integration/history-populated-browser-witness.md) · [Set progression evidence](../development/plan-104-shared-catalog-and-practice-integration/set-order-repair-progress.md)
 
+The owner accepted the revised gear menu at `b75e594`: “The revised history menu looks clear and concise. I accept it.” Remaining integration and release decisions stay open.
+
+The owner accepted the revised set sequence at `b75e594`: “The revised set progression provides a better mix for learners. I accept it.” Remaining integration and release decisions stay open.
+
 At the integrated hundredths review, the owner liked the worked examples and grid and requested mixed-denominator progression beyond powers of ten. [Decimal follow-up design](../development/plan-104-shared-catalog-and-practice-integration/decimal-progression-follow-up.md) proposes a gated extension. This is a separate design decision before source changes.
 
+The owner said the integrated improper-fraction practice looked good at `8b1d5d5`. This applies to that rendered item. Overall Plan 104 acceptance, default exposure and production release remain separate.
+
 **Plan 106 rendered review at the same preview pin.** [Open line-to-notation](http://127.0.0.1:5202/FractionFlow/?review-wave=106-line). Name the point in fourths by entering the numerator, then Check. Use Next to reach an exact whole, a point above two, and eighths. Try **Show text only** on a case with an in-progress response. The preview includes conditional eighths for review. Mounted acceptance, ordinary exposure and release are still open. [Implementation evidence](../development/plan-106-number-line-notation-implementation/progress.md)
+
+**Plan 92 rendered review preparation.** The ordinary Start evidence includes a complete generated comparison and subtraction visit and seeded recovery. A focused keyboard repair is in progress before the owner-facing pin is refreshed. A temporary taller-desktop probe completed one generated visit. Existing admission and fallback remain in force pending a separate fit decision. [Goal evidence and repair queue](start-recover-continue.md)
 
 [Open the ordinary app in review mode](http://127.0.0.1:5199/FractionFlow/?review-plan104=1). Choose **Choose what to practice**, then look under **More fraction practice**. The source pin is `8b1d5d5d438e13797a28204329188ef2d10afda6`. There are 30 versioned records in each of six practice choices, including 30 distinct values used in both conversion directions. Add `&sample=4` for a 30-counter set in two groups, `&sample=29` for three groups, or `&sample=15` for the hundredths worked examples in decimal conversion. The query starts the chosen bank at that item and preserves ordinary Next and exhaustion.
 
