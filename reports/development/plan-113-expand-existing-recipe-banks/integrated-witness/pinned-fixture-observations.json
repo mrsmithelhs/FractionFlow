@@ -1,0 +1,44 @@
+{
+  "pin": "04d077c",
+  "viewport": [
+    360,
+    740
+  ],
+  "rootTextPercent": 200,
+  "states": "mounted first-new and final active states only",
+  "rows": [
+    {
+      "id": "sum-under-one",
+      "position": "first-new",
+      "sample": 15,
+      "item": "plan85-candidate-02",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "sum-under-one",
+      "position": "last",
+      "sample": 36,
+      "item": "plan85-candidate-15",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "like-denominator-subtraction",
+      "position": "first-new",
+      "sample": 8,
+      "item": "plan85-takeaway-01",
+      "documentWidth": 345,
+      "viewport": 360
+    },
+    {
+      "id": "like-denominator-subtraction",
+      "position": "last",
+      "sample": 34,
+      "item": "plan85-takeaway-20",
+      "documentWidth": 345,
+      "viewport": 360
+    }
+  ],
+  "errors": []
+}

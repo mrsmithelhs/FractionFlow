@@ -1,0 +1,11 @@
+{
+  "method": "immutable dca216f DEV archive; CSS 200%, reduced motion; group and ungroup then correct result",
+  "result": {
+    "pressed": "true",
+    "ungrouped": "false",
+    "animation": 0,
+    "groupCount": 2,
+    "dots": 30,
+    "body": 345
+  }
+}
