@@ -1,0 +1,2664 @@
+[
+  {
+    "id": "unlike-denominator-subtraction",
+    "setId": "unlike-subtraction-vetted-set",
+    "setRevision": "3",
+    "count": 30,
+    "items": [
+      {
+        "id": "plan40-construct-half-fifth-10",
+        "fixtureId": "curated-plan40-construct-one-half-one-fifth",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "10",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-construct-three-fourths-two-fifths-20",
+        "fixtureId": "curated-relatively-prime-subtraction",
+        "authoringRevision": "plan03-fixtures-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "20",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-construct-five-sixths-three-eighths-24",
+        "fixtureId": "curated-shared-factor-subtraction",
+        "authoringRevision": "plan03-fixtures-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "24",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-inspect-two-thirds-one-fourth-12",
+        "fixtureId": "curated-plan40-inspect-two-thirds-one-fourth",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "12",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-inspect-seven-tenths-one-fourth-20",
+        "fixtureId": "curated-plan40-inspect-seven-tenths-one-fourth",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "20",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-inspect-five-sixths-seven-tenths-30",
+        "fixtureId": "curated-plan40-inspect-five-sixths-seven-tenths",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "30",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-identify-five-sixths-one-third-6",
+        "fixtureId": "curated-nested-subtraction-reducible",
+        "authoringRevision": "plan03-fixtures-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "6",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-identify-one-half-one-eighth-8",
+        "fixtureId": "curated-plan40-identify-one-half-one-eighth",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "8",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan40-identify-two-thirds-five-twelfths-12",
+        "fixtureId": "curated-plan40-identify-two-thirds-five-twelfths",
+        "authoringRevision": "plan40-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "12",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-construct-two-thirds-one-fifth-15",
+        "fixtureId": "curated-plan76-construct-two-thirds-one-fifth-15",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "15",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-construct-five-sixths-one-tenth-30",
+        "fixtureId": "curated-plan76-construct-five-sixths-one-tenth-30",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "30",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-construct-three-fifths-one-fourth-20",
+        "fixtureId": "curated-plan76-construct-three-fifths-one-fourth-20",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "20",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-inspect-three-fourths-one-fifth-20",
+        "fixtureId": "curated-plan76-inspect-three-fourths-one-fifth-20",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "20",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-inspect-seven-eighths-one-sixth-24",
+        "fixtureId": "curated-plan76-inspect-seven-eighths-one-sixth-24",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "24",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-inspect-four-fifths-one-third-15",
+        "fixtureId": "curated-plan76-inspect-four-fifths-one-third-15",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "15",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-identify-seven-eighths-one-fourth-8",
+        "fixtureId": "curated-plan76-identify-seven-eighths-one-fourth-8",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "8",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan76-identify-three-fourths-one-eighth-8",
+        "fixtureId": "curated-plan76-identify-three-fourths-one-eighth-8",
+        "authoringRevision": "plan76-record-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "8",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-construct-five-sixths-one-fourth-12",
+        "fixtureId": "isolated-plan85-construct-five-sixths-one-fourth-12",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "12",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-construct-five-eighths-one-sixth-24",
+        "fixtureId": "isolated-plan85-construct-five-eighths-one-sixth-24",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "24",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-construct-seven-tenths-one-third-30",
+        "fixtureId": "isolated-plan85-construct-seven-tenths-one-third-30",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "30",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-construct-four-fifths-one-sixth-30",
+        "fixtureId": "isolated-plan85-construct-four-fifths-one-sixth-30",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.construct-equivalent",
+        "patternRevision": "1",
+        "targetDenominator": "30",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-inspect-seven-eighths-one-third-24",
+        "fixtureId": "isolated-plan85-inspect-seven-eighths-one-third-24",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "24",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-inspect-four-fifths-one-half-10",
+        "fixtureId": "isolated-plan85-inspect-four-fifths-one-half-10",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "10",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-inspect-five-sixths-one-fifth-30",
+        "fixtureId": "isolated-plan85-inspect-five-sixths-one-fifth-30",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "30",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-inspect-five-eighths-one-third-24",
+        "fixtureId": "isolated-plan85-inspect-five-eighths-one-third-24",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.inspect-keep-repair",
+        "patternRevision": "1",
+        "targetDenominator": "24",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-identify-five-eighths-one-fourth-8",
+        "fixtureId": "isolated-plan85-identify-five-eighths-one-fourth-8",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "8",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-identify-three-fourths-one-half-4",
+        "fixtureId": "isolated-plan85-identify-three-fourths-one-half-4",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "4",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-identify-seven-twelfths-one-third-12",
+        "fixtureId": "isolated-plan85-identify-seven-twelfths-one-third-12",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "12",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-identify-two-thirds-one-sixth-6",
+        "fixtureId": "isolated-plan85-identify-two-thirds-one-sixth-6",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "6",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      },
+      {
+        "id": "plan85-isolated-identify-five-sixths-one-half-6",
+        "fixtureId": "isolated-plan85-identify-five-sixths-one-half-6",
+        "authoringRevision": "plan85-isolated-v1",
+        "episodeDefinitionId": "phase-3-reusable-subtraction-recipes",
+        "episodeDefinitionRevision": "1",
+        "patternId": "unlike-subtraction.identify-side-construct",
+        "patternRevision": "1",
+        "targetDenominator": "6",
+        "taskDataId": "plan40-subtraction-recipe-task-data",
+        "taskDataRevision": "1"
+      }
+    ]
+  },
+  {
+    "id": "mixed-number-addition-with-regrouping",
+    "setId": "mixed-number-addition-with-regrouping",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "plan74-add-01",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-02",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-03",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-04",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-05",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-06",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-07",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-08",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-09",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-10",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-11",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-12",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-13",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-14",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-15",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-16",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-17",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-18",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-19",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-20",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-21",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-22",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-23",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-24",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-25",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-26",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-27",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-28",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-29",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan74-add-30",
+        "episodeDefinitionId": "phase-5-mixed-number-addition-with-regrouping",
+        "episodeDefinitionRevision": "1"
+      }
+    ]
+  },
+  {
+    "id": "mixed-number-subtraction-without-decomposition",
+    "setId": "mixed-number-subtraction-without-decomposition",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "plan78-subtract-01",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-02",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-03",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-04",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-05",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-06",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-07",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-08",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-09",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-10",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-11",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-12",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-13",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-14",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-15",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-16",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-17",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-18",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-19",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-20",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-21",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-22",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-23",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-24",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-25",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-26",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-27",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-28",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-29",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan78-subtract-30",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-without-decomposition",
+        "episodeDefinitionRevision": "1"
+      }
+    ]
+  },
+  {
+    "id": "mixed-number-subtraction-with-decomposition",
+    "setId": "mixed-number-subtraction-with-decomposition",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "plan82-subtract-01",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-02",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-03",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-04",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-05",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-06",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-07",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-08",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-09",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-10",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-11",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-12",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-13",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-14",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-15",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-16",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-17",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-18",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-19",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-20",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-21",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-22",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-23",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-24",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-25",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-26",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-27",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-28",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-29",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      },
+      {
+        "id": "plan82-subtract-30",
+        "episodeDefinitionId": "phase-5-mixed-number-subtraction-with-decomposition",
+        "episodeDefinitionRevision": "1"
+      }
+    ]
+  },
+  {
+    "id": "plan104-product",
+    "setId": "plan104-product-set",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "p104-product-1",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-2",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-3",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-4",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-5",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-6",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-7",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-8",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-9",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-10",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-11",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-12",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-13",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-14",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-15",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-16",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-17",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-18",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-19",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-20",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-21",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-22",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-23",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-24",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-25",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-26",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-27",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-28",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-29",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-product-30",
+        "episodeDefinitionId": "plan104-product",
+        "episodeDefinitionRevision": "2"
+      }
+    ]
+  },
+  {
+    "id": "plan104-set",
+    "setId": "plan104-set-set",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "p104-set-1",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-2",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-3",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-4",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-5",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-9",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-6",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-13",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-7",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-17",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-8",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-21",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-30",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-10",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-11",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-12",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-14",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-15",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-16",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-18",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-19",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-20",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-22",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-23",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-24",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-25",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-26",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-27",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-28",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-set-29",
+        "episodeDefinitionId": "plan104-set",
+        "episodeDefinitionRevision": "2"
+      }
+    ]
+  },
+  {
+    "id": "plan104-decimal-forward",
+    "setId": "plan104-decimal-forward-set",
+    "setRevision": "3",
+    "count": 36,
+    "items": [
+      {
+        "id": "p109-fd-01",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-01",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 1,
+            "denominator": 10
+          },
+          "response": "decimal-value",
+          "code": "O1"
+        }
+      },
+      {
+        "id": "p109-fd-02",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-02",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 1,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O10"
+        }
+      },
+      {
+        "id": "p109-fd-03",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-03",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 2,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O11"
+        }
+      },
+      {
+        "id": "p109-fd-04",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-04",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 20,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O2"
+        }
+      },
+      {
+        "id": "p109-fd-05",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-05",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "response": "decimal-value",
+          "code": "R1"
+        }
+      },
+      {
+        "id": "p109-fd-06",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-06",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 3,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O12"
+        }
+      },
+      {
+        "id": "p109-fd-07",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-07",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 4,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O13"
+        }
+      },
+      {
+        "id": "p109-fd-08",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-08",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 40,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O4"
+        }
+      },
+      {
+        "id": "p109-fd-09",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-09",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 3,
+            "denominator": 10
+          },
+          "response": "decimal-value",
+          "code": "O3"
+        }
+      },
+      {
+        "id": "p109-fd-10",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-10",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 5,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O14"
+        }
+      },
+      {
+        "id": "p109-fd-11",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-11",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 6,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O15"
+        }
+      },
+      {
+        "id": "p109-fd-12",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-12",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 60,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O6"
+        }
+      },
+      {
+        "id": "p109-fd-13",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-13",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 3,
+            "denominator": 4
+          },
+          "response": "decimal-value",
+          "code": "R2"
+        }
+      },
+      {
+        "id": "p109-fd-14",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-14",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 7,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O16"
+        }
+      },
+      {
+        "id": "p109-fd-15",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-15",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 8,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O17"
+        }
+      },
+      {
+        "id": "p109-fd-16",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-16",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 80,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O8"
+        }
+      },
+      {
+        "id": "p109-fd-17",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-17",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 5,
+            "denominator": 10
+          },
+          "response": "decimal-value",
+          "code": "O5"
+        }
+      },
+      {
+        "id": "p109-fd-18",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-18",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 9,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O18"
+        }
+      },
+      {
+        "id": "p109-fd-19",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-19",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 11,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O19"
+        }
+      },
+      {
+        "id": "p109-fd-20",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-20",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 7,
+            "denominator": 20
+          },
+          "response": "decimal-value",
+          "code": "R3"
+        }
+      },
+      {
+        "id": "p109-fd-21",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-21",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 12,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O20"
+        }
+      },
+      {
+        "id": "p109-fd-22",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-22",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 13,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O21"
+        }
+      },
+      {
+        "id": "p109-fd-23",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-23",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 7,
+            "denominator": 10
+          },
+          "response": "decimal-value",
+          "code": "O7"
+        }
+      },
+      {
+        "id": "p109-fd-24",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-24",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 14,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O22"
+        }
+      },
+      {
+        "id": "p109-fd-25",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-25",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 15,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O23"
+        }
+      },
+      {
+        "id": "p109-fd-26",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-26",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 9,
+            "denominator": 25
+          },
+          "response": "decimal-value",
+          "code": "R4"
+        }
+      },
+      {
+        "id": "p109-fd-27",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-27",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 16,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O24"
+        }
+      },
+      {
+        "id": "p109-fd-28",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-28",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 17,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O25"
+        }
+      },
+      {
+        "id": "p109-fd-29",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-29",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 9,
+            "denominator": 10
+          },
+          "response": "decimal-value",
+          "code": "O9"
+        }
+      },
+      {
+        "id": "p109-fd-30",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-30",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 18,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O26"
+        }
+      },
+      {
+        "id": "p109-fd-31",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-31",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 19,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O27"
+        }
+      },
+      {
+        "id": "p109-fd-32",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-32",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 1,
+            "denominator": 20
+          },
+          "response": "decimal-value",
+          "code": "R5"
+        }
+      },
+      {
+        "id": "p109-fd-33",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-33",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 21,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O28"
+        }
+      },
+      {
+        "id": "p109-fd-34",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-34",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 22,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O29"
+        }
+      },
+      {
+        "id": "p109-fd-35",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-35",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "response": "decimal-value",
+          "code": "R6"
+        }
+      },
+      {
+        "id": "p109-fd-36",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-forward",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-fd-36",
+          "revision": "1",
+          "direction": "fraction-to-decimal",
+          "source": {
+            "numerator": 23,
+            "denominator": 100
+          },
+          "response": "decimal-value",
+          "code": "O30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plan104-decimal-reverse",
+    "setId": "plan104-decimal-reverse-set",
+    "setRevision": "3",
+    "count": 35,
+    "items": [
+      {
+        "id": "p109-df-01",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-01",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.1"
+          },
+          "response": "fraction-value",
+          "code": "O1"
+        }
+      },
+      {
+        "id": "p109-df-02",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-02",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.01"
+          },
+          "response": "fraction-value",
+          "code": "O10"
+        }
+      },
+      {
+        "id": "p109-df-03",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-03",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.02"
+          },
+          "response": "fraction-value",
+          "code": "O11"
+        }
+      },
+      {
+        "id": "p109-df-04",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-04",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.20"
+          },
+          "response": "fraction-value",
+          "code": "O2"
+        }
+      },
+      {
+        "id": "p109-df-05",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-05",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.4"
+          },
+          "response": "fraction-value",
+          "code": "R1"
+        }
+      },
+      {
+        "id": "p109-df-06",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-06",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.03"
+          },
+          "response": "fraction-value",
+          "code": "O12"
+        }
+      },
+      {
+        "id": "p109-df-07",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-07",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.04"
+          },
+          "response": "fraction-value",
+          "code": "O13"
+        }
+      },
+      {
+        "id": "p109-df-08",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-08",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.40"
+          },
+          "response": "fraction-value",
+          "code": "O4"
+        }
+      },
+      {
+        "id": "p109-df-09",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-09",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.3"
+          },
+          "response": "fraction-value",
+          "code": "O3"
+        }
+      },
+      {
+        "id": "p109-df-10",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-10",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.05"
+          },
+          "response": "fraction-value",
+          "code": "O14"
+        }
+      },
+      {
+        "id": "p109-df-11",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-11",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.06"
+          },
+          "response": "fraction-value",
+          "code": "O15"
+        }
+      },
+      {
+        "id": "p109-df-12",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-12",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.60"
+          },
+          "response": "fraction-value",
+          "code": "O6"
+        }
+      },
+      {
+        "id": "p109-df-13",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-13",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.75"
+          },
+          "response": "fraction-value",
+          "code": "R2"
+        }
+      },
+      {
+        "id": "p109-df-14",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-14",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.07"
+          },
+          "response": "fraction-value",
+          "code": "O16"
+        }
+      },
+      {
+        "id": "p109-df-15",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-15",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.08"
+          },
+          "response": "fraction-value",
+          "code": "O17"
+        }
+      },
+      {
+        "id": "p109-df-16",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-16",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.80"
+          },
+          "response": "fraction-value",
+          "code": "O8"
+        }
+      },
+      {
+        "id": "p109-df-17",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-17",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.5"
+          },
+          "response": "fraction-value",
+          "code": "O5"
+        }
+      },
+      {
+        "id": "p109-df-18",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-18",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.09"
+          },
+          "response": "fraction-value",
+          "code": "O18"
+        }
+      },
+      {
+        "id": "p109-df-19",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-19",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.11"
+          },
+          "response": "fraction-value",
+          "code": "O19"
+        }
+      },
+      {
+        "id": "p109-df-20",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-20",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.35"
+          },
+          "response": "fraction-value",
+          "code": "R3"
+        }
+      },
+      {
+        "id": "p109-df-21",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-21",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.12"
+          },
+          "response": "fraction-value",
+          "code": "O20"
+        }
+      },
+      {
+        "id": "p109-df-22",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-22",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.13"
+          },
+          "response": "fraction-value",
+          "code": "O21"
+        }
+      },
+      {
+        "id": "p109-df-23",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-23",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.7"
+          },
+          "response": "fraction-value",
+          "code": "O7"
+        }
+      },
+      {
+        "id": "p109-df-24",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-24",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.14"
+          },
+          "response": "fraction-value",
+          "code": "O22"
+        }
+      },
+      {
+        "id": "p109-df-25",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-25",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.15"
+          },
+          "response": "fraction-value",
+          "code": "O23"
+        }
+      },
+      {
+        "id": "p109-df-26",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-26",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.36"
+          },
+          "response": "fraction-value",
+          "code": "R4"
+        }
+      },
+      {
+        "id": "p109-df-27",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-27",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.16"
+          },
+          "response": "fraction-value",
+          "code": "O24"
+        }
+      },
+      {
+        "id": "p109-df-28",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-28",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.17"
+          },
+          "response": "fraction-value",
+          "code": "O25"
+        }
+      },
+      {
+        "id": "p109-df-29",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-29",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.9"
+          },
+          "response": "fraction-value",
+          "code": "O9"
+        }
+      },
+      {
+        "id": "p109-df-30",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-30",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.18"
+          },
+          "response": "fraction-value",
+          "code": "O26"
+        }
+      },
+      {
+        "id": "p109-df-31",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-31",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.19"
+          },
+          "response": "fraction-value",
+          "code": "O27"
+        }
+      },
+      {
+        "id": "p109-df-32",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-32",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.21"
+          },
+          "response": "fraction-value",
+          "code": "O28"
+        }
+      },
+      {
+        "id": "p109-df-33",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-33",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.22"
+          },
+          "response": "fraction-value",
+          "code": "O29"
+        }
+      },
+      {
+        "id": "p109-df-34",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-34",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.25"
+          },
+          "response": "fraction-value",
+          "code": "R6"
+        }
+      },
+      {
+        "id": "p109-df-35",
+        "revision": "2",
+        "episodeDefinitionId": "plan104-decimal-reverse",
+        "episodeDefinitionRevision": "3",
+        "body": {
+          "itemId": "p109-df-35",
+          "revision": "1",
+          "direction": "decimal-to-fraction",
+          "source": {
+            "decimal": "0.23"
+          },
+          "response": "fraction-value",
+          "code": "O30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plan104-improper",
+    "setId": "plan104-improper-set",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "p104-improper-1",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-2",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-3",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-4",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-5",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-6",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-7",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-8",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-9",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-10",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-11",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-12",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-13",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-14",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-15",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-16",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-17",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-18",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-19",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-20",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-21",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-22",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-23",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-24",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-25",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-26",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-27",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-28",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-whole-1",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p104-improper-whole-2",
+        "episodeDefinitionId": "plan104-improper",
+        "episodeDefinitionRevision": "2"
+      }
+    ]
+  },
+  {
+    "id": "plan104-benchmark",
+    "setId": "plan104-benchmark-set",
+    "setRevision": "2",
+    "count": 30,
+    "items": [
+      {
+        "id": "p103-p104-1",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-2",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-3",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-4",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-5",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-6",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-7",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-8",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-9",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-10",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-11",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-12",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-13",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-14",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-15",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-16",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-17",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-18",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-19",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-20",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-21",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-22",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-23",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-24",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-25",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-26",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-27",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-28",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-29",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      },
+      {
+        "id": "p103-p104-30",
+        "episodeDefinitionId": "plan104-benchmark",
+        "episodeDefinitionRevision": "2"
+      }
+    ]
+  }
+]

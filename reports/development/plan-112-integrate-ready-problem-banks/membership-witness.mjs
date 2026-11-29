@@ -1,0 +1,4 @@
+import {PLAN112_TYPES} from '../../../src/app/plan112-catalog.js';import {PLAN109_RECORDS} from '../../../src/content/plan109-decimal-task.js';import {writeFile} from 'node:fs/promises';
+const ids=['unlike-denominator-subtraction','mixed-number-addition-with-regrouping','mixed-number-subtraction-without-decomposition','mixed-number-subtraction-with-decomposition','plan104-product','plan104-set','plan104-decimal-forward','plan104-decimal-reverse','plan104-improper','plan104-benchmark'];
+const ledger=ids.map(id=>{const type=PLAN112_TYPES.find(t=>t.id===id);return {id,setId:type.setId,setRevision:type.setRevision,count:type.items.length,items:type.items.map(item=>({...item,...(id.includes('decimal')?{body:PLAN109_RECORDS.find(r=>r.itemId===item.id)}:{})}))}});
+await writeFile('reports/development/plan-112-integrate-ready-problem-banks/membership.json',JSON.stringify(ledger,null,2)+'\n');

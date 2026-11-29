@@ -1,3 +1,4 @@
+import { PLAN112_STAGED_TYPES, plan112StagedIdentity, createPlan112Staged, applyPlan112Staged } from '../interaction/plan112-staged.js';
 import {PLAN108_MEASURE_R2_TYPE} from '../content/plan108-division-task.js';
 import {createMeasureR2,applyMeasureR2} from '../interaction/plan108-measure-r2.js';
 import {PLAN107_STAGED_TYPE,create107Staged,apply107Staged} from '../interaction/plan107-staged.js';
@@ -473,6 +474,7 @@ export function createFractionFlowApp({
   entryTestHooks = {},
   rendererPreflight = false,
   reviewStartIndex = 0,
+  plan112Review = false,
   stagedReview = null,
   missingReview = null,
   divisionReview = null,
@@ -1116,7 +1118,7 @@ export function createFractionFlowApp({
       onClick: () => {
         if(state?.plan108measureR2){state=applyMeasureR2(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan108division){state=applyDivision(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
-        if(state?.plan109staged){state=applyStaged(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
+        if(state?.plan109staged){state=state.plan112Staged ? applyPlan112Staged(state,{type:'view'}) : applyStaged(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         captureDecideDraft();
         captureTransformDrafts();
         captureOperationDraft();
@@ -1392,6 +1394,7 @@ export function createFractionFlowApp({
     if (divisionReview && PLAN108_TYPES.includes(practiceType) && practiceType.id===`plan108-${divisionReview.mode}`) return {item,instance:null,state:createDivision({itemId:item.id,revision:item.revision})};
     if (missingReview?.staged && practiceType === PLAN107_STAGED_TYPE) return {item,instance:null,state:create107Staged({itemId:item.id,revision:item.revision})};
     if (missingReview && practiceType === PLAN107_TYPE) return {item,instance:null,state:createPlan107({itemId:item.id,revision:item.revision})};
+    if (plan112Review && PLAN112_STAGED_TYPES.includes(practiceType)) return {item,instance:null,state:createPlan112Staged(plan112StagedIdentity(practiceType,item))};
     if (stagedReview && PLAN109_STAGED_TYPES.includes(practiceType)) return {item,instance:null,state:createStaged({itemId:item.id,revision:item.revision})};
     if (practiceType.family && practiceType.id.startsWith('plan104-')) {const definition=getEpisodeDefinition(item.episodeDefinitionId,item.episodeDefinitionRevision);if(definition.adapter!=='plan104'||definition.family!==practiceType.family)throw new TypeError('Invalid Plan 104 definition');return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};}
     const definition = getEpisodeDefinition(item.episodeDefinitionId, item.episodeDefinitionRevision);
@@ -1462,7 +1465,7 @@ export function createFractionFlowApp({
       entryTestHooks.prepare?.(practiceType);
       prepared = suppliedInstance !== null
         ? { state: createInitialState(suppliedInstance, practiceType, selectedCondition, selectedSupportLevel), itemIndex: null }
-        : { ...registeredItemEpisode(practiceType, practiceType.family ? reviewStartIndex : 0), itemIndex: practiceType.family ? reviewStartIndex : 0 };
+        : { ...registeredItemEpisode(practiceType, (plan112Review || practiceType.family) ? Math.min(reviewStartIndex, practiceType.items.length - 1) : 0), itemIndex: (plan112Review || practiceType.family) ? Math.min(reviewStartIndex, practiceType.items.length - 1) : 0 };
     } catch {
       sessionEntryNotice.textContent = 'This practice could not be opened. Please try again or choose another practice.';
       setHidden(sessionEntryNotice, false); sessionEntryNotice.focus(); return;
@@ -2224,7 +2227,7 @@ export function createFractionFlowApp({
       visualView=state.view==='picture';updateViewVisibility();
       const host=visualView?visualHost:linearHost,other=visualView?linearHost:visualHost;other.replaceChildren();host.replaceChildren();const scene=makeElement('div','review-wave plan109-staged');host.append(scene);
       const generation=currentEpisodeGeneration;
-      const apply=intent=>{if(generation!==currentEpisodeGeneration || !scene.isConnected || !host.contains(scene))throw new Error('stale episode');state=applyStaged(state,intent);return state;};
+      const apply=intent=>{if(generation!==currentEpisodeGeneration || !scene.isConnected || !host.contains(scene))throw new Error('stale episode');state=state.plan112Staged ? applyPlan112Staged(state,intent) : applyStaged(state,intent);return state;};
       const onNext=()=>{if(generation===currentEpisodeGeneration)computeProgressionDescriptor().onAction?.();};
       const final=activePracticeItemIndex===selectedPracticeType.items.length-1;
       mountStaged109(scene,state,apply,onNext,final?STRINGS.app.returnButton:STRINGS.app.nextProblemButton);

@@ -1,5 +1,5 @@
 import { deepFreeze } from '../content/schema.js';
-import {PLAN104_DEFINITIONS} from './plan104-definitions.js';
+import {PLAN104_DEFINITIONS,PLAN112_DECIMAL_DEFINITIONS} from './plan104-definitions.js';
 
 export const EPISODE_DEFINITION_ID = 'phase-2-unlike-proper-addition';
 export const EPISODE_DEFINITION_REVISION = '3';
@@ -304,6 +304,7 @@ export const PLAN59_ENDPOINT_EPISODE_DEFINITION = deepFreeze({
 
 const EPISODE_DEFINITIONS = Object.freeze([
   ...PLAN104_DEFINITIONS,
+  ...PLAN112_DECIMAL_DEFINITIONS,
   LEGACY_PHASE2_EPISODE_DEFINITION,
   LEGACY_PHASE2_REFLECTION_EPISODE_DEFINITION,
   PREVIOUS_PHASE2_EPISODE_DEFINITION,

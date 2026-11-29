@@ -1,0 +1,30 @@
+{
+  "browser": "158.0.8127.88",
+  "condition": "360x740 CSS 200% visual operate",
+  "results": [
+    {
+      "sample": 1,
+      "item": "plan40-construct-half-fifth-10",
+      "beat": "operate",
+      "body": 345,
+      "viewport": 360,
+      "overflow": []
+    },
+    {
+      "sample": 18,
+      "item": "plan85-isolated-construct-five-sixths-one-fourth-12",
+      "beat": "operate",
+      "body": 345,
+      "viewport": 360,
+      "overflow": []
+    },
+    {
+      "sample": 30,
+      "item": "plan85-isolated-identify-five-sixths-one-half-6",
+      "beat": "operate",
+      "body": 345,
+      "viewport": 360,
+      "overflow": []
+    }
+  ]
+}

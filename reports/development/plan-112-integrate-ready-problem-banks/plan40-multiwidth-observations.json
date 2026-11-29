@@ -1,0 +1,50 @@
+{
+  "browser": "158.0.8127.88",
+  "condition": "desktop, Chromebook, narrow and narrow CSS 200% visual operate",
+  "results": [
+    {
+      "sample": 18,
+      "width": 1280,
+      "height": 800,
+      "font": 16,
+      "item": "plan85-isolated-construct-five-sixths-one-fourth-12",
+      "beat": "operate",
+      "body": 1265,
+      "viewport": 1280,
+      "overflow": []
+    },
+    {
+      "sample": 18,
+      "width": 1093,
+      "height": 740,
+      "font": 16,
+      "item": "plan85-isolated-construct-five-sixths-one-fourth-12",
+      "beat": "operate",
+      "body": 1078,
+      "viewport": 1093,
+      "overflow": []
+    },
+    {
+      "sample": 18,
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "item": "plan85-isolated-construct-five-sixths-one-fourth-12",
+      "beat": "operate",
+      "body": 345,
+      "viewport": 360,
+      "overflow": []
+    },
+    {
+      "sample": 18,
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "item": "plan85-isolated-construct-five-sixths-one-fourth-12",
+      "beat": "operate",
+      "body": 345,
+      "viewport": 360,
+      "overflow": []
+    }
+  ]
+}

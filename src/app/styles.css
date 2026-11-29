@@ -1229,6 +1229,7 @@ body,
 .plan74-source-bar .plan74-group-start { box-shadow: inset 3px 0 0 #243d4b; }
 .plan74-remainder-label { margin-bottom: .2rem; }
 .plan74-addition [hidden] { display: none; }
+.plan78-subtraction .plan58-label { min-width: 0; max-width: 100%; }
 .plan78-operands { display: flex; flex-wrap: wrap; gap: 1rem; }
 .plan78-operand { flex: 1 1 12rem; min-width: 0; }
 .plan78-row { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .75rem; margin: .35rem 0; }

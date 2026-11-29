@@ -3,7 +3,8 @@ import {createSymbolicFraction} from './symbolic.js';
 export function mountStaged109(root,state,apply,onNext,nextLabel='Next problem'){
  const el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;};
  const frac=(n,d)=>createSymbolicFraction(n,d,{variant:'compact'});
- const p=projectStaged(state),task=p.task,forward=task.direction==='fraction-to-decimal',done=state.stage==='done';
+ const projectionState=state.plan112Staged ? {...state,identity:{itemId:state.identity.itemId,revision:'2'}} : state;
+ const p=projectStaged(projectionState),task=p.task,forward=task.direction==='fraction-to-decimal',done=state.stage==='done';
  const dispatch=(intent,focus)=>{const previous=state.stage,next=apply(intent);mountStaged109(root,next,apply,onNext,nextLabel);const target=intent.type==='check'&&next.stage===previous?'feedback':focus;root.querySelector(`[data-focus="${target}"]`)?.focus();};
  root.replaceChildren();
  const prompt=state.stage==='denominator'?'Which denominator can you use?':state.stage==='rename'?'Rename the fraction.':state.stage==='unit'?'What unit does the last written digit show?':forward?'Write a decimal equal to':'Write a fraction equal to';

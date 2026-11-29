@@ -927,7 +927,8 @@
 
 .control-fraction-fields {
   display: grid;
-  grid-template-columns: minmax(4.75rem, 6rem) auto minmax(4.75rem, 6rem);
+  grid-template-columns: minmax(0, 6rem) auto minmax(0, 6rem);
+  max-width: 100%;
   align-items: end;
   gap: 0.4rem;
 }
@@ -937,6 +938,7 @@
   min-width: 0;
   flex-direction: column;
   gap: 0.35rem;
+  overflow-wrap: anywhere;
 }
 
 .control-fraction-input {

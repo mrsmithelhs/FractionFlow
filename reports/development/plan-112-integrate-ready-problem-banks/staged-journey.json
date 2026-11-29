@@ -1,0 +1,22 @@
+{
+  "browser": "158.0.8127.88",
+  "steps": [
+    {
+      "stage": "initial",
+      "item": "p109-fd-05",
+      "text": "Which denominator can you use?"
+    },
+    {
+      "stage": "correct",
+      "text": "Write a decimal equal to\n\n2\n5\n\nChosen denominator: 100\n\n2\n5\n = \n40\n100\n\nThat's right.\n\n2\n5\n = 0.40\n\nNext problem"
+    },
+    {
+      "stage": "next",
+      "item": "p109-fd-06"
+    },
+    {
+      "stage": "return",
+      "entry": true
+    }
+  ]
+}

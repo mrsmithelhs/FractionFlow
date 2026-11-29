@@ -39,11 +39,12 @@ const measureR2Review = import.meta.env.DEV && params.get('review-plan108-measur
 const divisionMode = import.meta.env.DEV && params.get('review-plan108') === '1' ? params.get('mode') : null;
 const divisionSample = Number(params.get('sample') ?? '1');
 const divisionReview = ['share','measure'].includes(divisionMode) && Number.isInteger(divisionSample) && divisionSample >= 1 && divisionSample <= 6 ? {mode:divisionMode,sample:divisionSample} : null;
+const review112 = import.meta.env.DEV && params.get('review-plan112') === '1';
 const review104 = import.meta.env.DEV && new URLSearchParams(location.search).get('review-plan104') === '1';
 const sample = Number(new URLSearchParams(location.search).get('sample') ?? '1');
-const reviewStartIndex = review104 && Number.isInteger(sample) && sample>=1 && sample<=30 ? sample-1 : 0;
-const reviewTypes = review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
-createFractionFlowApp({ root, ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(divisionReview ? {divisionReview} : {}), ...(measureR2Review ? {measureR2Review} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex} : {}), practiceRecordHooks: {
+const reviewStartIndex = (review104 || review112) && Number.isInteger(sample) && sample>=1 && sample<=(review112 ? 36 : 30) ? sample-1 : 0;
+const reviewTypes = review112 ? (await import('./plan112-catalog.js')).PLAN112_TYPES : review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
+createFractionFlowApp({ root, ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(divisionReview ? {divisionReview} : {}), ...(measureR2Review ? {measureR2Review} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex,plan112Review:review112} : {}), practiceRecordHooks: {
   ...practiceRecord.hooks,
   mountPracticeRecord(host, onClear) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge, onClear }); void panel.refresh(); },
   setPracticeRecordNotice: handler => practiceRecord.setNotice(handler),
