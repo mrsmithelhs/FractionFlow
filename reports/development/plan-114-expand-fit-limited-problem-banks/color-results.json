@@ -1,0 +1,808 @@
+[
+  {
+    "i": 1,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "label": "3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "3 ÷ \n3\n5\n = 5 lengths.\n\n3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks."
+  },
+  {
+    "i": 1,
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "label": "3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "3 ÷ \n3\n5\n = 5 lengths.\n\n3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks."
+  },
+  {
+    "i": 2,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "4 ÷ \n2\n5\n = 10 lengths.\n\n4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks."
+  },
+  {
+    "i": 2,
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "4 ÷ \n2\n5\n = 10 lengths.\n\n4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks."
+  },
+  {
+    "i": 3,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "label": "4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "4 ÷ \n4\n5\n = 5 lengths.\n\n4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks."
+  },
+  {
+    "i": 3,
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "label": "4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "4 ÷ \n4\n5\n = 5 lengths.\n\n4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks."
+  },
+  {
+    "i": 4,
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "2 ÷ \n2\n8\n = 8 lengths.\n\n2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths."
+  },
+  {
+    "i": 4,
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "cells": [
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": true,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": false,
+        "groupEnd": false,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": false,
+        "groupEnd": true,
+        "background": "rgb(139, 200, 208)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      },
+      {
+        "alt": true,
+        "groupEnd": false,
+        "background": "rgb(194, 227, 230)"
+      }
+    ],
+    "key": "Heavy lines separate lengths. Numbered ticks above mark meters.",
+    "overflow": -15,
+    "linear": "2 ÷ \n2\n8\n = 8 lengths.\n\n2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths."
+  }
+]
