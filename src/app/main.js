@@ -9,6 +9,19 @@ if (!root) throw new Error('FractionFlow app root is missing');
 
 const reviewValue = import.meta.env.DEV && new URLSearchParams(location.search).get('review-wave');
 const review = ['100-product','100-product-text','100-set','101-fd','101-df','102-group','102-line','103-benchmark','106-line','109-fd','109-df'].includes(reviewValue) && reviewValue;
+if (import.meta.env.DEV) {
+  const previewParams = new URLSearchParams(location.search);
+  const sample = Number(previewParams.get('sample') ?? '1');
+  const previewRoutes = { '100-product': 'p100-product', '101-df': 'p101-reverse', '106-line': 'p106-fixed' };
+  const target = review ? previewRoutes[review] : (
+    previewParams.get('review-plan108') === '1' && previewParams.get('mode') === 'share'
+    && Number.isInteger(sample) && sample >= 1 && sample <= 6 ? 'p108-share' : null
+  );
+  if (previewParams.get('fraction-entry-preview') === 'wide' && target) {
+    root.dataset.fractionEntryPreview = target;
+    await import('./plan111-preview.css');
+  }
+}
 if (review) {
   const { mountReviewWave } = await import('./review-wave.js');
   mountReviewWave(root, review);
