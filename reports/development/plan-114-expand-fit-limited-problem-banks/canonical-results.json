@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "narrow",
+    "i": 2,
+    "error": "TimeoutError: page.goto: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:5240/FractionFlow/?review-plan114=narrow&sample=2\", waiting until \"load\"\u001b[22m\n"
+  },
+  {
+    "mode": "stress",
+    "i": 2,
+    "wrong": "That number does not fit yet. Try again.",
+    "draft": "0",
+    "result": "That's right.",
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "next": "Next problem",
+    "text": "4 ÷ \n2\n5\n = 10 lengths.\n\n4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "overflow": -15
+  },
+  {
+    "mode": "share",
+    "i": 19,
+    "wrong": "That share does not fit yet. Try again.",
+    "draft": "99",
+    "result": "That's right.",
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "next": "Next problem",
+    "text": "7 ÷ 6 = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "overflow": -15
+  },
+  {
+    "mode": "narrow",
+    "i": 14,
+    "wrong": "That number does not fit yet. Try again.",
+    "draft": "0",
+    "result": "That's right.",
+    "label": "1 meter contains 5 fifths. Each length uses 1 part, making 5 lengths.",
+    "next": "Back to start",
+    "text": "1 ÷ \n1\n5\n = 5 lengths.\n\n1 meter contains 5 fifths. Each length uses 1 part, making 5 lengths.",
+    "overflow": -15
+  },
+  {
+    "mode": "stress",
+    "i": 4,
+    "wrong": "That number does not fit yet. Try again.",
+    "draft": "0",
+    "result": "That's right.",
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "next": "Back to start",
+    "text": "2 ÷ \n2\n8\n = 8 lengths.\n\n2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "overflow": -15
+  },
+  {
+    "mode": "share",
+    "i": 31,
+    "wrong": "That share does not fit yet. Try again.",
+    "draft": "99",
+    "result": "That's right.",
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "next": "Back to start",
+    "text": "7 ÷ 8 = \n7\n8\n meters per person.\n\nEach of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "overflow": -15
+  }
+]

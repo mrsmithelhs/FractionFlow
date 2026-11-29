@@ -1,0 +1,13 @@
+[
+  {
+    "mode": "narrow",
+    "i": 2,
+    "wrong": "That number does not fit yet. Try again.",
+    "draft": "0",
+    "result": "That's right.",
+    "label": "1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths.",
+    "next": "Next problem",
+    "text": "1 ÷ \n1\n3\n = 3 lengths.\n\n1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths.",
+    "overflow": -15
+  }
+]
