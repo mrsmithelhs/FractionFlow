@@ -3,27 +3,23 @@ import {createSymbolicFraction} from './symbolic.js';
 import {bindNumericEnterCheck} from './numeric-enter-check.js';
 
 // This module owns its scene styles; no shared stylesheet changes are needed.
-const CSS=`.p108-fields{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.p108-fraction{display:grid;gap:.3rem}.p108-fraction label{display:flex;align-items:center;gap:.5rem}.p108-fraction label:first-child{border-bottom:2px solid currentColor;padding-bottom:.3rem}.p108-fields input{width:6rem;min-height:2.75rem;font-size:1.1em}.p108-scene button{min-height:2.75rem;margin:.4rem .5rem .4rem 0}.p108-model{max-width:100%;height:auto;display:block}.p108-model text{font-size:13px}.p108-model rect{stroke:#31515b;stroke-width:1}.p108-model .filled{fill:#8bc8d0}.p108-model .empty{fill:#fff}.p108-result{margin-top:1rem}`;
-const NS='http://www.w3.org/2000/svg';
+const CSS=`.p108-fields{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.p108-fraction{display:grid;gap:.3rem}.p108-fraction label{display:flex;align-items:center;gap:.5rem}.p108-fraction label:first-child{border-bottom:2px solid currentColor;padding-bottom:.3rem}.p108-fields input{width:6rem;min-height:2.75rem;font-size:1.1em}.p108-scene button{min-height:2.75rem;margin:.4rem .5rem .4rem 0}.p108-model{max-width:22rem;margin:1rem 0}.p108-row{margin:.7rem 0}.p108-row-label{display:block;margin-bottom:.25rem}.p108-wholes{display:flex;width:100%}.p108-whole{flex:1;min-width:0}.p108-parts{display:flex;height:1.5rem;border:1px solid #31515b}.p108-part{flex:1;min-width:0;border-right:1px solid #31515b;background:white}.p108-part:last-child{border-right:0}.p108-part.filled{background:#8bc8d0}.p108-meter-label{display:block;font-size:.875em}.p108-result{margin-top:1rem}`;
 function model(task,representation,description){
- const svg=document.createElementNS(NS,'svg'),el=(tag,attrs)=>{const node=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,String(value));return node;};
- svg.setAttribute('viewBox',`0 0 ${85+representation.wholeCount*100} ${55+representation.rows*35}`);svg.setAttribute('class','p108-model');svg.setAttribute('role','img');svg.setAttribute('aria-label',description);
- const text=(x,y,value)=>{const n=el('text',{x,y});n.textContent=value;svg.append(n);};
- const meterWidth=100, start=75, divisor=representation.partsPerWhole;
- if(task.mode==='share'){
-  const wholeCount=representation.wholeCount;
-  for(let i=0;i<divisor;i++){
-   const y=30+i*35;text(0,y+17,`Person ${i+1}`);
-   for(let j=0;j<wholeCount*divisor;j++) svg.append(el('rect',{x:start+j*meterWidth/divisor,y,width:meterWidth/divisor,height:20,class:j<representation.filledParts?'filled':'empty'}));
-   for(let w=0;w<wholeCount;w++)text(start+w*meterWidth,y+32,`${w}–${w+1} m`);
+ const model=document.createElement('div');model.className='p108-model';model.setAttribute('role','img');model.setAttribute('aria-label',description);
+ for(let row=0;row<representation.rows;row++){
+  const rowEl=document.createElement('div');rowEl.className='p108-row';
+  const label=document.createElement('span');label.className='p108-row-label';label.textContent=task.mode==='share'?`Person ${row+1}`:`Meter ${row+1}`;rowEl.append(label);
+  const wholes=document.createElement('div');wholes.className='p108-wholes';
+  for(let whole=0;whole<representation.wholeCount;whole++){
+   const unit=document.createElement('div');unit.className='p108-whole';const parts=document.createElement('div');parts.className='p108-parts';
+   for(let part=0;part<representation.partsPerWhole;part++){
+    const piece=document.createElement('span');piece.className='p108-part';if(whole*representation.partsPerWhole+part<representation.filledParts)piece.classList.add('filled');parts.append(piece);
+   }
+   unit.append(parts);if(task.mode==='share'){const meter=document.createElement('span');meter.className='p108-meter-label';meter.textContent=`${whole} to ${whole+1} m`;unit.append(meter);}wholes.append(unit);
   }
- }else{
-  for(let i=0;i<task.total;i++){
-   const y=30+i*35;text(0,y+17,`Meter ${i+1}`);
-   for(let j=0;j<divisor;j++)svg.append(el('rect',{x:start+j*meterWidth/divisor,y,width:meterWidth/divisor,height:20,class:'filled'}));
-  }
+  rowEl.append(wholes);model.append(rowEl);
  }
- return svg;
+ return model;
 }
 export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem'){
  const el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;};
@@ -48,7 +44,7 @@ export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem
    equation.append(`${task.total} ÷ ${task.divisor} = `,createSymbolicFraction(p.submitted.numerator,p.submitted.denominator,{variant:'compact'}));
    if(p.showAlternate) equation.append(' = ',createSymbolicFraction(p.answer.numerator,p.answer.denominator,{variant:'compact'}));
    equation.append(' meters per person.');
-  }else equation.append(`${task.total} ÷ 1/${task.divisor} = ${p.answer.count} lengths.`);
+  }else equation.append(`${task.total} \u00f7 `,createSymbolicFraction(1,task.divisor,{variant:'compact'}),` = ${p.answer.count} lengths.`);
   result.append(equation);
   const desc=task.mode==='share'?`Each of ${task.divisor} people gets ${p.answer.numerator}/${p.answer.denominator} meters. Each whole meter has the same width.`:`Each meter holds ${task.divisor} lengths of 1/${task.divisor} meter. ${task.total} ${task.total===1?'meter holds':'meters hold'} ${p.answer.count} lengths.`;
   if(state.view==='text')result.append(el('p',desc));else result.append(model(task,p.representation,desc));root.append(result);
