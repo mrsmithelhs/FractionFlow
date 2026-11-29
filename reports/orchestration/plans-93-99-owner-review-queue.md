@@ -72,6 +72,8 @@ On November 29 in FF Owner Review, the owner said, “I prefer the grouped bars 
 
 ### Queued investigation · Construct a number from a line above one
 
+The work order is drafted as [Plan 105](../../docs/development/plan-105-number-line-to-notation-investigation.md). It can run alongside the shared integration packet with a separate report folder and Git window.
+
 On November 29 in FF Owner Review, the owner requested a bounded design investigation. Start with a marked point on a partitioned number line, then ask the learner to write the amount as an improper fraction or mixed number. Compare one requested form with allowing a choice of forms. Specify how the line communicates the whole, the unit and the marked position, including what labels appear before and after Check. Compare an accessible linear equivalent that gives the same relationships and leaves the conversion to the learner. Include a nonzero remainder, an exact whole as a boundary case, and a beyond-two case for narrow and enlarged-text fit. Return a recommendation and a small first-batch proposal for owner review. Source work and exposure require later decisions.
 
 ### Plan 103 rendered acceptance
@@ -81,6 +83,8 @@ On November 29 in FF Owner Review, the owner said, “The Plan 103 cue and expla
 ### Rendered review checkpoint
 
 As of November 29, the owner has accepted all rendered activities in Plans 100–103. Plan 102 uses the grouped-bars explanation for further integration planning. Catalog admission, ordinary practice integration, and production release each require their own decision. The line-to-notation investigation remains queued separately.
+
+The shared catalog and ordinary practice work is drafted as [Plan 104](../../docs/development/plan-104-shared-catalog-and-practice-integration.md), with default exposure and production release gated.
 
 ## Design review and decision record
 
