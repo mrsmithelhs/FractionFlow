@@ -2,6 +2,18 @@
 
 November 29, 2026. Source audit at `ddca8130`; no catalog admission or product changes. [Plan 85](../../docs/development/plan-85-cross-recipe-problem-bank-expansion.md) and its [owner-review record](../development/plan-85-cross-recipe-problem-bank-expansion/owner-review-packet.md) set **at least 30 meaningfully distinct problems per standalone type**. Thirty is a floor. [Plan 104](../../docs/development/plan-104-shared-catalog-and-practice-integration.md) also applies it to the later types and asks for both directions of conversion with at least 30 exact underlying values where feasible.
 
+## Owner adoption and packet sequence
+
+In FF Owner Review, at audit checkpoint `6ac7a3c`, the owner said, “I adopt the three-wave work sequence, which should culminate into banks integrated into the production chooser and episode selections.” The adopted destination is ordinary production app code and selection, including each bank’s chooser and standalone path and reviewed managed eligibility where applicable. Staging and opt-in previews are intermediate milestones. Owner rendered review and ordinary-admission decisions govern which named banks and selection policies are enabled. Deployment/release has its own decision.
+
+| Packet | Owned banks | Sequencing |
+| --- | ---: | --- |
+| [Plan 112 · Integrate ready banks](../../docs/development/plan-112-integrate-ready-problem-banks.md) | 10 | Design the shared admission contract and take the first common integration window. |
+| [Plan 113 · Expand existing recipes](../../docs/development/plan-113-expand-existing-recipe-banks.md) | 9 | Prepare data and family-specific mechanisms in parallel. Use the shared contract at integration. |
+| [Plan 114 · Expand fit-limited banks](../../docs/development/plan-114-expand-fit-limited-problem-banks.md) | 7 | Run disjoint fit explorations in parallel and bring the exact wider bounds back for decision before authoring and admission. |
+
+All three can begin Requirement 0 independently. Entrypoint, chooser, registry, replay and selector changes share one integration owner at a time. Orchestration can advance independent families while a measured bound or owner decision is pending. Count the two conversion directions separately for reach but use the same exact-value inventory.
+
 ## Counting rule and reach
 
 Count normalized exact operand pairs, values, or role-sensitive tasks as appropriate. Preserve ordered subtraction and missing-equation roles. Count a mirrored comparison, reordered commutative pair, equivalent spelling, repeated option position, or duplicate ID once toward numerical diversity. Track genuine decision variants separately, including identify vs construct, keep vs repair, choice of support, and different conversion pathways. Curate variety across those decisions as well as numbers. Equal outputs may result from substantively different tasks; report result distribution separately.
