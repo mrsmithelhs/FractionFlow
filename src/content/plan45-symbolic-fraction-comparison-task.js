@@ -9,6 +9,8 @@ import { deepFreeze } from './schema.js';
 import {
   PLAN45_COMPARISON_AUTHORING_REVISION,
   PLAN45_COMPARISON_PRACTICE_SET,
+  PLAN45_COMPARISON_PRACTICE_SET_V2,
+  PLAN45_COMPARISON_RECORDS_V2,
   PLAN45_COMPARISON_RECIPE_ID,
   PLAN45_COMPARISON_RECIPE_REVISION,
   PLAN45_COMPARISON_RECORDS,
@@ -147,7 +149,8 @@ function deriveHintContext(record, sourceForms) {
   throw invalid(`unsupported cueId ${String(record.cueId)}`);
 }
 
-export function validatePlan45ComparisonRecord(record) {
+export function validatePlan45ComparisonRecord(record, practiceSetRevision = '1') {
+  if (!['1', '2'].includes(practiceSetRevision)) throw invalid('unknown practice-set revision');
   assertExactKeys(record, EXACT_PLAN45_COMPARISON_RECORD_KEYS, 'record');
   if (typeof record.itemId !== 'string' || !/^plan45-compare-[0-9]{2}$/.test(record.itemId)
     || record.authoringRevision !== PLAN45_COMPARISON_AUTHORING_REVISION
@@ -165,7 +168,7 @@ export function validatePlan45ComparisonRecord(record) {
   // Derive exact truth here to reject unsupported values; classification derives
   // it again at response time and this public validated record carries no key.
   compareFractions(sourceForms.first, sourceForms.second);
-  if (!recordsById || !sameJson(record, recordsById.get(record.itemId))) {
+  if (!recordsById || !sameJson(record, (practiceSetRevision === '1' ? recordsById : recordsByIdV2).get(record.itemId))) {
     throw invalid('record must exactly match the authoritative ordered registry item');
   }
   return deepFreeze({
@@ -176,6 +179,7 @@ export function validatePlan45ComparisonRecord(record) {
 }
 
 const recordsById = new Map(PLAN45_COMPARISON_RECORDS.map((record) => [record.itemId, record]));
+const recordsByIdV2 = new Map(PLAN45_COMPARISON_RECORDS_V2.map((record) => [record.itemId, record]));
 
 function registeredRecord(itemId) {
   const record = recordsById.get(itemId);
@@ -212,12 +216,13 @@ export function resolvePlan45ComparisonContext(
   itemId,
   { practiceSetId = PLAN45_COMPARISON_SET_ID, practiceSetRevision = PLAN45_COMPARISON_SET_REVISION } = {},
 ) {
-  if (practiceSetId !== PLAN45_COMPARISON_SET_ID || String(practiceSetRevision) !== PLAN45_COMPARISON_SET_REVISION
-    || !PLAN45_COMPARISON_PRACTICE_SET.itemIds.includes(itemId)) {
+  const revision = String(practiceSetRevision);
+  const set = revision === '1' ? PLAN45_COMPARISON_PRACTICE_SET : revision === '2' ? PLAN45_COMPARISON_PRACTICE_SET_V2 : null;
+  if (!set || practiceSetId !== set.id || !set.itemIds.includes(itemId)) {
     throw invalid('exact registered practice-set membership is required');
   }
-  const record = registeredRecord(itemId);
-  const checked = validatePlan45ComparisonRecord(record);
+  const record = (revision === '1' ? recordsById : recordsByIdV2).get(itemId);
+  const checked = validatePlan45ComparisonRecord(record, revision);
   const context = {
     practiceSetId,
     practiceSetRevision: String(practiceSetRevision),
@@ -266,4 +271,13 @@ export function getPlan45ComparisonRecord(itemId) {
   const record = registeredRecord(itemId);
   validatePlan45ComparisonRecord(record);
   return record;
+}
+
+// Separate v2 schedule validation; it cannot weaken the fixed v1 batch contract.
+export function validatePlan45ComparisonBatchV2(records = PLAN45_COMPARISON_PRACTICE_SET_V2.itemIds.map(id => recordsByIdV2.get(id))) {
+  if (!Array.isArray(records) || records.length !== PLAN45_COMPARISON_PRACTICE_SET_V2.itemIds.length) throw invalid('revision 2 batch length');
+  if (!sameJson(records.map(record => record.itemId), PLAN45_COMPARISON_PRACTICE_SET_V2.itemIds)) throw invalid('revision 2 ordered membership');
+  if (new Set(records.map(record => record.itemId)).size !== records.length) throw invalid('revision 2 duplicate item');
+  const validated = records.map(record => validatePlan45ComparisonRecord(record, '2'));
+  return deepFreeze({ recordCount: validated.length, validated });
 }
