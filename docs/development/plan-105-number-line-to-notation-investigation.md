@@ -1,7 +1,8 @@
 ---
 id: plan-105
 title: Construct Fraction Notation from a Number Line
-status: delivered
+status: complete
+resolution: "The owner adopted the fixed-denominator line-to-notation design and conditional first batch in FF Owner Review; Plan 106 carries the mounted work behind its own gates."
 depends_on: [plan-53, plan-58, plan-84]
 gate: "Report-only investigation. Owner reviews the recommended learner decision and first slice before implementation."
 summary: >-
