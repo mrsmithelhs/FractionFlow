@@ -10,8 +10,8 @@ export function applyPlan103(state,intent) {
  else throw new TypeError('Invalid Plan 103 intent');
  next.intents=[...state.intents,{...intent}]; return next;
 }
-export function recordPlan103(state) {return {schema:'fractionflow.plan103-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))};}
-export function replayPlan103(record) {if(!record || Object.keys(record).sort().join(',')!=='identity,intents,schema' || record.schema!=='fractionflow.plan103-replay/v1' || !Array.isArray(record.intents)) throw new TypeError('Invalid Plan 103 replay'); return record.intents.reduce(applyPlan103,createPlan103(record.identity));}
+export function recordPlan103(state) {if(!/^p103-[1-8]$/.test(state?.identity?.id ?? '')) throw new TypeError('Invalid historical Plan 103 state');return {schema:'fractionflow.plan103-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))};}
+export function replayPlan103(record) {if(!record || Object.keys(record).sort().join(',')!=='identity,intents,schema' || record.schema!=='fractionflow.plan103-replay/v1' || !/^p103-[1-8]$/.test(record.identity?.id ?? '') || !Array.isArray(record.intents)) throw new TypeError('Invalid Plan 103 replay'); return record.intents.reduce(applyPlan103,createPlan103(record.identity));}
 
 export function projectPlan103(state) {
  const task=resolvePlan103(state.identity); const a=task.operands[task.cueAnchor], b=task.operands[1-task.cueAnchor];

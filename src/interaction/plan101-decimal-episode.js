@@ -21,10 +21,10 @@ export function applyPlan101(state, intent) {
   return next;
 }
 export function replayPlan101(record) {
-  if (!record || record.schema !== 'fractionflow.plan101-replay/v1' || !Array.isArray(record.intents) || Object.keys(record).sort().join(',') !== 'identity,intents,schema') throw new TypeError('Invalid Plan 101 replay');
+  if (!record || record.schema !== 'fractionflow.plan101-replay/v1' || record.identity?.revision!=='1' || !Array.isArray(record.intents) || Object.keys(record).sort().join(',') !== 'identity,intents,schema') throw new TypeError('Invalid Plan 101 replay');
   return record.intents.reduce(applyPlan101, createPlan101(record.identity));
 }
-export function recordPlan101(state) { return {schema:'fractionflow.plan101-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))}; }
+export function recordPlan101(state) { if(state?.identity?.revision!=='1') throw new TypeError('Invalid historical Plan 101 state'); return {schema:'fractionflow.plan101-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))}; }
 
 // Display projections remain upstream of the renderer; historical linear intents remain replayable.
 export function plan101Display(task) {

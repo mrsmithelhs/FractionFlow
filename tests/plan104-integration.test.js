@@ -9,6 +9,10 @@ import {plan101Example} from '../src/math/plan101-example.js';
 import {gradePlan101} from '../src/math/plan101-decimal.js';
 import {gradePlan102} from '../src/math/plan102-construct-improper.js';
 import {getEpisodeDefinition} from '../src/interaction/episode-definition.js';
+import {createHash} from 'node:crypto';
+import {recordPlan101,replayPlan101} from '../src/interaction/plan101-decimal-episode.js';
+import {recordPlan102,replayPlan102} from '../src/interaction/plan102-construct-improper.js';
+import {recordPlan103,replayPlan103} from '../src/interaction/plan103-benchmark-episode.js';
 
 describe('Plan 104 admitted review banks',()=>{
  it('validates all memberships and replay versions without cross-admission',()=>{
@@ -39,6 +43,13 @@ describe('Plan 104 admitted review banks',()=>{
   for(const [family,intent] of [['set',{type:'edit',name:'whole',value:'1'}],['decimal-forward',{type:'linear'}],['benchmark',{type:'linear'}],['improper',{type:'linear'}]]) {const state=fresh(family),envelope=createReplayEnvelope(state);expect(()=>replayEpisode({...envelope,learnerIntents:[intent]})).toThrow();}
   expect(()=>applyPlan104(fresh('set'),{type:'view',view:'visual'})).toThrow();
   let improper=fresh('improper');improper=applyPlan104(improper,{type:'edit',value:'10'});improper=applyPlan104(improper,{type:'check'});expect(improper.status).toBe('resolved');expect(()=>applyPlan104(improper,{type:'help'})).toThrow();expect(applyPlan104(improper,{type:'linear'}).episode.linear).toBe(true);
+ });
+ it('keeps historical raw replay separate and pins ID to payload',()=>{
+  for(const [family,record,replay,schema] of [['decimal-forward',recordPlan101,replayPlan101,'fractionflow.plan101-replay/v1'],['decimal-reverse',recordPlan101,replayPlan101,'fractionflow.plan101-replay/v1'],['improper',recordPlan102,replayPlan102,'fractionflow.plan102-replay/v1'],['benchmark',recordPlan103,replayPlan103,'fractionflow.plan103-replay/v1']]) {const type=PLAN104_TYPES.find(t=>t.family===family),state=createPlan104(plan104Identity(type,type.items[0]));expect(()=>record(state.episode)).toThrow();expect(()=>replay({schema,identity:state.episode.identity,intents:[]})).toThrow();}
+  // Never update this digest alone: a membership/payload change needs a new
+  // identity/revision and a preserved historical resolver and replay witness.
+  const bytes=JSON.stringify([PLAN104_PRODUCTS,PLAN104_SETS,PLAN104_DECIMALS,PLAN104_IMPROPER,PLAN104_BENCHMARK]);
+  expect(createHash('sha256').update(bytes).digest('hex')).toBe('9601c39044a2572edd8c4699f0157197d945d28f9cbb3be946726b2e6918b78a');
  });
  it('audits bounds, decision variety, and support examples',()=>{
   for(const r of PLAN104_PRODUCTS) validatePlan100Record('product',r);
