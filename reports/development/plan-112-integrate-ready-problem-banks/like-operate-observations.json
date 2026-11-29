@@ -1,0 +1,82 @@
+{
+  "method": "default chooser like-addition actual operate step; CSS enlargement",
+  "browser": "158.0.8127.88",
+  "results": [
+    {
+      "width": 1280,
+      "height": 800,
+      "font": 16,
+      "body": 1265,
+      "viewport": 1280,
+      "fields": [
+        {
+          "text": "Top number",
+          "right": 382.5,
+          "width": 96
+        },
+        {
+          "text": "Bottom number",
+          "right": 500.546875,
+          "width": 96
+        }
+      ]
+    },
+    {
+      "width": 1093,
+      "height": 740,
+      "font": 16,
+      "body": 1078,
+      "viewport": 1093,
+      "fields": [
+        {
+          "text": "Top number",
+          "right": 289,
+          "width": 96
+        },
+        {
+          "text": "Bottom number",
+          "right": 407.046875,
+          "width": 96
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "body": 345,
+      "viewport": 360,
+      "fields": [
+        {
+          "text": "Top number",
+          "right": 159,
+          "width": 96
+        },
+        {
+          "text": "Bottom number",
+          "right": 277.046875,
+          "width": 96
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "body": 345,
+      "viewport": 360,
+      "fields": [
+        {
+          "text": "Top number",
+          "right": 150.4375,
+          "width": 27.4375
+        },
+        {
+          "text": "Bottom number",
+          "right": 222,
+          "width": 27.4375
+        }
+      ]
+    }
+  ]
+}

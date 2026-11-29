@@ -1,0 +1,54 @@
+{
+  "pin": "2fc516f",
+  "url": "http://127.0.0.1:5235/FractionFlow/?review-plan112=1",
+  "results": [
+    {
+      "id": "mixed-number-addition-with-regrouping",
+      "sample": 1,
+      "item": "plan74-add-01",
+      "wrong": "Check both amounts and try again.",
+      "label": "Next problem",
+      "after": "plan74-add-02"
+    },
+    {
+      "id": "mixed-number-addition-with-regrouping",
+      "sample": 30,
+      "item": "plan74-add-30",
+      "wrong": "Check both amounts and try again.",
+      "label": "Back to start",
+      "after": true
+    },
+    {
+      "id": "mixed-number-subtraction-without-decomposition",
+      "sample": 1,
+      "item": "plan78-subtract-01",
+      "wrong": "Check the amount left and try again.",
+      "label": "Next problem",
+      "after": "plan78-subtract-02"
+    },
+    {
+      "id": "mixed-number-subtraction-without-decomposition",
+      "sample": 30,
+      "item": "plan78-subtract-30",
+      "wrong": "Check the amount left and try again.",
+      "label": "Back to start",
+      "after": true
+    },
+    {
+      "id": "mixed-number-subtraction-with-decomposition",
+      "sample": 1,
+      "item": "plan82-subtract-01",
+      "wrong": "Check the amount left and try again.",
+      "label": "Next problem",
+      "after": "plan82-subtract-02"
+    },
+    {
+      "id": "mixed-number-subtraction-with-decomposition",
+      "sample": 30,
+      "item": "plan82-subtract-30",
+      "wrong": "Check the amount left and try again.",
+      "label": "Back to start",
+      "after": true
+    }
+  ]
+}

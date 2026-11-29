@@ -954,6 +954,11 @@
   font-weight: 600;
 }
 
+@media (max-width: 480px) {
+  .control-fraction-fields { grid-template-columns: minmax(0, 6rem); }
+  .control-fraction-slash { display: none; }
+}
+
 .control-fraction-error {
   color: var(--ff-color-danger, #b42318);
 }
