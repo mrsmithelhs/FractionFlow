@@ -1,0 +1,1038 @@
+[
+  {
+    "k": 1,
+    "c": {
+      "total": 1,
+      "people": 2,
+      "numerator": 1,
+      "denominator": 2
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 2,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 298.390625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 921.234375,
+      "left": 49
+    },
+    "label": "Each of 2 people gets 1/2 meters. Each whole meter has the same width.",
+    "partWidth": 122,
+    "scrollHeight": 1910,
+    "text": "1 ÷ 2 = \n1\n2\n meters per person.\n\nEach of 2 people gets 1/2 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 2,
+    "c": {
+      "total": 1,
+      "people": 3,
+      "numerator": 1,
+      "denominator": 3
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 458.78125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1081.625,
+      "left": 49
+    },
+    "label": "Each of 3 people gets 1/3 meters. Each whole meter has the same width.",
+    "partWidth": 81,
+    "scrollHeight": 2070,
+    "text": "1 ÷ 3 = \n1\n3\n meters per person.\n\nEach of 3 people gets 1/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 3,
+    "c": {
+      "total": 1,
+      "people": 4,
+      "numerator": 1,
+      "denominator": 4
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 4,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 619.171875,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1242.015625,
+      "left": 49
+    },
+    "label": "Each of 4 people gets 1/4 meters. Each whole meter has the same width.",
+    "partWidth": 60.5,
+    "scrollHeight": 2231,
+    "text": "1 ÷ 4 = \n1\n4\n meters per person.\n\nEach of 4 people gets 1/4 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 4,
+    "c": {
+      "total": 1,
+      "people": 5,
+      "numerator": 1,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 1/5 meters. Each whole meter has the same width.",
+    "partWidth": 48.203125,
+    "scrollHeight": 2391,
+    "text": "1 ÷ 5 = \n1\n5\n meters per person.\n\nEach of 5 people gets 1/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 5,
+    "c": {
+      "total": 1,
+      "people": 6,
+      "numerator": 1,
+      "denominator": 6
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 939.953125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1562.796875,
+      "left": 49
+    },
+    "label": "Each of 6 people gets 1/6 meters. Each whole meter has the same width.",
+    "partWidth": 40,
+    "scrollHeight": 2551,
+    "text": "1 ÷ 6 = \n1\n6\n meters per person.\n\nEach of 6 people gets 1/6 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 6,
+    "c": {
+      "total": 1,
+      "people": 7,
+      "numerator": 1,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 1/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "1 ÷ 7 = \n1\n7\n meters per person.\n\nEach of 7 people gets 1/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 7,
+    "c": {
+      "total": 1,
+      "people": 8,
+      "numerator": 1,
+      "denominator": 8
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1260.734375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1883.578125,
+      "left": 49
+    },
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width.",
+    "partWidth": 29.75,
+    "scrollHeight": 2872,
+    "text": "1 ÷ 8 = \n1\n8\n meters per person.\n\nEach of 8 people gets 1/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 8,
+    "c": {
+      "total": 2,
+      "people": 2,
+      "numerator": 1,
+      "denominator": 1
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 2,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 298.390625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 921.234375,
+      "left": 49
+    },
+    "label": "Each of 2 people gets 1/1 meters. Each whole meter has the same width.",
+    "partWidth": 122,
+    "scrollHeight": 1910,
+    "text": "2 ÷ 2 = \n1\n1\n meters per person.\n\nEach of 2 people gets 1/1 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 9,
+    "c": {
+      "total": 2,
+      "people": 3,
+      "numerator": 2,
+      "denominator": 3
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 458.78125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1081.625,
+      "left": 49
+    },
+    "label": "Each of 3 people gets 2/3 meters. Each whole meter has the same width.",
+    "partWidth": 81,
+    "scrollHeight": 2070,
+    "text": "2 ÷ 3 = \n2\n3\n meters per person.\n\nEach of 3 people gets 2/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 10,
+    "c": {
+      "total": 2,
+      "people": 5,
+      "numerator": 2,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 2/5 meters. Each whole meter has the same width.",
+    "partWidth": 48.203125,
+    "scrollHeight": 2391,
+    "text": "2 ÷ 5 = \n2\n5\n meters per person.\n\nEach of 5 people gets 2/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 11,
+    "c": {
+      "total": 2,
+      "people": 7,
+      "numerator": 2,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 2/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "2 ÷ 7 = \n2\n7\n meters per person.\n\nEach of 7 people gets 2/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 12,
+    "c": {
+      "total": 3,
+      "people": 2,
+      "numerator": 3,
+      "denominator": 2
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 2,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 298.390625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 921.234375,
+      "left": 49
+    },
+    "label": "Each of 2 people gets 3/2 meters. Each whole meter has the same width.",
+    "partWidth": 60.25,
+    "scrollHeight": 1910,
+    "text": "3 ÷ 2 = \n3\n2\n meters per person.\n\nEach of 2 people gets 3/2 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 13,
+    "c": {
+      "total": 3,
+      "people": 4,
+      "numerator": 3,
+      "denominator": 4
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 4,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 619.171875,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1242.015625,
+      "left": 49
+    },
+    "label": "Each of 4 people gets 3/4 meters. Each whole meter has the same width.",
+    "partWidth": 60.5,
+    "scrollHeight": 2231,
+    "text": "3 ÷ 4 = \n3\n4\n meters per person.\n\nEach of 4 people gets 3/4 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 14,
+    "c": {
+      "total": 3,
+      "people": 5,
+      "numerator": 3,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 3/5 meters. Each whole meter has the same width.",
+    "partWidth": 48.203125,
+    "scrollHeight": 2391,
+    "text": "3 ÷ 5 = \n3\n5\n meters per person.\n\nEach of 5 people gets 3/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 15,
+    "c": {
+      "total": 3,
+      "people": 7,
+      "numerator": 3,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 3/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "3 ÷ 7 = \n3\n7\n meters per person.\n\nEach of 7 people gets 3/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 16,
+    "c": {
+      "total": 3,
+      "people": 8,
+      "numerator": 3,
+      "denominator": 8
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1260.734375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1883.578125,
+      "left": 49
+    },
+    "label": "Each of 8 people gets 3/8 meters. Each whole meter has the same width.",
+    "partWidth": 29.75,
+    "scrollHeight": 2872,
+    "text": "3 ÷ 8 = \n3\n8\n meters per person.\n\nEach of 8 people gets 3/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 17,
+    "c": {
+      "total": 4,
+      "people": 2,
+      "numerator": 2,
+      "denominator": 1
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 2,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 298.390625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 921.234375,
+      "left": 49
+    },
+    "label": "Each of 2 people gets 2/1 meters. Each whole meter has the same width.",
+    "partWidth": 60.25,
+    "scrollHeight": 1910,
+    "text": "4 ÷ 2 = \n2\n1\n meters per person.\n\nEach of 2 people gets 2/1 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 18,
+    "c": {
+      "total": 4,
+      "people": 3,
+      "numerator": 4,
+      "denominator": 3
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 458.78125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1081.625,
+      "left": 49
+    },
+    "label": "Each of 3 people gets 4/3 meters. Each whole meter has the same width.",
+    "partWidth": 39.828125,
+    "scrollHeight": 2070,
+    "text": "4 ÷ 3 = \n4\n3\n meters per person.\n\nEach of 3 people gets 4/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 19,
+    "c": {
+      "total": 4,
+      "people": 5,
+      "numerator": 4,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 4/5 meters. Each whole meter has the same width.",
+    "partWidth": 48.203125,
+    "scrollHeight": 2391,
+    "text": "4 ÷ 5 = \n4\n5\n meters per person.\n\nEach of 5 people gets 4/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 20,
+    "c": {
+      "total": 4,
+      "people": 7,
+      "numerator": 4,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 4/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "4 ÷ 7 = \n4\n7\n meters per person.\n\nEach of 7 people gets 4/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 21,
+    "c": {
+      "total": 5,
+      "people": 3,
+      "numerator": 5,
+      "denominator": 3
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 458.78125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1081.625,
+      "left": 49
+    },
+    "label": "Each of 3 people gets 5/3 meters. Each whole meter has the same width.",
+    "partWidth": 39.828125,
+    "scrollHeight": 2070,
+    "text": "5 ÷ 3 = \n5\n3\n meters per person.\n\nEach of 3 people gets 5/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 22,
+    "c": {
+      "total": 5,
+      "people": 4,
+      "numerator": 5,
+      "denominator": 4
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 4,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 619.171875,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1242.015625,
+      "left": 49
+    },
+    "label": "Each of 4 people gets 5/4 meters. Each whole meter has the same width.",
+    "partWidth": 29.625,
+    "scrollHeight": 2231,
+    "text": "5 ÷ 4 = \n5\n4\n meters per person.\n\nEach of 4 people gets 5/4 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 23,
+    "c": {
+      "total": 5,
+      "people": 6,
+      "numerator": 5,
+      "denominator": 6
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 939.953125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1562.796875,
+      "left": 49
+    },
+    "label": "Each of 6 people gets 5/6 meters. Each whole meter has the same width.",
+    "partWidth": 40,
+    "scrollHeight": 2551,
+    "text": "5 ÷ 6 = \n5\n6\n meters per person.\n\nEach of 6 people gets 5/6 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 24,
+    "c": {
+      "total": 5,
+      "people": 7,
+      "numerator": 5,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 5/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "5 ÷ 7 = \n5\n7\n meters per person.\n\nEach of 7 people gets 5/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 25,
+    "c": {
+      "total": 5,
+      "people": 8,
+      "numerator": 5,
+      "denominator": 8
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1260.734375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1883.578125,
+      "left": 49
+    },
+    "label": "Each of 8 people gets 5/8 meters. Each whole meter has the same width.",
+    "partWidth": 29.75,
+    "scrollHeight": 2872,
+    "text": "5 ÷ 8 = \n5\n8\n meters per person.\n\nEach of 8 people gets 5/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 26,
+    "c": {
+      "total": 6,
+      "people": 5,
+      "numerator": 6,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 6/5 meters. Each whole meter has the same width.",
+    "partWidth": 23.5,
+    "scrollHeight": 2391,
+    "text": "6 ÷ 5 = \n6\n5\n meters per person.\n\nEach of 5 people gets 6/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 27,
+    "c": {
+      "total": 6,
+      "people": 7,
+      "numerator": 6,
+      "denominator": 7
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 7,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1100.34375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1723.1875,
+      "left": 49
+    },
+    "label": "Each of 7 people gets 6/7 meters. Each whole meter has the same width.",
+    "partWidth": 34.140625,
+    "scrollHeight": 2712,
+    "text": "6 ÷ 7 = \n6\n7\n meters per person.\n\nEach of 7 people gets 6/7 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 28,
+    "c": {
+      "total": 7,
+      "people": 4,
+      "numerator": 7,
+      "denominator": 4
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 4,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 619.171875,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1242.015625,
+      "left": 49
+    },
+    "label": "Each of 4 people gets 7/4 meters. Each whole meter has the same width.",
+    "partWidth": 29.625,
+    "scrollHeight": 2231,
+    "text": "7 ÷ 4 = \n7\n4\n meters per person.\n\nEach of 4 people gets 7/4 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 29,
+    "c": {
+      "total": 7,
+      "people": 5,
+      "numerator": 7,
+      "denominator": 5
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 5,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 779.5625,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1402.40625,
+      "left": 49
+    },
+    "label": "Each of 5 people gets 7/5 meters. Each whole meter has the same width.",
+    "partWidth": 23.5,
+    "scrollHeight": 2391,
+    "text": "7 ÷ 5 = \n7\n5\n meters per person.\n\nEach of 5 people gets 7/5 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 30,
+    "c": {
+      "total": 7,
+      "people": 6,
+      "numerator": 7,
+      "denominator": 6
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 939.953125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1562.796875,
+      "left": 49
+    },
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "partWidth": 19.421875,
+    "scrollHeight": 2551,
+    "text": "7 ÷ 6 = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 31,
+    "c": {
+      "total": 7,
+      "people": 8,
+      "numerator": 7,
+      "denominator": 8
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 1260.734375,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1883.578125,
+      "left": 49
+    },
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "partWidth": 29.75,
+    "scrollHeight": 2872,
+    "text": "7 ÷ 8 = \n7\n8\n meters per person.\n\nEach of 8 people gets 7/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 7,
+    "c": {
+      "total": 1,
+      "people": 8,
+      "numerator": 1,
+      "denominator": 8
+    },
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 121.5,
+      "y": 412.734375,
+      "width": 352,
+      "height": 638.3125,
+      "top": 412.734375,
+      "right": 473.5,
+      "bottom": 1051.046875,
+      "left": 121.5
+    },
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width.",
+    "partWidth": 42.875,
+    "scrollHeight": 1260,
+    "text": "1 ÷ 8 = \n1\n8\n meters per person.\n\nEach of 8 people gets 1/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 21,
+    "c": {
+      "total": 5,
+      "people": 3,
+      "numerator": 5,
+      "denominator": 3
+    },
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 121.5,
+      "y": 412.734375,
+      "width": 352,
+      "height": 232.375,
+      "top": 412.734375,
+      "right": 473.5,
+      "bottom": 645.109375,
+      "left": 121.5
+    },
+    "label": "Each of 3 people gets 5/3 meters. Each whole meter has the same width.",
+    "partWidth": 57.328125,
+    "scrollHeight": 854,
+    "text": "5 ÷ 3 = \n5\n3\n meters per person.\n\nEach of 3 people gets 5/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 31,
+    "c": {
+      "total": 7,
+      "people": 8,
+      "numerator": 7,
+      "denominator": 8
+    },
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 121.5,
+      "y": 412.734375,
+      "width": 352,
+      "height": 638.3125,
+      "top": 412.734375,
+      "right": 473.5,
+      "bottom": 1051.046875,
+      "left": 121.5
+    },
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "partWidth": 42.875,
+    "scrollHeight": 1260,
+    "text": "7 ÷ 8 = \n7\n8\n meters per person.\n\nEach of 8 people gets 7/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 7,
+    "c": {
+      "total": 1,
+      "people": 8,
+      "numerator": 1,
+      "denominator": 8
+    },
+    "w": 1093,
+    "h": 614,
+    "size": 100,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 61.09375,
+      "y": 369.4375,
+      "width": 352,
+      "height": 638.3125,
+      "top": 369.4375,
+      "right": 413.09375,
+      "bottom": 1007.75,
+      "left": 61.09375
+    },
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width.",
+    "partWidth": 42.875,
+    "scrollHeight": 1240,
+    "text": "1 ÷ 8 = \n1\n8\n meters per person.\n\nEach of 8 people gets 1/8 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 21,
+    "c": {
+      "total": 5,
+      "people": 3,
+      "numerator": 5,
+      "denominator": 3
+    },
+    "w": 1093,
+    "h": 614,
+    "size": 100,
+    "overflow": -15,
+    "rows": 3,
+    "model": {
+      "x": 61.09375,
+      "y": 369.4375,
+      "width": 352,
+      "height": 232.375,
+      "top": 369.4375,
+      "right": 413.09375,
+      "bottom": 601.8125,
+      "left": 61.09375
+    },
+    "label": "Each of 3 people gets 5/3 meters. Each whole meter has the same width.",
+    "partWidth": 57.328125,
+    "scrollHeight": 834,
+    "text": "5 ÷ 3 = \n5\n3\n meters per person.\n\nEach of 3 people gets 5/3 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 31,
+    "c": {
+      "total": 7,
+      "people": 8,
+      "numerator": 7,
+      "denominator": 8
+    },
+    "w": 1093,
+    "h": 614,
+    "size": 100,
+    "overflow": -15,
+    "rows": 8,
+    "model": {
+      "x": 61.09375,
+      "y": 369.4375,
+      "width": 352,
+      "height": 638.3125,
+      "top": 369.4375,
+      "right": 413.09375,
+      "bottom": 1007.75,
+      "left": 61.09375
+    },
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width.",
+    "partWidth": 42.875,
+    "scrollHeight": 1240,
+    "text": "7 ÷ 8 = \n7\n8\n meters per person.\n\nEach of 8 people gets 7/8 meters. Each whole meter has the same width."
+  }
+]

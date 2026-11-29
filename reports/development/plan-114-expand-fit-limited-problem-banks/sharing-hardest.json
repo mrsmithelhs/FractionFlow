@@ -1,0 +1,86 @@
+[
+  {
+    "k": 30,
+    "c": {
+      "total": 7,
+      "people": 6,
+      "numerator": 7,
+      "denominator": 6
+    },
+    "w": 360,
+    "h": 740,
+    "size": 200,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 49,
+      "y": 622.84375,
+      "width": 247,
+      "height": 939.953125,
+      "top": 622.84375,
+      "right": 296,
+      "bottom": 1562.796875,
+      "left": 49
+    },
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "partWidth": 19.421875,
+    "scrollHeight": 2551,
+    "text": "7 ÷ 6 = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 30,
+    "c": {
+      "total": 7,
+      "people": 6,
+      "numerator": 7,
+      "denominator": 6
+    },
+    "w": 1280,
+    "h": 800,
+    "size": 100,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 121.5,
+      "y": 412.734375,
+      "width": 352,
+      "height": 475.9375,
+      "top": 412.734375,
+      "right": 473.5,
+      "bottom": 888.671875,
+      "left": 121.5
+    },
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "partWidth": 28.171875,
+    "scrollHeight": 1098,
+    "text": "7 ÷ 6 = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width."
+  },
+  {
+    "k": 30,
+    "c": {
+      "total": 7,
+      "people": 6,
+      "numerator": 7,
+      "denominator": 6
+    },
+    "w": 1093,
+    "h": 614,
+    "size": 100,
+    "overflow": -15,
+    "rows": 6,
+    "model": {
+      "x": 61.09375,
+      "y": 369.4375,
+      "width": 352,
+      "height": 475.9375,
+      "top": 369.4375,
+      "right": 413.09375,
+      "bottom": 845.375,
+      "left": 61.09375
+    },
+    "label": "Each of 6 people gets 7/6 meters. Each whole meter has the same width.",
+    "partWidth": 28.171875,
+    "scrollHeight": 1077,
+    "text": "7 ÷ 6 = \n7\n6\n meters per person.\n\nEach of 6 people gets 7/6 meters. Each whole meter has the same width."
+  }
+]

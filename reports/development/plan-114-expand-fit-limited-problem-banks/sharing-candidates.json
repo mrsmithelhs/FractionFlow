@@ -1,0 +1,188 @@
+[
+  {
+    "total": 1,
+    "people": 2,
+    "numerator": 1,
+    "denominator": 2
+  },
+  {
+    "total": 1,
+    "people": 3,
+    "numerator": 1,
+    "denominator": 3
+  },
+  {
+    "total": 1,
+    "people": 4,
+    "numerator": 1,
+    "denominator": 4
+  },
+  {
+    "total": 1,
+    "people": 5,
+    "numerator": 1,
+    "denominator": 5
+  },
+  {
+    "total": 1,
+    "people": 6,
+    "numerator": 1,
+    "denominator": 6
+  },
+  {
+    "total": 1,
+    "people": 7,
+    "numerator": 1,
+    "denominator": 7
+  },
+  {
+    "total": 1,
+    "people": 8,
+    "numerator": 1,
+    "denominator": 8
+  },
+  {
+    "total": 2,
+    "people": 2,
+    "numerator": 1,
+    "denominator": 1
+  },
+  {
+    "total": 2,
+    "people": 3,
+    "numerator": 2,
+    "denominator": 3
+  },
+  {
+    "total": 2,
+    "people": 5,
+    "numerator": 2,
+    "denominator": 5
+  },
+  {
+    "total": 2,
+    "people": 7,
+    "numerator": 2,
+    "denominator": 7
+  },
+  {
+    "total": 3,
+    "people": 2,
+    "numerator": 3,
+    "denominator": 2
+  },
+  {
+    "total": 3,
+    "people": 4,
+    "numerator": 3,
+    "denominator": 4
+  },
+  {
+    "total": 3,
+    "people": 5,
+    "numerator": 3,
+    "denominator": 5
+  },
+  {
+    "total": 3,
+    "people": 7,
+    "numerator": 3,
+    "denominator": 7
+  },
+  {
+    "total": 3,
+    "people": 8,
+    "numerator": 3,
+    "denominator": 8
+  },
+  {
+    "total": 4,
+    "people": 2,
+    "numerator": 2,
+    "denominator": 1
+  },
+  {
+    "total": 4,
+    "people": 3,
+    "numerator": 4,
+    "denominator": 3
+  },
+  {
+    "total": 4,
+    "people": 5,
+    "numerator": 4,
+    "denominator": 5
+  },
+  {
+    "total": 4,
+    "people": 7,
+    "numerator": 4,
+    "denominator": 7
+  },
+  {
+    "total": 5,
+    "people": 3,
+    "numerator": 5,
+    "denominator": 3
+  },
+  {
+    "total": 5,
+    "people": 4,
+    "numerator": 5,
+    "denominator": 4
+  },
+  {
+    "total": 5,
+    "people": 6,
+    "numerator": 5,
+    "denominator": 6
+  },
+  {
+    "total": 5,
+    "people": 7,
+    "numerator": 5,
+    "denominator": 7
+  },
+  {
+    "total": 5,
+    "people": 8,
+    "numerator": 5,
+    "denominator": 8
+  },
+  {
+    "total": 6,
+    "people": 5,
+    "numerator": 6,
+    "denominator": 5
+  },
+  {
+    "total": 6,
+    "people": 7,
+    "numerator": 6,
+    "denominator": 7
+  },
+  {
+    "total": 7,
+    "people": 4,
+    "numerator": 7,
+    "denominator": 4
+  },
+  {
+    "total": 7,
+    "people": 5,
+    "numerator": 7,
+    "denominator": 5
+  },
+  {
+    "total": 7,
+    "people": 6,
+    "numerator": 7,
+    "denominator": 6
+  },
+  {
+    "total": 7,
+    "people": 8,
+    "numerator": 7,
+    "denominator": 8
+  }
+]
