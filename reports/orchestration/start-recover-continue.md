@@ -56,6 +56,8 @@ The [1280×800 seed-1 fallback](start-recover-continue/carry-over-probe.cjs) exp
 
 At source pin `e9514068`, the two-worker full suite passed 876 of 877 tests. Only the existing real-server lifecycle test exceeded its 20-second limit. The lifecycle-only rerun passed, and `npm test -- --maxWorkers=1` with loopback access passed all 877 tests in 120 files, including the real-server test. No application or test changes were needed to complete the serial verification.
 
+An independent full-bank check at the same app source exercised exact accepted responses, success projection, distinct-value Help and JSON replay for all 36 forward and 35 reverse Plan 109 records. The three pinned loopback preview servers on ports 5202, 5203 and 5204 also returned HTTP 200 after the handback.
+
 ## Review and resume checkpoint
 
 One evidence-driven repair cycle shipped to the local preview. Keep the second cycle available if a concrete review finding warrants it. Plan 104 has accepted checkpoint reviews, with broad integrated acceptance, default exposure and release still open. Plan 109’s isolated preview is delivered; await the owner’s rendered decision. Numeric-control and Enter behavior are an investigation and proposed rule. Take up a source packet only after the appropriate design decision. Plans 107 and 108 are ready to dispatch independently after their adopted designs were closed. Keep owner queues and exact pins intact. Production release requires separate authorization.
