@@ -15,7 +15,11 @@ if (review) {
 } else {
 const practiceRecord = createPlan92PracticeRecord();
 let panel;
-createFractionFlowApp({ root, practiceRecordHooks: {
+const review104 = import.meta.env.DEV && new URLSearchParams(location.search).get('review-plan104') === '1';
+const sample = Number(new URLSearchParams(location.search).get('sample') ?? '1');
+const reviewStartIndex = review104 && Number.isInteger(sample) && sample>=1 && sample<=30 ? sample-1 : 0;
+const reviewTypes = review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
+createFractionFlowApp({ root, ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex} : {}), practiceRecordHooks: {
   ...practiceRecord.hooks,
   mountPracticeRecord(host) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge }); void panel.refresh(); },
   setPracticeRecordNotice: handler => practiceRecord.setNotice(handler),

@@ -1,6 +1,7 @@
 import { resolvePlan82Context, validatePlan82Context } from '../content/plan82-mixed-subtraction-task.js';
 import { resolvePlan84Context, validatePlan84Context } from '../content/plan84-mixed-improper-task.js';
 import { resolvePlan100 } from '../content/plan100-products.js';
+import {createPlan104,applyPlan104} from './plan104-registry.js';
 import { createPlan100Episode, updatePlan100Episode } from './plan100-products.js';
 import { createPlan101, applyPlan101 } from './plan101-decimal-episode.js';
 import { createPlan102, applyPlan102 } from './plan102-construct-improper.js';
@@ -503,6 +504,11 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if (state?.plan104 === true) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v27',identity:state.identity,learnerIntents:state.episode.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 104 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
   if (state?.record && ['product','set'].includes(state.kind) && Array.isArray(state.intents)) {
     const pinned=resolvePlan100(state.kind,state.record.itemId);
     if(state.record.itemRevision!==pinned.itemRevision) throw new TypeError('Unknown Plan 100 revision');
@@ -629,22 +635,28 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v27') {
+    assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v27');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 104 intents');
+    return envelope.learnerIntents.reduce(applyPlan104,createPlan104(envelope.identity));
+  }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v21' || envelope.schemaVersion === 'fractionflow.episode-replay/v25' || envelope.schemaVersion === 'fractionflow.episode-replay/v26') {
     assertExactKeys(envelope,['schemaVersion','kind','identity','learnerIntents'],'replay v21');
     assertExactKeys(envelope.identity,['itemId','itemRevision'],'replay v21 identity');
     if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 100 intents');
     const record=resolvePlan100(envelope.kind,envelope.identity.itemId);
-    if(record.itemRevision!==envelope.identity.itemRevision) throw new TypeError('Unknown Plan 100 revision');
+    if(record.itemRevision!=='1' || record.itemRevision!==envelope.identity.itemRevision) throw new TypeError('Unknown Plan 100 revision');
     return envelope.learnerIntents.reduce(updatePlan100Episode,createPlan100Episode(envelope.kind,record,envelope.schemaVersion.endsWith('/v25')?'structured':envelope.schemaVersion.endsWith('/v26')?'grouping':'legacy'));
   }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v22') {
     assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v22');
-    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 101 intents');
+    if(!Array.isArray(envelope.learnerIntents) || envelope.identity?.revision!=='1') throw new TypeError('Invalid Plan 101 intents or revision');
     return envelope.learnerIntents.reduce(applyPlan101,createPlan101(envelope.identity));
   }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v23' || envelope.schemaVersion === 'fractionflow.episode-replay/v24') {
     assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'review replay');
     if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid review intents');
+    if(envelope.schemaVersion.endsWith('/v23') && envelope.identity?.revision!=='1' || envelope.schemaVersion.endsWith('/v24') && !/^p103-[1-8]$/.test(envelope.identity?.id ?? '')) throw new TypeError('Unknown historical review identity');
     return envelope.schemaVersion.endsWith('/v23') ? envelope.learnerIntents.reduce(applyPlan102,createPlan102(envelope.identity)) : envelope.learnerIntents.reduce(applyPlan103,createPlan103(envelope.identity));
   }
   if (envelope.schemaVersion === REPLAY_V20_SCHEMA_VERSION) {

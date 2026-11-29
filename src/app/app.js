@@ -88,6 +88,11 @@ import {
   REGISTERED_CONDITIONS,
 } from './conditions.js';
 import { PRACTICE_TYPES } from './practice-types.js';
+import {plan104Identity,createPlan104,applyPlan104,completePlan104} from '../interaction/plan104-registry.js';
+import {mountPlan100} from '../render/plan100-products.js';
+import {mountPlan101} from '../render/plan101-decimal.js';
+import {mountPlan102} from '../render/plan102-construct-improper.js';
+import {mountPlan103} from '../render/plan103-benchmark.js';
 import {
   getDefaultSupportLevel,
   getRegisteredSupportLevel,
@@ -455,6 +460,7 @@ export function createFractionFlowApp({
   practiceRecordHooks = {},
   entryTestHooks = {},
   rendererPreflight = false,
+  reviewStartIndex = 0,
   initialSupportLevelId = getDefaultSupportLevel().id,
 } = {}) {
   const sessionHooks = { ...practiceRecordHooks, ...sessionTestHooks };
@@ -1352,6 +1358,7 @@ export function createFractionFlowApp({
   function registeredItemEpisode(practiceType, index) {
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
+    if (practiceType.family && practiceType.id.startsWith('plan104-')) return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};
     const definition = getEpisodeDefinition(item.episodeDefinitionId, item.episodeDefinitionRevision);
     const instance = canonicalInstance(item, REGISTERED_CONDITIONS, practiceType);
     const nextState = createInitialState(instance, practiceType, selectedCondition, selectedSupportLevel, definition, item);
@@ -1374,7 +1381,8 @@ export function createFractionFlowApp({
     selectedPracticeType = practiceType;
     activePracticeItemIndex = itemIndex;
     state = candidateState;
-    if (!deferRecord) {
+    if (state.plan104) recordController?.retire();
+    if (!deferRecord && !state.plan104) {
       const remembering = recordController?.install(state, magnitudeSession);
       if (recordEpisodeNotice) recordEpisodeNotice.textContent = isPlan45ComparisonEpisode(state) && recordController?.snapshot().enabled && !remembering ? 'A new problem is needed before activity can be remembered.' : '';
     }
@@ -1419,7 +1427,7 @@ export function createFractionFlowApp({
       entryTestHooks.prepare?.(practiceType);
       prepared = suppliedInstance !== null
         ? { state: createInitialState(suppliedInstance, practiceType, selectedCondition, selectedSupportLevel), itemIndex: null }
-        : { ...registeredItemEpisode(practiceType, 0), itemIndex: 0 };
+        : { ...registeredItemEpisode(practiceType, practiceType.family ? reviewStartIndex : 0), itemIndex: practiceType.family ? reviewStartIndex : 0 };
     } catch {
       sessionEntryNotice.textContent = 'This practice could not be opened. Please try again or choose another practice.';
       setHidden(sessionEntryNotice, false); sessionEntryNotice.focus(); return;
@@ -1480,6 +1488,10 @@ export function createFractionFlowApp({
   }
 
   function computeProgressionDescriptor() {
+    if (state?.plan104 && selectedPracticeType && activePracticeItemIndex !== null && completePlan104(state)) {
+      const generation=currentEpisodeGeneration, hasNext=activePracticeItemIndex<selectedPracticeType.items.length-1;
+      return {phase:'resolved-comparison',actionKind:hasNext?'advance':'return',label:hasNext?STRINGS.app.nextProblemButton:STRINGS.app.returnButton,notice:hasNext?null:STRINGS.app.problemsExhausted,onAction:()=>hasNext?advanceToNextItem(generation):returnFromCompletedSet(generation)};
+    }
     if (magnitudeSession) {
       const { session, manifest } = magnitudeSession.current();
       if (!isMagnitudeEpisodeComplete(state, manifest.entries[session.index])) return { phase: 'idle', actionKind: 'none', label: null, notice: null, onAction: null };
@@ -2147,6 +2159,25 @@ export function createFractionFlowApp({
 
   function render({ skipDraftCapture = false } = {}) {
     if (!mounted || !state) return;
+    if (state.plan104) {
+      setHidden(appRoot.querySelector('.app-view-controls'),true);
+      setHidden(appRoot.querySelector('.app-support-panel'),true);
+      setHidden(visualHost,false); setHidden(linearHost,true);
+      visualHost.classList.add('review-wave');
+      const family=selectedPracticeType.family, generation=currentEpisodeGeneration;
+      const applyIntent=intent=>{if(generation!==currentEpisodeGeneration) throw new Error('stale episode'); state=applyPlan104(state,intent); return state.episode;};
+      const onNext=()=>{if(generation!==currentEpisodeGeneration)return; computeProgressionDescriptor().onAction?.();};
+      const nextLabel=activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton;
+      const options={initialState:state.episode,applyIntent,nextLabel};
+      if(family==='product'||family==='set') mountPlan100(visualHost,{kind:family,record:state.episode.record,onNext,...options});
+      else if(family.startsWith('decimal-')) mountPlan101(visualHost,state.episode.identity,onNext,options);
+      else if(family==='improper') mountPlan102(visualHost,state.episode.identity,onNext,{...options,visual:'group'});
+      else mountPlan103(visualHost,state.episode.identity,onNext,options);
+      return;
+    }
+    visualHost.classList.remove('review-wave');
+    setHidden(appRoot.querySelector('.app-view-controls'),false);
+    setHidden(appRoot.querySelector('.app-support-panel'),false);
     if (!skipDraftCapture) {
       captureDecideDraft();
       captureTransformDrafts();

@@ -2,17 +2,17 @@ import {createPlan102,applyPlan102,projectPlan102} from '../interaction/plan102-
 import {stackFractions} from './review-fractions.js';
 export function mountPlan102(root,identity,onNext=()=>{}, options={}){
  const content=document.createElement('div');const post=document.createElement('div');const status=document.createElement('p');status.setAttribute('role','status');status.tabIndex=-1;root.replaceChildren(content,post);
- let state=createPlan102(identity); const scene=projectPlan102(state), s=scene.source, d=scene.denominator;
+ let state=options.initialState ?? createPlan102(identity); const scene=projectPlan102(state), s=scene.source, d=scene.denominator;
  const source=s.kind==='whole'?`${s.whole}`:`${s.whole} and ${s.remainder}/${d}`;
  const {total,groups:pieceGroups}=scene;
  function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;return b;}
- function send(intent){state=applyPlan102(state,intent);render();stackFractions(root); if(intent.type==='check') root.querySelector('[role=status]')?.focus(); else if(intent.type==='help') root.querySelector('[data-help]')?.focus(); else if(intent.type==='linear') root.querySelector('[data-view]')?.focus();}
+ function send(intent){state=options.applyIntent ? options.applyIntent(intent) : applyPlan102(state,intent);render();stackFractions(root); if(intent.type==='check') root.querySelector('[role=status]')?.focus(); else if(intent.type==='help') root.querySelector('[data-help]')?.focus(); else if(intent.type==='linear') root.querySelector('[data-view]')?.focus();}
  function render(){
   content.replaceChildren();post.replaceChildren();const h=document.createElement('h1');h.textContent=`Write a fraction in ${scene.unit} that names the same amount.`;content.append(h);
   const prompt=document.createElement('p');prompt.className='p102-source';prompt.setAttribute('aria-label',source);if(s.kind==='whole') prompt.textContent=source;else {const whole=document.createElement('span');whole.textContent=s.whole;const stack=document.createElement('span');stack.className='p102-source-stack';stack.setAttribute('aria-hidden','true');const num=document.createElement('span');num.textContent=s.remainder;const den=document.createElement('span');den.textContent=d;stack.append(num,den);prompt.append(whole,stack);}content.append(prompt);
   if(state.result?.status!=='correct'){const form=document.createElement('form');form.onsubmit=e=>{e.preventDefault();send({type:'check'});};
   const fraction=document.createElement('label');fraction.className='p102-fraction'; const label=document.createElement('span');label.className='sr-only';label.textContent=`Numerator of a fraction in ${scene.unit}`;
-  const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;input.disabled=state.result?.status==='correct';input.oninput=()=>{state=applyPlan102(state,{type:'edit',value:input.value});root.querySelector('[role=status]').textContent='';};
+  const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;input.disabled=state.result?.status==='correct';input.oninput=()=>{const intent={type:'edit',value:input.value};state=options.applyIntent?options.applyIntent(intent):applyPlan102(state,intent);root.querySelector('[role=status]').textContent='';};
   const denominator=document.createElement('span');denominator.className='p102-denominator';denominator.setAttribute('aria-hidden','true');denominator.textContent=d;fraction.append(label,input,denominator);form.append(fraction);
   const check=document.createElement('button');check.textContent='Check';check.disabled=state.result?.status==='correct';form.append(check);content.append(form);
   content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.dataset.help='';content.append(help);
@@ -32,7 +32,7 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
     el('circle',{cx:15+total*100/d,cy:32,r:5,fill:'#b05116'});wrap.append(svg);section.append(wrap);
    }else{const visual=document.createElement('div');visual.className='p102-groups';visual.setAttribute('role','img');visual.setAttribute('aria-label',`${groups.join(' plus ')}. Each whole is divided into ${d} equal pieces.`);
     for(let g=0;g<pieceGroups.length;g++){const bar=document.createElement('div');bar.className='p102-bar';for(let i=0;i<d;i++){const cell=document.createElement('span');if(i<pieceGroups[g])cell.className='filled';bar.append(cell);}visual.append(bar);}section.append(visual);}}
-   post.append(section);post.append(button('Next problem',onNext));
+   post.append(section);post.append(button(options.nextLabel ?? 'Next problem',onNext));
   }
  }
  render();stackFractions(root);return {getState:()=>state};
