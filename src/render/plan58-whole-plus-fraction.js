@@ -1,4 +1,5 @@
 import { createMixedNumeral, createSymbolicFraction } from './symbolic.js';
+import { bindNumericEnterCheck } from './numeric-enter-check.js';
 
 const element = (tag, className, text) => {
   const node = document.createElement(tag);
@@ -59,6 +60,7 @@ export function createPlan58Renderer({ container, view, dispatch, progression, h
     help.addEventListener('click', () => { if (valid(help) && flushComposition()) toggleHelp(); });
     const check = element('button', 'control-btn', 'Check'); check.type = 'button';
     check.addEventListener('click', () => { if (valid(check) && flushComposition()) dispatch(intent('check-whole-plus-fraction', { revision: model.draftRevision })); });
+    for (const input of Object.values(inputs)) bindNumericEnterCheck(input, check, {valid, composing:()=>composing.size>0});
     actions.append(help, check);
     const helpRegion = element('div', 'plan58-help');
     const result = element('div', 'plan58-result');

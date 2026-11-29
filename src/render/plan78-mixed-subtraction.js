@@ -1,4 +1,5 @@
 import { createMixedNumeral } from './symbolic.js';
+import { bindNumericEnterCheck } from './numeric-enter-check.js';
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const numeral=o=>createMixedNumeral({whole:o.whole,remainder:{numerator:o.numerator,denominator:o.denominator},hasWhole:true,hasRemainder:true,name:o.name});
 const count=(n,one,many)=>`${n} ${n===1?one:many}`;
@@ -26,6 +27,7 @@ export function createPlan78Renderer({container,view,dispatch,progression,helpOp
     }
     const actions=el('div','plan58-actions'),help=el('button','app-secondary-button','Help'),check=el('button','control-btn','Check');help.type=check.type='button';
     help.addEventListener('click',()=>{if(valid(help)&&flushComposition())toggleHelp();});check.addEventListener('click',()=>{if(valid(check)&&flushComposition())dispatch(intent('check-mixed-subtraction',{revision:model.draftRevision}));});actions.append(help,check);
+    for(const input of Object.values(inputs)) bindNumericEnterCheck(input,check,{valid,composing:()=>composing.size>0});
     root.append(el('h2','plan78-prompt','Subtract these amounts.'),operands,feedback,controls,actions,el('div','plan78-help'),el('div','plan78-result'));container.append(root);update(scene);
   }
   function update(scene){

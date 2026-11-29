@@ -1,5 +1,6 @@
 import { createPlan100Episode, updatePlan100Episode, plan100Explanation, plan100GroupingProjection } from '../interaction/plan100-products.js';
 import { stackFractions } from './review-fractions.js';
+import { bindNumericEnterCheck } from './numeric-enter-check.js';
 const el=(tag,text,attrs={})=>{const e=document.createElement(tag); if(text!==null)e.textContent=text; for(const [k,v] of Object.entries(attrs)) e.setAttribute(k,v); return e;};
 // A scattered set avoids suggesting a particular grouping or selected subset.
 const counterPositions=[[60,45],[155,90],[255,60],[100,135],[230,140],[189,46],[83,72],[28,27],[166,62],[228,74],[127,146],[286,133],[286,65],[284,91],[37,139],[262,105],[172,140],[79,160],[64,114],[217,113],[243,27],[182,91],[137,72],[133,114],[90,25],[108,62],[287,24],[25,101],[166,113],[256,133]];
@@ -57,10 +58,13 @@ export function mountPlan100(root,{kind,record,onNext=()=>{},initialState,applyI
    const next=el('button',nextLabel,{type:'button','data-focus':'next'});next.addEventListener('click',onNext); result.append(next);root.append(result);return;
   }
   const inputs=kind==='set'?[['count','How many counters?','How many counters?']]:[['whole','Wholes','Whole number'],['numerator','Top','Top (numerator)'],['denominator','Bottom','Bottom (denominator)']];
-  const fieldset=el('div',null,{class:kind==='product'?'p100-structured':'fields'});for(const [name,labelText,accessibleName] of inputs){const label=el('label',labelText,{class:`p100-${name}`});const input=el('input',null,{type:'text',inputmode:'numeric',autocomplete:'off','aria-label':accessibleName});input.value=state.fields[name];input.addEventListener('input',()=>{const action={type:'edit',name,value:input.value};state=applyIntent?applyIntent(action):updatePlan100Episode(state,action); const f=root.querySelector('[role=status]');if(f)f.textContent='';});label.append(input);fieldset.append(label);} root.append(fieldset);
+  const composing=new Set(), answerInputs=[];
+  const fieldset=el('div',null,{class:kind==='product'?'p100-structured':'fields'});for(const [name,labelText,accessibleName] of inputs){const label=el('label',labelText,{class:`p100-${name}`});const input=el('input',null,{type:'text',inputmode:'numeric',autocomplete:'off','aria-label':accessibleName});input.value=state.fields[name];input.addEventListener('compositionstart',()=>composing.add(input));input.addEventListener('compositionend',()=>composing.delete(input));input.addEventListener('input',()=>{const action={type:'edit',name,value:input.value};state=applyIntent?applyIntent(action):updatePlan100Episode(state,action); const f=root.querySelector('[role=status]');if(f)f.textContent='';});label.append(input);fieldset.append(label);answerInputs.push(input);} root.append(fieldset);
   const help=el('button',state.help?'Hide help':'Help',{type:'button','aria-expanded':String(state.help),'data-focus':'help'});help.addEventListener('click',()=>dispatch({type:'help'}));root.append(help);
   if(state.help)root.append(el('p',kind==='set'?`You can draw the counters or use small objects to share them equally.`:`Start with ${r.a} ${r.a===1?'piece':'pieces'} of size 1/${r.b} meter in one length. Add the same amount for each additional length.`));
   const check=el('button','Check',{type:'button','data-focus':'check'});check.addEventListener('click',()=>dispatch({type:'check'}));root.append(check);
+  const valid=node=>root.isConnected&&node.isConnected&&root.contains(node)&&state.status!=='accepted';
+  for(const input of answerInputs)bindNumericEnterCheck(input,check,{valid,composing:()=>composing.size>0});
   const messages={'choose-form':'Choose an answer form.',empty:'Enter an answer first.',invalid:kind==='set'?'Enter a whole number of counters.':'Check the numbers in your answer.',mixed:'Use a positive whole number and a proper fraction for a mixed number.',bound:'Use numbers no greater than 9999.',incorrect:'Check your answer and try again.'}; root.append(el('p',messages[state.feedback]||'',{role:'status'}));
  }
  draw(); stackFractions(root); return {getState:()=>state};

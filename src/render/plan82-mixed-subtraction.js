@@ -1,4 +1,5 @@
 import { createMixedNumeral } from './symbolic.js';
+import { bindNumericEnterCheck } from './numeric-enter-check.js';
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const numeral=o=>createMixedNumeral({whole:o.whole,remainder:{numerator:o.numerator,denominator:o.denominator},hasWhole:true,hasRemainder:true,name:o.name});
 const count=(n,one,many)=>`${n} ${n===1?one:many}`;
@@ -26,6 +27,7 @@ export function createPlan82Renderer({container,view,dispatch,progression,helpOp
     }
     const helpActions=el('div','plan58-actions plan82-help-actions'),actions=el('div','plan58-actions plan82-final-actions'),help=el('button','app-secondary-button','Rename one whole'),check=el('button','control-btn','Check');help.type=check.type='button';
     help.addEventListener('click',()=>{if(valid(help)&&flushComposition())toggleHelp();});check.addEventListener('click',()=>{if(valid(check)&&flushComposition())dispatch(intent('check-mixed-subtraction',{revision:model.draftRevision}));});helpActions.append(help);actions.append(check);
+    for(const input of Object.values(inputs)) bindNumericEnterCheck(input,check,{valid,composing:()=>composing.size>0||helpComposing});
     root.append(el('h2','plan82-prompt','Subtract these amounts.'),operands,helpActions,el('div','plan82-help'),feedback,controls,actions,el('div','plan82-result'));container.append(root);update(scene);
   }
   function update(scene){
@@ -54,7 +56,8 @@ export function createPlan82Renderer({container,view,dispatch,progression,helpOp
         if(model.help.evaluation.status==='incorrect') guidance.textContent='Count all the eighths and try again.';
         if(model.help.evaluation.status==='input') guidance.textContent=model.help.evaluation.field.status==='missing'?'Enter the total eighths.':'Use whole-number digits from 0 to 15.';
         helpInput=input;input.addEventListener('compositionstart',()=>{helpComposing=true;});input.addEventListener('compositionend',()=>{if(helpComposing){helpComposing=false;dispatch(intent('edit-rename',{raw:input.value}));}});input.addEventListener('input',e=>{if(!helpComposing&&!e.isComposing)dispatch(intent('edit-rename',{raw:input.value}));});
-        const checkHelp=el('button','control-btn','Check renaming');checkHelp.type='button';checkHelp.addEventListener('click',()=>{if(flushComposition())dispatch(intent('check-rename',{revision:model.help.draftRevision}));});
+        const checkHelp=el('button','control-btn','Check renaming');checkHelp.type='button';checkHelp.addEventListener('click',()=>{if(valid(checkHelp)&&flushComposition())dispatch(intent('check-rename',{revision:model.help.draftRevision}));});
+        bindNumericEnterCheck(input,checkHelp,{valid,composing:()=>helpComposing||composing.size>0});
         helpRegion.append(label,guidance,checkHelp);if(restoreHelp){input.focus();input.setSelectionRange(caret,caretEnd);}
       }
     }

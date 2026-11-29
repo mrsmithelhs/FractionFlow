@@ -1,4 +1,5 @@
 import { createMixedNumeral } from './symbolic.js';
+import { bindNumericEnterCheck } from './numeric-enter-check.js';
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 function numeral(form) { return createMixedNumeral({whole:form.whole,remainder:{numerator:form.numerator,denominator:form.denominator},hasWhole:true,hasRemainder:true,name:form.name}); }
 function barsFor(rows) { const bars=el('div','plan74-bars'); bars.setAttribute('aria-hidden','true'); for(const row of rows){const bar=el('div','plan58-bar plan74-bar');for(const filled of row)bar.append(el('span',`plan58-part${filled?' is-shaded':''}`));bars.append(bar);}return bars; }
@@ -26,6 +27,7 @@ export function createPlan74Renderer({container,view,dispatch,progression,helpOp
     const feedback=el('p','plan74-feedback');feedback.id=`plan74-guidance-${view}`;feedback.tabIndex=-1;
     const controls=el('div','plan58-controls');for(const field of ['whole','pieces']){const label=el('label','plan58-label'),caption=el('span'),input=el('input');input.type='text';input.inputMode='numeric';input.autocomplete='off';input.dataset.field=field;input.setAttribute('aria-describedby',feedback.id);input.addEventListener('compositionstart',()=>composing.add(field));input.addEventListener('compositionend',()=>{if(composing.delete(field))commit(input,field);});input.addEventListener('input',e=>{if(!composing.has(field)&&!e.isComposing)commit(input,field);});label.append(caption); if(field==='pieces'){const row=el('span','plan74-piece-entry');denominatorSuffix=el('span','plan74-denominator');denominatorSuffix.setAttribute('aria-hidden','true');row.append(input,denominatorSuffix);label.append(row);}else label.append(input);controls.append(label);inputs[field]=input;captions[field]=caption;}
     const draft=el('div','plan74-draft');const actions=el('div','plan58-actions');const help=el('button','app-secondary-button','Help');help.type='button';help.addEventListener('click',()=>{if(valid(help)&&flushComposition())toggleHelp();});const check=el('button','control-btn','Check');check.type='button';check.addEventListener('click',()=>{if(valid(check)&&flushComposition())dispatch(intent('check-mixed-addition',{revision:model.draftRevision}));});actions.append(help,check);
+    for(const input of Object.values(inputs)) bindNumericEnterCheck(input,check,{valid,composing:()=>composing.size>0});
     root.append(prompt,operands,feedback,controls,draft,actions,el('div','plan74-help'),el('div','plan74-result'));container.append(root);update(scene);
   }
   function update(scene){model=scene.meaning.addition;const live=model.status==='active',unit=model.unit, pieceUnit=model.pieceUnit;
