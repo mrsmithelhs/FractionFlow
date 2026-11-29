@@ -6,4 +6,8 @@ On the revised `2 ÷ 2/3` problem, Check rejected 6, Help retained the draft, an
 
 [Thirds diagram](measure-r2-pin-4-360-200.png) · [Fifths diagram](measure-r2-pin-6-360-200.png) · [Fourths diagram](measure-r2-pin-8-360-200.png)
 
-Orchestration reran 21 focused tests, including both Plan 108 revisions and neighboring Plan 107 and 109 staged paths. The pinned production build succeeded and opened ordinary entry when given the revised DEV query. Physical touch, actual IME and assistive-technology speech remain unverified. The original sharing acceptance stands. This measuring revision awaits separate rendered acceptance, default exposure and release.
+Orchestration reran 21 focused tests, including both Plan 108 revisions and neighboring Plan 107 and 109 staged paths. The pinned production build succeeded and opened ordinary entry when given the revised DEV query. Physical touch, actual IME and assistive-technology speech remain unverified.
+
+## Owner disposition
+
+On November 29, 2026, in FF Owner Review at `95fd359`, the owner said, “The non-unit examples and grouping explanation work well. I accept the revised counting-lengths activity, it is ready for more scaling up of individual problems.” The original sharing acceptance stands. Expansion needs verified candidate fit and replay. Default exposure and release remain separate.
