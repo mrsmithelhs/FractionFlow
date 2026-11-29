@@ -25,7 +25,7 @@ summary: >-
 
 ## Goal and authority
 
-Investigate one short task that starts from a marked point above one on a number line and asks the learner to write its amount. The [owner queue](../../reports/orchestration/plans-93-99-owner-review-queue.md#queued-investigation--construct-a-number-from-a-line-above-one) records the request. Read [AGENTS.md](../../AGENTS.md), the [decision log](../decision-log.md), the [packet board](README.md), and the frozen Plan 53 placement, Plan 58 construction, Plan 84 recognition and Plan 102 grouped-bars evidence. Plan 53 starts with notation and asks for location. Plan 84 reveals the line after a recognition response. Plan 58 constructs an amount with divided wholes. The proposed learner decision starts from a location and constructs notation.
+Investigate one short task that starts from a marked point above one on a number line and asks the learner to write its amount. The [owner queue](../../reports/orchestration/plans-93-99-owner-review-queue.md#plan-105--construct-a-number-from-a-line-above-one) records the request and decision. Read [AGENTS.md](../../AGENTS.md), the [decision log](../decision-log.md), the [packet board](README.md), and the frozen Plan 53 placement, Plan 58 construction, Plan 84 recognition and Plan 102 grouped-bars evidence. Plan 53 starts with notation and asks for location. Plan 84 reveals the line after a recognition response. Plan 58 constructs an amount with divided wholes. The proposed learner decision starts from a location and constructs notation.
 
 ## Requirement 0 — Pin the comparison and scope
 
