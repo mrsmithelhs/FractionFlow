@@ -84,7 +84,11 @@ On November 29 in FF Owner Review, the owner said, “The Plan 103 cue and expla
 
 As of November 29, the owner has accepted all rendered activities in Plans 100–103. Plan 102 uses the grouped-bars explanation for further integration planning. Catalog admission, ordinary practice integration, and production release each require their own decision. The line-to-notation investigation remains queued separately.
 
-The shared catalog and ordinary practice work is drafted as [Plan 104](../../docs/development/plan-104-shared-catalog-and-practice-integration.md), with default exposure and production release gated.
+### Plan 104 integrated local review
+
+[Open the ordinary app in review mode](http://127.0.0.1:5199/FractionFlow/?review-plan104=1). Choose **Choose what to practice**, then look under **More fraction practice**. The source pin is `8b1d5d5d438e13797a28204329188ef2d10afda6`. There are 30 versioned records in each of six practice choices, including 30 distinct values used in both conversion directions. Add `&sample=4` for a 30-counter set in two groups, `&sample=29` for three groups, or `&sample=15` for the hundredths worked examples in decimal conversion. The query starts the chosen bank at that item and preserves ordinary Next and exhaustion.
+
+The separate Sol-medium review identified fixes for definition registration, restart and return, and replay validation. Orchestration verified all 180 exact responses and solved-state replay, representative first and final journeys at four display settings, and the high-count and hundredths witnesses. The final build, 861 tests and 11 protected progression routes passed. A local run of the built production app verified review-query and hash exclusion. The review activity also added zero observations with expanded history enabled in a disposable browser. The next owner decision is local integrated acceptance and which default surfaces to authorize. Production release remains a separate gate. [Plan 104 disposition and playable sampling](../development/plan-104-shared-catalog-and-practice-integration/disposition.md) · [Plan 104 progress](../development/plan-104-shared-catalog-and-practice-integration/progress.md)
 
 ## Design review and decision record
 

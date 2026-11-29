@@ -110,7 +110,7 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-101` | Finite Decimal Conversion | complete | Implement one translation and one Check in both directions between direct tenths or hundredths and finite decimals. |
 | `plan-102` | Construct Improper Fractions | complete | Add a learner-constructed numerator variation to mixed-to-improper practice, including multiple wholes and exact-whole amounts. |
 | `plan-103` | Fraction Benchmark Prediction | complete | Implement a standalone symbolic prediction of whether a fraction sum is less than, equal to, or greater than one, with optional text Help. |
-| `plan-104` | Shared Catalog and Practice Integration | in-progress | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
+| `plan-104` | Shared Catalog and Practice Integration | delivered | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
 | `plan-105` | Construct Fraction Notation from a Number Line | delivered | Investigate a task where learners use a marked point above one to construct improper-fraction or mixed-number notation. |
 <!-- plan-index:end -->
 

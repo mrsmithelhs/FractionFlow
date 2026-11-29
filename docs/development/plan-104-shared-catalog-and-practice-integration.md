@@ -1,7 +1,7 @@
 ---
 id: plan-104
 title: Shared Catalog and Practice Integration
-status: in-progress
+status: delivered
 depends_on: [plan-100, plan-101, plan-102, plan-103]
 gate: "Approve Requirement 0 before source work. Owner separately approves any default exposure and production release."
 summary: >-
