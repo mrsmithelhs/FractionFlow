@@ -1,7 +1,7 @@
 ---
 id: plan-105
 title: Construct Fraction Notation from a Number Line
-status: in-progress
+status: delivered
 depends_on: [plan-53, plan-58, plan-84]
 gate: "Report-only investigation. Owner reviews the recommended learner decision and first slice before implementation."
 summary: >-
