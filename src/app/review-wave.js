@@ -7,6 +7,8 @@ import { PLAN102_RECORDS, identityPlan102 } from '../content/plan102-construct-i
 import { mountPlan102 } from '../render/plan102-construct-improper.js';
 import { PLAN103_RECORDS } from '../content/plan103-benchmark.js';
 import { mountPlan103 } from '../render/plan103-benchmark.js';
+import { PLAN106_RECORDS,identityPlan106 } from '../content/plan106-line-notation-task.js';
+import { mountPlan106 } from '../render/plan106-line-notation.js';
 
 export function mountReviewWave(root, route) {
   const entries = {
@@ -18,6 +20,7 @@ export function mountReviewWave(root, route) {
     '102-group': PLAN102_RECORDS,
     '102-line': PLAN102_RECORDS,
     '103-benchmark': PLAN103_RECORDS,
+    '106-line': PLAN106_RECORDS,
   };
   const records = entries[route];
   if (!records) throw new TypeError('Unknown review route');
@@ -34,6 +37,7 @@ export function mountReviewWave(root, route) {
     if (route.startsWith('100-')) mountPlan100(episode, {kind:route==='100-set'?'set':'product', record, onNext:next});
     else if (route.startsWith('101-')) mountPlan101(episode, {itemId:record.itemId, revision:record.revision}, next);
     else if (route.startsWith('102-')) mountPlan102(episode, identityPlan102(record), next, {visual:route==='102-line'?'line':'group'});
+    else if (route==='106-line') mountPlan106(episode,identityPlan106(record),next);
     else mountPlan103(episode, {id:record.id,schemaVersion:record.schemaVersion}, next);
     episode.querySelector('h1')?.setAttribute('tabindex','-1');
   }

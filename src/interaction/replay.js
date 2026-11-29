@@ -2,6 +2,7 @@ import { resolvePlan82Context, validatePlan82Context } from '../content/plan82-m
 import { resolvePlan84Context, validatePlan84Context } from '../content/plan84-mixed-improper-task.js';
 import { resolvePlan100 } from '../content/plan100-products.js';
 import {createPlan104,applyPlan104} from './plan104-registry.js';
+import {createPlan106,applyPlan106} from './plan106-line-notation-episode.js';
 import { createPlan100Episode, updatePlan100Episode } from './plan100-products.js';
 import { createPlan101, applyPlan101 } from './plan101-decimal-episode.js';
 import { createPlan102, applyPlan102 } from './plan102-construct-improper.js';
@@ -504,6 +505,11 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if (typeof state?.identity?.id==='string' && state.identity.id.startsWith('line-v1-') && Array.isArray(state.intents)) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v28',identity:state.identity,learnerIntents:state.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 106 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
   if (state?.plan104 === true) {
     const envelope={schemaVersion:'fractionflow.episode-replay/v27',identity:state.identity,learnerIntents:state.episode.intents};
     if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 104 state does not match its intents');
@@ -635,6 +641,11 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v28') {
+    assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v28');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 106 intents');
+    return envelope.learnerIntents.reduce(applyPlan106,createPlan106(envelope.identity));
+  }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v27') {
     assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v27');
     if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 104 intents');
