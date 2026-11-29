@@ -1358,7 +1358,7 @@ export function createFractionFlowApp({
   function registeredItemEpisode(practiceType, index) {
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
-    if (practiceType.family && practiceType.id.startsWith('plan104-')) return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};
+    if (practiceType.family && practiceType.id.startsWith('plan104-')) {const definition=getEpisodeDefinition(item.episodeDefinitionId,item.episodeDefinitionRevision);if(definition.adapter!=='plan104'||definition.family!==practiceType.family)throw new TypeError('Invalid Plan 104 definition');return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};}
     const definition = getEpisodeDefinition(item.episodeDefinitionId, item.episodeDefinitionRevision);
     const instance = canonicalInstance(item, REGISTERED_CONDITIONS, practiceType);
     const nextState = createInitialState(instance, practiceType, selectedCondition, selectedSupportLevel, definition, item);
@@ -2161,11 +2161,14 @@ export function createFractionFlowApp({
     if (!mounted || !state) return;
     if (state.plan104) {
       setHidden(appRoot.querySelector('.app-view-controls'),true);
-      setHidden(appRoot.querySelector('.app-support-panel'),true);
+      setHidden(appRoot.querySelector('.app-support-panel'),false);
+      setHidden(helpButton,true); setHidden(replayButton,true);
       setHidden(visualHost,false); setHidden(linearHost,true);
       visualHost.classList.add('review-wave');
       const family=selectedPracticeType.family, generation=currentEpisodeGeneration;
-      const applyIntent=intent=>{if(generation!==currentEpisodeGeneration) throw new Error('stale episode'); state=applyPlan104(state,intent); return state.episode;};
+      const syncNavigation=()=>{const final=completePlan104(state)&&activePracticeItemIndex===selectedPracticeType.items.length-1;setHidden(returnButton,final);navigationNotice.textContent=final?STRINGS.app.problemsExhausted:'';setHidden(navigationNotice,!final);};
+      syncNavigation();
+      const applyIntent=intent=>{if(generation!==currentEpisodeGeneration) throw new Error('stale episode'); state=applyPlan104(state,intent); syncNavigation(); return state.episode;};
       const onNext=()=>{if(generation!==currentEpisodeGeneration)return; computeProgressionDescriptor().onAction?.();};
       const nextLabel=activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton;
       const options={initialState:state.episode,applyIntent,nextLabel};
@@ -2176,6 +2179,7 @@ export function createFractionFlowApp({
       return;
     }
     visualHost.classList.remove('review-wave');
+    setHidden(returnButton,false);setHidden(helpButton,false);setHidden(replayButton,false);
     setHidden(appRoot.querySelector('.app-view-controls'),false);
     setHidden(appRoot.querySelector('.app-support-panel'),false);
     if (!skipDraftCapture) {

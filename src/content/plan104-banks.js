@@ -29,7 +29,7 @@ for (const size of [1,2,3,4,5,6,10,15]) {
 }
 for (const candidate of sets) if (setRows.length<30 && !setRows.includes(candidate)) setRows.push(candidate);
 const setWitnesses=[[3,5,15],[3,5,5],[2,3,18],[1,2,30]];
-const curatedSets=select([...setWitnesses,...setRows],r=>r.join(':'),30);
+const curatedSets=select([...setWitnesses,...setRows,...sets],([a,b,total])=>`${key(a,b)}:${total}`,30);
 
 export const PLAN104_PRODUCTS = freeze(uniqueProducts.map(([a,b,quantity],i)=>({itemId:`p104-product-${i+1}`,itemRevision:'2',a,b,quantity,context:'length'})));
 export const PLAN104_SETS = freeze(curatedSets.map(([a,b,quantity],i)=>({itemId:`p104-set-${i+1}`,itemRevision:'2',a,b,quantity,context:'counters'})));

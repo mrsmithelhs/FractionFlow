@@ -8,10 +8,13 @@ import {auditPlan103,relationPlan103} from '../src/math/plan103-benchmark.js';
 import {plan101Example} from '../src/math/plan101-example.js';
 import {gradePlan101} from '../src/math/plan101-decimal.js';
 import {gradePlan102} from '../src/math/plan102-construct-improper.js';
+import {getEpisodeDefinition} from '../src/interaction/episode-definition.js';
 
 describe('Plan 104 admitted review banks',()=>{
  it('validates all memberships and replay versions without cross-admission',()=>{
   for(const type of PLAN104_TYPES) {
+   expect(getEpisodeDefinition(type.id,'2')).toMatchObject({id:type.id,revision:'2',family:type.family,adapter:'plan104'});
+   expect(()=>getEpisodeDefinition(type.id,'unknown')).toThrow();
    expect(type.items).toHaveLength(30);
    for(const item of type.items) {
     const identity=plan104Identity(type,item),state=createPlan104(identity);
@@ -28,24 +31,40 @@ describe('Plan 104 admitted review banks',()=>{
    if(type.family==='product'||type.family==='set') for(const version of ['v25','v26']) expect(()=>replayEpisode({...historical,schemaVersion:`fractionflow.episode-replay/${version}`})).toThrow();
   }
  });
+ it('rejects forged controls outside the mounted v27 surface',()=>{
+  const fresh=family=>{const type=PLAN104_TYPES.find(t=>t.family===family);return createPlan104(plan104Identity(type,type.items[0]));};
+  expect(()=>applyPlan104(fresh('set'),{type:'edit',name:'whole',value:'1'})).toThrow();
+  expect(()=>applyPlan104(fresh('product'),{type:'form',form:'whole'})).toThrow();
+  for(const family of ['decimal-forward','decimal-reverse','benchmark','improper']) expect(()=>applyPlan104(fresh(family),{type:'linear'})).toThrow();
+  for(const [family,intent] of [['set',{type:'edit',name:'whole',value:'1'}],['decimal-forward',{type:'linear'}],['benchmark',{type:'linear'}],['improper',{type:'linear'}]]) {const state=fresh(family),envelope=createReplayEnvelope(state);expect(()=>replayEpisode({...envelope,learnerIntents:[intent]})).toThrow();}
+  expect(()=>applyPlan104(fresh('set'),{type:'view',view:'visual'})).toThrow();
+  let improper=fresh('improper');improper=applyPlan104(improper,{type:'edit',value:'10'});improper=applyPlan104(improper,{type:'check'});expect(improper.status).toBe('resolved');expect(()=>applyPlan104(improper,{type:'help'})).toThrow();expect(applyPlan104(improper,{type:'linear'}).episode.linear).toBe(true);
+ });
  it('audits bounds, decision variety, and support examples',()=>{
   for(const r of PLAN104_PRODUCTS) validatePlan100Record('product',r);
   for(const r of PLAN104_SETS) validatePlan100Record('set',r);
-  for(const r of PLAN104_IMPROPER) {validatePlan102Record(r); const n=r.source.whole*r.denominator+(r.source.remainder??0);expect(gradePlan102(r,String(n)).status).toBe('correct');}
+  for(const r of PLAN104_IMPROPER) {validatePlan102Record(r); expect(r.source.whole).toBeGreaterThanOrEqual(1);expect(r.source.whole).toBeLessThanOrEqual(2);expect(r.denominator).toBeGreaterThanOrEqual(2);expect(r.denominator).toBeLessThanOrEqual(8);if(r.source.kind==='mixed'){expect(r.source.denominator).toBe(r.denominator);expect(r.source.remainder).toBeGreaterThan(0);expect(r.source.remainder).toBeLessThan(r.denominator);} const n=r.source.whole*r.denominator+(r.source.remainder??0);expect(gradePlan102(r,String(n)).status).toBe('correct');}
   auditPlan103(PLAN104_BENCHMARK);
   const gcd=(a,b)=>b?gcd(b,a%b):a, key=(a,b)=>`${a/gcd(a,b)}/${b/gcd(a,b)}`;
+  expect(new Set(PLAN104_IMPROPER.map(r=>`${r.source.whole}:${r.source.kind==='whole'?'0':key(r.source.remainder,r.denominator)}`)).size).toBe(30);
   expect(new Set(PLAN104_PRODUCTS.map(r=>`${key(r.a,r.b)}:${r.quantity}`)).size).toBe(30);
   const proper=PLAN104_PRODUCTS.filter(r=>r.a*r.quantity<r.b);
   expect(new Set(proper.map(r=>r.quantity)).size).toBeGreaterThan(1);
   expect(PLAN104_PRODUCTS.some(r=>r.a===3&&r.b===5&&r.quantity===8)).toBe(true);
   expect(PLAN104_PRODUCTS.some(r=>r.a===3&&r.b===5&&r.quantity===15)).toBe(true);
   expect(new Set(PLAN104_SETS.map(r=>`${r.a}:${r.b}:${r.quantity}`)).size).toBe(30);
+  expect(new Set(PLAN104_SETS.map(r=>`${key(r.a,r.b)}:${r.quantity}`)).size).toBe(30);
   for(const [a,b,quantity] of [[3,5,15],[3,5,5],[2,3,18],[1,2,30]]) expect(PLAN104_SETS.some(r=>r.a===a&&r.b===b&&r.quantity===quantity)).toBe(true);
   expect(PLAN104_SETS[0]).toMatchObject({a:3,b:5,quantity:15});
   expect(new Set(PLAN104_SETS.map(r=>r.quantity/r.b)).size).toBeGreaterThanOrEqual(5);
   expect(Math.max(...PLAN104_SETS.map(r=>r.quantity))).toBe(30);
   expect(PLAN104_DECIMALS.filter(r=>r.direction==='decimal-to-fraction').some(r=>r.source.decimal.length===3)).toBe(true);
   expect(PLAN104_DECIMALS.filter(r=>r.direction==='decimal-to-fraction').some(r=>r.source.decimal==='0.06')).toBe(true);
+  const forward=PLAN104_DECIMALS.filter(r=>r.direction==='fraction-to-decimal');
+  const reverse=PLAN104_DECIMALS.filter(r=>r.direction==='decimal-to-fraction');
+  expect(new Set(forward.map(r=>key(r.source.numerator,r.source.denominator))).size).toBe(30);
+  expect(forward.map(r=>r.source.numerator/r.source.denominator)).toEqual(reverse.map(r=>Number(r.source.decimal)));
+  expect(forward.every(r=>[10,100].includes(r.source.denominator)&&r.source.numerator>0&&r.source.numerator<r.source.denominator)).toBe(true);
   for(const r of PLAN104_DECIMALS) {const example=plan101Example(r); const source=r.direction==='fraction-to-decimal'?r.source.numerator/r.source.denominator:Number(r.source.decimal); expect(example.count/example.places).not.toBe(source); const draft=r.direction==='fraction-to-decimal'?{decimal:source.toFixed(2)}:{numerator:String(Math.round(source*100)),denominator:'100'};expect(gradePlan101(r,draft).status).toBe('correct');}
   expect(PLAN104_IMPROPER.some(r=>r.denominator===8)).toBe(true);
   expect(PLAN104_IMPROPER.some(r=>r.source.whole===2&&r.source.kind==='mixed')).toBe(true);
