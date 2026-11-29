@@ -1,0 +1,30 @@
+# Fraction-entry separator sizing audit
+
+2026-11-29. Bounded investigation for the owner’s Plan 108 sharing feedback: examine whether the line should be at least 20% wider than the inputs and look across episode types. This is a design recommendation, not an adopted rule or authorization to change production. Source inspected at checkout HEAD `d80b618fa672f32a2737763eca5a2e02ac2a4830`; the separate loopback servers below may serve different snapshots, so the measurements are observations of those live previews, not proof of their exact Git identity. No learner data or existing profiles were used.
+
+## Rendered measurements
+
+Disposable headless Chrome, no proxy, fresh context for each case; 1280 and 360 CSS-pixel viewport width and 360 with `html` root font size forced to 200%. Values are bounding-box widths in CSS pixels; the separator is the border of the listed label or fixed denominator, and the input width is its outer box. No document-level horizontal overflow was observed in these samples. This does not test physical devices, screen readers, actual browser zoom, or every state.
+
+| Preview (loopback) | 1280, normal | 360, normal | 360, 200% root text | Note |
+| --- | --- | --- | --- | --- |
+| Plan 108 share, port 5209 | line 96, input 96 | 96 / 96 | 192 / 192 | Divider is on first label; fraction container 108 / 216 includes spacing. |
+| Plan 107, port 5208 | 128 / 128 | 128 / 128 | 256 / 256 | First label’s lower border; at 200%, document width 359 of 360. |
+| Plan 100 product review wave, port 5206 | 112 / 112 | 112 / 112 | 107.5 / 107.5 | Two-column mixed-number grid shrinks at 200%; whole field is adjacent. |
+| Plan 102 grouped study, port 5206 | 80 / 80 | 80 / 80 | 160 / 160 | Fixed denominator, line on denominator. |
+| Plan 106 line study, port 5206 | 80 / 80 | 80 / 80 | 160 / 160 | Fixed denominator, line on denominator. |
+
+These are all 100% of the input width, not 120%. Width equality by itself does not prove that the notation is confusing. The owner’s request supplies a reasonable visual improvement to try. Plan 107’s already tight 200% layout and Plan 100’s adjacent whole field show why simply increasing each current line or container by 20% is unsafe. The measured Plan 100 and Plan 102/106 are review-wave surfaces and may differ from ordinary mounted context.
+
+## Scope and ownership
+
+- **Editable numerator and denominator:** Plan 108’s `src/render/plan108-division.js` owns scene-local CSS; labels contain text and inputs, and the first label carries the border. Plan 107, Plan 101 reverse, and Plan 109 reverse use `.p101-fraction-entry` in `src/app/styles.css`; Plan 100 product uses the separate `.p100-structured` grid and `.p100-numerator` border. Labels and field semantics must remain intact, and Plan 100’s whole field must stay visibly distinct.
+- **Editable numerator with fixed denominator:** Plans 102 and 106 use `.p102-fraction` and `.p106-fraction`, with a noneditable denominator below its top border. Plan 109 staged renaming uses `.p109-fixed-entry` and `.p109-fixed-denominator`. Preserve the displayed fixed denominator and avoid suggesting it is an editable field. Plan 109’s initial staged reverse screen is a unit choice; the later fraction entry and renaming stages were source-inspected but not measured in this pass.
+- **Different interaction:** `src/render/controls.js` shared fraction response uses two labeled native-number fields separated by a slash; Plan 51 has its own entry. Plans 58, 72, 74, 78 and 82 use mixed-entry controls, some with a fixed denominator as a slash suffix. They do not automatically qualify for a stacked-line change. Consult `reports/orchestration/start-recover-continue/numeric-entry-inventory.md` for input and keyboard distinctions; it is a historical snapshot and subsequent Enter repair has been adopted. Do not convert field types, validation, drafts, native steppers or Enter behavior as a side effect.
+- **Display-only notation:** symbolic fraction display and mathematical fraction-bar models are separate from editable fields. Existing `docs/development/phase-3-follow-up-obligations.md` calls for intrinsic line width tied to numeral content with small padding for symbolic display; do not expand those lines to input-sized widths or confuse them with fraction-bar visual models.
+
+## Proposed bounded repair for decision
+
+Try a shared visual fraction-entry pattern for the actual stacked controls, while leaving behavior and accessible labels with their existing owners. Make the fraction column the available-width-constrained outer box, center the editable input inside it, and draw the separator across that box; target input width at most 5/6 of the outer line (line/input = 1.2) when the available container allows. Apply the same approach to the fixed-denominator variants, keeping the value legible and noneditable. Constrain the outer box to its parent’s available inline size and permit surrounding rows to wrap; when space is insufficient, prefer shrinking the field within an agreed usable minimum or reducing the ratio over clipping, overlaps, or horizontal scrolling. This is a proposed responsive rule, not a verified safe universal CSS clamp: the minimum must be chosen by rendered testing of accepted digit lengths and touch/focus targets, not inferred from a percentage.
+
+Prototype Plan 108 plus one two-field and one fixed-denominator example and the Plan 100 mixed-number layout. Test 1280 and 360, 200% root text and actual zoom/reflow, keyboard/focus, input labels and fixed denominator announcement, long entered values, mobile numeric entry, and visual alignment; check no overlap with the whole field or labels and no new page overflow. Verify ordinary mounted and linear presentations where applicable, then bring a pinned rendered comparison to the owner before expanding to other controls. Review any semantic markup or interaction changes under the applicable behavioral gates. Physical touch and actual assistive technology remain separate checks.
