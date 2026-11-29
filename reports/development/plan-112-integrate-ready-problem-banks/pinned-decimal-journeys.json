@@ -1,0 +1,29 @@
+{
+  "pin": "10742c4",
+  "results": [
+    {
+      "direction": "fraction-to-decimal",
+      "sample": 1,
+      "item": "p109-fd-01",
+      "after": "p109-fd-02"
+    },
+    {
+      "direction": "fraction-to-decimal",
+      "sample": 36,
+      "item": "p109-fd-36",
+      "after": true
+    },
+    {
+      "direction": "decimal-to-fraction",
+      "sample": 1,
+      "item": "p109-df-01",
+      "after": "p109-df-02"
+    },
+    {
+      "direction": "decimal-to-fraction",
+      "sample": 35,
+      "item": "p109-df-35",
+      "after": true
+    }
+  ]
+}

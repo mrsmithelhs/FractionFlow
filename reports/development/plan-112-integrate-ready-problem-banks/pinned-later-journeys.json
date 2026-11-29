@@ -1,0 +1,61 @@
+{
+  "pin": "10742c4",
+  "results": [
+    {
+      "family": "product",
+      "sample": 1,
+      "item": "p104-product-1",
+      "wrong": "Check your answer and try again.",
+      "after": "p104-product-2"
+    },
+    {
+      "family": "product",
+      "sample": 30,
+      "item": "p104-product-30",
+      "wrong": "Check your answer and try again.",
+      "after": true
+    },
+    {
+      "family": "set",
+      "sample": 1,
+      "item": "p104-set-1",
+      "wrong": "Check your answer and try again.",
+      "after": "p104-set-2"
+    },
+    {
+      "family": "set",
+      "sample": 30,
+      "item": "p104-set-29",
+      "wrong": "Check your answer and try again.",
+      "after": true
+    },
+    {
+      "family": "improper",
+      "sample": 1,
+      "item": "p104-improper-1",
+      "wrong": "Not quite. Try again.",
+      "after": "p104-improper-2"
+    },
+    {
+      "family": "improper",
+      "sample": 30,
+      "item": "p104-improper-whole-2",
+      "wrong": "Not quite. Try again.",
+      "after": true
+    },
+    {
+      "family": "benchmark",
+      "sample": 1,
+      "item": "p103-p104-1",
+      "wrong": "Not quite. Try again.",
+      "after": "p103-p104-2"
+    },
+    {
+      "family": "benchmark",
+      "sample": 30,
+      "item": "p103-p104-30",
+      "wrong": "Not quite. Try again.",
+      "after": true
+    }
+  ]
+}

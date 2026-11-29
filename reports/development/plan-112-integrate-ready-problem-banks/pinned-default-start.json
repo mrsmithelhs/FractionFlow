@@ -1,0 +1,21 @@
+{
+  "pin": "10742c4",
+  "results": [
+    {
+      "width": 1280,
+      "height": 800,
+      "chooserNewCount": 0,
+      "entryVisible": false,
+      "episodeVisible": true,
+      "episode": "Read the steps\nBack to start\n\n5\n8\n?\n3\n8\nCompare these fractions.\nNeed help?\nChoose how the first fraction compares with the second\n>\nGreater than\n=\nEqual to\n<\nLess than\nCheck\nTry this problem again"
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "chooserNewCount": 0,
+      "entryVisible": false,
+      "episodeVisible": true,
+      "episode": "Read the steps\nBack to start\n\n3\n8\n?\n5\n8\nCompare these fractions.\nNeed help?\nChoose how the first fraction compares with the second\n>\nGreater than\n=\nEqual to\n<\nLess than\nCheck\nTry this problem again"
+    }
+  ]
+}

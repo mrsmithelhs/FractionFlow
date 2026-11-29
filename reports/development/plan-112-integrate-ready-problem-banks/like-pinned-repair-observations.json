@@ -1,0 +1,70 @@
+{
+  "pin": "10742c4",
+  "method": "pinned app actual CSS; like-addition operate",
+  "output": [
+    {
+      "body": 1265,
+      "viewport": 1280,
+      "inputs": [
+        {
+          "width": 96,
+          "height": 47,
+          "right": 382.5
+        },
+        {
+          "width": 96,
+          "height": 47,
+          "right": 500.546875
+        }
+      ]
+    },
+    {
+      "body": 1078,
+      "viewport": 1093,
+      "inputs": [
+        {
+          "width": 96,
+          "height": 47,
+          "right": 289
+        },
+        {
+          "width": 96,
+          "height": 47,
+          "right": 407.046875
+        }
+      ]
+    },
+    {
+      "body": 345,
+      "viewport": 360,
+      "inputs": [
+        {
+          "width": 96,
+          "height": 47,
+          "right": 159
+        },
+        {
+          "width": 96,
+          "height": 47,
+          "right": 159
+        }
+      ]
+    },
+    {
+      "body": 345,
+      "viewport": 360,
+      "inputs": [
+        {
+          "width": 99,
+          "height": 89,
+          "right": 222
+        },
+        {
+          "width": 99,
+          "height": 89,
+          "right": 222
+        }
+      ]
+    }
+  ]
+}
