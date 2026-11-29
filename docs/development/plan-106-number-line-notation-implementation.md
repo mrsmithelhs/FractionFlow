@@ -1,7 +1,8 @@
 ---
 id: plan-106
 title: Number-Line-to-Notation Implementation
-status: delivered
+status: complete
+resolution: "The owner accepted the isolated line-to-notation activity, including the text alternative and eighths, at b75e594. House-shell integration remains a tracked prerequisite to ordinary admission and release."
 depends_on: [plan-105]
 gate: "Stop at Requirement 0 for orchestration approval before source changes. Rendered acceptance, default exposure and production release remain separate owner decisions."
 summary: Let learners construct an improper fraction from a marked point on a partitioned number line.

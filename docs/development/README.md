@@ -112,9 +112,10 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-103` | Fraction Benchmark Prediction | complete | Implement a standalone symbolic prediction of whether a fraction sum is less than, equal to, or greater than one, with optional text Help. |
 | `plan-104` | Shared Catalog and Practice Integration | delivered | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
 | `plan-105` | Construct Fraction Notation from a Number Line | complete | Investigate a task where learners use a marked point above one to construct improper-fraction or mixed-number notation. |
-| `plan-106` | Number-Line-to-Notation Implementation | delivered | Let learners construct an improper fraction from a marked point on a partitioned number line. |
+| `plan-106` | Number-Line-to-Notation Implementation | complete | Let learners construct an improper fraction from a marked point on a partitioned number line. |
 | `plan-107` | Missing-Fraction Implementation | blocked | Let learners enter a missing fraction in an additive equation and check it. |
 | `plan-108` | Introductory Fraction Division Implementation | blocked | Introduce equal sharing and counting groups separately within one family. |
+| `plan-109` | Decimal Renaming and Mixed Progression | in-progress | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 <!-- plan-index:end -->
 
 ## Report Folders

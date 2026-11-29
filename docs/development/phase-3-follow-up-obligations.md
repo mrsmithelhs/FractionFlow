@@ -216,3 +216,7 @@ to distinguish confirmation from a mathematical explanation or an active task.
 Put any useful explanation above the house confirmation in both views. Check
 the mounted result and progression, and preserve the accessible equation or
 representation. The audit did not verify rendered screens for these follow-ups.
+
+## Line-to-notation ordinary integration
+
+The owner accepted the isolated [Plan 106 activity](plan-106-number-line-notation-implementation.md), including its text alternative and eighths, at review pin `b75e594`. Before ordinary admission, mount the task in the house app shell with normal Check, feedback, navigation, Help and progression. Confirm the accepted decision, relative-position text and fixed denominator survive in the real shell. Recheck narrow and enlarged-text eighths, keyboard flow, screen-reader and physical touch behavior, and exact v28 replay. Catalog membership, chooser and managed admission, history eligibility and production release require separate disposition.
