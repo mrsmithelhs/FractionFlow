@@ -1,0 +1,948 @@
+[
+  {
+    "mode": "measure",
+    "i": 1,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 1,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 2,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 1,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "1 meter contains 4 fourths. Each length uses 1 part, making 4 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 3,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 2,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "2 meters contain 4 halves. Each length uses 1 part, making 4 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 4,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 2,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "2 meters contain 10 fifths. Each length uses 1 part, making 10 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 5,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 3,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "3 meters contain 9 thirds. Each length uses 1 part, making 9 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 6,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 0,
+    "cells": 15,
+    "cellWidths": [
+      19.65625,
+      19.671875,
+      19.65625,
+      19.671875,
+      19.65625,
+      19.671875,
+      19.65625,
+      19.671875,
+      19.65625,
+      19.671875,
+      19.671875,
+      19.671875,
+      19.671875,
+      19.671875,
+      19.671875
+    ],
+    "groups": 4,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 28,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 49.4375,
+          "bottom": 464.75,
+          "left": 28
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 115.609375,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 137.046875,
+          "bottom": 464.75,
+          "left": 115.609375
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 213.9375,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 235.375,
+          "bottom": 464.75,
+          "left": 213.9375
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 301.5625,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 323,
+          "bottom": 464.75,
+          "left": 301.5625
+        }
+      }
+    ],
+    "label": "3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "stripWidth": 297
+  },
+  {
+    "mode": "measure",
+    "i": 7,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 0,
+    "cells": 20,
+    "cellWidths": [
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75
+    ],
+    "groups": 9,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 28,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 49.4375,
+          "bottom": 464.75,
+          "left": 28
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 91.03125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 112.46875,
+          "bottom": 464.75,
+          "left": 91.03125
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 164.78125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 186.21875,
+          "bottom": 464.75,
+          "left": 164.78125
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 238.53125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 259.96875,
+          "bottom": 464.75,
+          "left": 238.53125
+        }
+      },
+      {
+        "text": "4 m",
+        "rect": {
+          "x": 301.5625,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 323,
+          "bottom": 464.75,
+          "left": 301.5625
+        }
+      }
+    ],
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "stripWidth": 297
+  },
+  {
+    "mode": "measure",
+    "i": 8,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 0,
+    "cells": 20,
+    "cellWidths": [
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75,
+      14.75
+    ],
+    "groups": 4,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 28,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 49.4375,
+          "bottom": 464.75,
+          "left": 28
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 91.03125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 112.46875,
+          "bottom": 464.75,
+          "left": 91.03125
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 164.78125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 186.21875,
+          "bottom": 464.75,
+          "left": 164.78125
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 238.53125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 259.96875,
+          "bottom": 464.75,
+          "left": 238.53125
+        }
+      },
+      {
+        "text": "4 m",
+        "rect": {
+          "x": 301.5625,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 323,
+          "bottom": 464.75,
+          "left": 301.5625
+        }
+      }
+    ],
+    "label": "4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "stripWidth": 297
+  },
+  {
+    "mode": "measure",
+    "i": 9,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 0,
+    "cells": 16,
+    "cellWidths": [
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375,
+      18.4375
+    ],
+    "groups": 7,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 28,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 49.4375,
+          "bottom": 464.75,
+          "left": 28
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 164.78125,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 186.21875,
+          "bottom": 464.75,
+          "left": 164.78125
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 301.5625,
+          "y": 447.75,
+          "width": 21.4375,
+          "height": 17,
+          "top": 447.75,
+          "right": 323,
+          "bottom": 464.75,
+          "left": 301.5625
+        }
+      }
+    ],
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "stripWidth": 297
+  },
+  {
+    "mode": "share",
+    "i": 1,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 8,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 2,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 8,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 3,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 4,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 4 people gets 7/4 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 4,
+    "size": 100,
+    "overflow": -15,
+    "modelWidth": 295,
+    "rows": 7,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 7 people gets 1/1 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "measure",
+    "i": 1,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 1,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "1 meter contains 3 thirds. Each length uses 1 part, making 3 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 2,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 1,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "1 meter contains 4 fourths. Each length uses 1 part, making 4 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 3,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 2,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "2 meters contain 4 halves. Each length uses 1 part, making 4 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 4,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 2,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "2 meters contain 10 fifths. Each length uses 1 part, making 10 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 5,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 3,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "3 meters contain 9 thirds. Each length uses 1 part, making 9 lengths."
+  },
+  {
+    "mode": "measure",
+    "i": 6,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 0,
+    "cells": 15,
+    "cellWidths": [
+      16.453125,
+      16.46875,
+      16.453125,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875,
+      16.46875
+    ],
+    "groups": 4,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 52,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 94.875,
+          "bottom": 699.65625,
+          "left": 52
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 112.890625,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 155.765625,
+          "bottom": 699.65625,
+          "left": 112.890625
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 195.21875,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 238.09375,
+          "bottom": 699.65625,
+          "left": 195.21875
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 256.125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 299,
+          "bottom": 699.65625,
+          "left": 256.125
+        }
+      }
+    ],
+    "label": "3 meters contain 15 fifths. Each length uses 3 parts, making 5 lengths. 2 lengths cross meter marks.",
+    "stripWidth": 249
+  },
+  {
+    "mode": "measure",
+    "i": 7,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 0,
+    "cells": 20,
+    "cellWidths": [
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.34375,
+      12.34375,
+      12.34375
+    ],
+    "groups": 9,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 52,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 94.875,
+          "bottom": 699.65625,
+          "left": 52
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 92.3125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 135.1875,
+          "bottom": 699.65625,
+          "left": 92.3125
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 154.0625,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 196.9375,
+          "bottom": 699.65625,
+          "left": 154.0625
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 215.8125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 258.6875,
+          "bottom": 699.65625,
+          "left": 215.8125
+        }
+      },
+      {
+        "text": "4 m",
+        "rect": {
+          "x": 256.125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 299,
+          "bottom": 699.65625,
+          "left": 256.125
+        }
+      }
+    ],
+    "label": "4 meters contain 20 fifths. Each length uses 2 parts, making 10 lengths. 2 lengths cross meter marks.",
+    "stripWidth": 249
+  },
+  {
+    "mode": "measure",
+    "i": 8,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 0,
+    "cells": 20,
+    "cellWidths": [
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.359375,
+      12.34375,
+      12.34375,
+      12.34375,
+      12.34375
+    ],
+    "groups": 4,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 52,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 94.875,
+          "bottom": 699.65625,
+          "left": 52
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 92.3125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 135.1875,
+          "bottom": 699.65625,
+          "left": 92.3125
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 154.0625,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 196.9375,
+          "bottom": 699.65625,
+          "left": 154.0625
+        }
+      },
+      {
+        "text": "3 m",
+        "rect": {
+          "x": 215.8125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 258.6875,
+          "bottom": 699.65625,
+          "left": 215.8125
+        }
+      },
+      {
+        "text": "4 m",
+        "rect": {
+          "x": 256.125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 299,
+          "bottom": 699.65625,
+          "left": 256.125
+        }
+      }
+    ],
+    "label": "4 meters contain 20 fifths. Each length uses 4 parts, making 5 lengths. 3 lengths cross meter marks.",
+    "stripWidth": 249
+  },
+  {
+    "mode": "measure",
+    "i": 9,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 0,
+    "cells": 16,
+    "cellWidths": [
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375,
+      15.4375
+    ],
+    "groups": 7,
+    "marks": [
+      {
+        "text": "0 m",
+        "rect": {
+          "x": 52,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 94.875,
+          "bottom": 699.65625,
+          "left": 52
+        }
+      },
+      {
+        "text": "1 m",
+        "rect": {
+          "x": 154.0625,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 196.9375,
+          "bottom": 699.65625,
+          "left": 154.0625
+        }
+      },
+      {
+        "text": "2 m",
+        "rect": {
+          "x": 256.125,
+          "y": 665.65625,
+          "width": 42.875,
+          "height": 34,
+          "top": 665.65625,
+          "right": 299,
+          "bottom": 699.65625,
+          "left": 256.125
+        }
+      }
+    ],
+    "label": "2 meters contain 16 eighths. Each length uses 2 parts, making 8 lengths.",
+    "stripWidth": 249
+  },
+  {
+    "mode": "share",
+    "i": 1,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 8,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 8 people gets 1/8 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 2,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 8,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 8 people gets 7/8 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 3,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 4,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 4 people gets 7/4 meters. Each whole meter has the same width."
+  },
+  {
+    "mode": "share",
+    "i": 4,
+    "size": 200,
+    "overflow": -15,
+    "modelWidth": 247,
+    "rows": 7,
+    "cells": 0,
+    "cellWidths": [],
+    "groups": 0,
+    "marks": [],
+    "label": "Each of 7 people gets 1/1 meters. Each whole meter has the same width."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "i": 1,
+    "width": 247,
+    "label": "The line starts at 0 and ends at 2. Each whole is split into 8 equal spaces. The point is on the seventh small tick after 1.",
+    "ticks": 17,
+    "spacing": 13.292373657226562,
+    "circle": {
+      "x": 260.7441711425781,
+      "y": 345.1038513183594,
+      "width": 9.604827880859375,
+      "height": 9.60479736328125,
+      "top": 345.1038513183594,
+      "right": 270.3489990234375,
+      "bottom": 354.7086486816406,
+      "left": 260.7441711425781
+    },
+    "overflow": -15,
+    "linear": "Name the point in eighths.\n\nThe line starts at 0 and ends at 2. Each whole is split into 8 equal spaces. The point is on the seventh small tick after 1.\n\nShow picture\nNumerator of a fraction in eighths\n8\nCheck\nHelp"
+  },
+  {
+    "i": 2,
+    "width": 247,
+    "label": "The line starts at 0 and ends at 3. Each whole is split into 8 equal spaces. The point is on the seventh small tick after 1.",
+    "ticks": 25,
+    "spacing": 8.861579895019531,
+    "circle": {
+      "x": 194.28233337402344,
+      "y": 345.1038513183594,
+      "width": 9.604812622070312,
+      "height": 9.60479736328125,
+      "top": 345.1038513183594,
+      "right": 203.88714599609375,
+      "bottom": 354.7086486816406,
+      "left": 194.28233337402344
+    },
+    "overflow": -15,
+    "linear": "Name the point in eighths.\n\nThe line starts at 0 and ends at 3. Each whole is split into 8 equal spaces. The point is on the seventh small tick after 1.\n\nShow picture\nNumerator of a fraction in eighths\n8\nCheck\nHelp"
+  },
+  {
+    "i": 3,
+    "width": 247,
+    "label": "The line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.",
+    "ticks": 21,
+    "spacing": 10.633895874023438,
+    "circle": {
+      "x": 263.40264892578125,
+      "y": 345.1038513183594,
+      "width": 9.60479736328125,
+      "height": 9.60479736328125,
+      "top": 345.1038513183594,
+      "right": 273.0074462890625,
+      "bottom": 354.7086486816406,
+      "left": 263.40264892578125
+    },
+    "overflow": -15,
+    "linear": "Name the point in tenths.\n\nThe line starts at 0 and ends at 2. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.\n\nShow picture\nNumerator of a fraction in tenths\n10\nCheck\nHelp"
+  },
+  {
+    "i": 4,
+    "width": 247,
+    "label": "The line starts at 0 and ends at 3. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.",
+    "ticks": 31,
+    "spacing": 7.089263916015625,
+    "circle": {
+      "x": 196.0546417236328,
+      "y": 345.1038513183594,
+      "width": 9.604812622070312,
+      "height": 9.60479736328125,
+      "top": 345.1038513183594,
+      "right": 205.65945434570312,
+      "bottom": 354.7086486816406,
+      "left": 196.0546417236328
+    },
+    "overflow": -15,
+    "linear": "Name the point in tenths.\n\nThe line starts at 0 and ends at 3. Each whole is split into 10 equal spaces. The point is on the ninth small tick after 1.\n\nShow picture\nNumerator of a fraction in tenths\n10\nCheck\nHelp"
+  }
+]

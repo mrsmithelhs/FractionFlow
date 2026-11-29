@@ -1,0 +1,172 @@
+[
+  {
+    "id": "whole-plus-fraction-construction",
+    "before": "Read the steps\nBack to start\n\nShow \n5\n4\n as wholes and fourths.\n\nWhole units\nRemaining fourths\n\nWhole units: 1\n\nRemaining fourths: 1\n\nHelp\nCheck\nTry this problem again",
+    "after": "Read the steps\nBack to start\n\nShow \n5\n4\n as wholes and fourths.\n\nWhole units\nRemaining fourths\n\nWhole units: 1\n\nRemaining fourths: 1\n\nHelp\nCheck\nTry this problem again",
+    "result": "Read the steps\nBack to start\n\nThat's right.\n\n5\n4\n=\n1\n1\n4\n\nWhole units: 1\n\nRemaining fourths: 1\n\nNext problem\nTry this problem again",
+    "linear": "Show the picture\nBack to start\n\nThat's right.\n\n5\n4\n=\n1\n1\n4\n\nWhole units: 1\n\nRemaining fourths: 1\n\nNext problem\nTry this problem again",
+    "metrics": {
+      "overflow": -15,
+      "inputs": [],
+      "buttons": [
+        {
+          "text": "Read the steps",
+          "rect": {
+            "x": 49,
+            "y": -379,
+            "width": 247,
+            "height": 116,
+            "top": -379,
+            "right": 296,
+            "bottom": -263,
+            "left": 49
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": -231,
+            "width": 247,
+            "height": 116,
+            "top": -231,
+            "right": 296,
+            "bottom": -115,
+            "left": 49
+          }
+        },
+        {
+          "text": "Help",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Check",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 49,
+            "y": 582.328125,
+            "width": 247,
+            "height": 126.375,
+            "top": 582.328125,
+            "right": 296,
+            "bottom": 708.703125,
+            "left": 49
+          }
+        },
+        {
+          "text": "Help",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Check",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Need help?",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Replay the last change",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Try this problem again",
+          "rect": {
+            "x": 49,
+            "y": 749.703125,
+            "width": 247,
+            "height": 153,
+            "top": 749.703125,
+            "right": 296,
+            "bottom": 902.703125,
+            "left": 49
+          }
+        }
+      ],
+      "ticks": []
+    }
+  }
+]

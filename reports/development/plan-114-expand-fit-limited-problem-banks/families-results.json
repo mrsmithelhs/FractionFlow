@@ -1,0 +1,416 @@
+[
+  {
+    "id": "bar-to-line-same-amount",
+    "before": "Read the steps\nBack to start\n\nPlace this fraction on the number line.\n0\n1/2\n1\n5\n6\n← Move left\nStep 5 of 6 equal steps from 0\nMove right →\nCheck\nNeed help?\nTry this problem again",
+    "after": "Read the steps\nBack to start\n\nPlace this fraction on the number line.\n0\n1/2\n1\n5\n6\n← Move left\nStep 5 of 6 equal steps from 0\nMove right →\nCheck\nNeed help?\nTry this problem again",
+    "result": "Read the steps\nBack to start\n\nThat’s right.\n5\n6\n0\n1/2\n1\n\n5 of 6 equal steps from 0 is 5/6.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "linear": "Show the picture\nBack to start\n\nThat’s right.\n5\n6\n\n0 to 1 has 6 equal steps.\n\n5 of 6 equal steps from 0 is 5/6.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "metrics": {
+      "overflow": -15,
+      "inputs": [],
+      "buttons": [
+        {
+          "text": "Read the steps",
+          "rect": {
+            "x": 49,
+            "y": -625,
+            "width": 247,
+            "height": 116,
+            "top": -625,
+            "right": 296,
+            "bottom": -509,
+            "left": 49
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": -477,
+            "width": 247,
+            "height": 116,
+            "top": -477,
+            "right": 296,
+            "bottom": -361,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": 553.109375,
+            "width": 247,
+            "height": 118,
+            "top": 553.109375,
+            "right": 296,
+            "bottom": 671.109375,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Need help?",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Replay the last change",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Try this problem again",
+          "rect": {
+            "x": 49,
+            "y": 712.109375,
+            "width": 247,
+            "height": 153,
+            "top": 712.109375,
+            "right": 296,
+            "bottom": 865.109375,
+            "left": 49
+          }
+        }
+      ],
+      "ticks": []
+    }
+  },
+  {
+    "id": "two-whole-location",
+    "before": "Read the steps\nBack to start\n\nPlace this fraction on the number line.\n\nSelected position: 10 over 8.\n\n0\n1\n2\n10\n8\n\nMove left\nMove right\nHelp\nCheck\nTry this problem again",
+    "after": "Read the steps\nBack to start\n\nPlace this fraction on the number line.\n\nSelected position: 10 over 8.\n\n0\n1\n2\n10\n8\n\nMove left\nMove right\nHelp\nCheck\nTry this problem again",
+    "result": "Read the steps\nBack to start\n\nThat's right.\n\n0\n1\n2\n10\n8\n\n1 whole and 2 of 8 equal parts.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "linear": "Show the picture\nBack to start\n\nThat's right.\n\nFraction: \n10\n8\n\n1 whole and 2 of 8 equal parts.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "metrics": {
+      "overflow": -15,
+      "inputs": [],
+      "buttons": [
+        {
+          "text": "Read the steps",
+          "rect": {
+            "x": 49,
+            "y": -80,
+            "width": 247,
+            "height": 116,
+            "top": -80,
+            "right": 296,
+            "bottom": 36,
+            "left": 49
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": 68,
+            "width": 247,
+            "height": 116,
+            "top": 68,
+            "right": 296,
+            "bottom": 184,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": 983.15625,
+            "width": 247,
+            "height": 126.375,
+            "top": 983.15625,
+            "right": 296,
+            "bottom": 1109.53125,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Need help?",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Replay the last change",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Try this problem again",
+          "rect": {
+            "x": 49,
+            "y": 1150.53125,
+            "width": 247,
+            "height": 153,
+            "top": 1150.53125,
+            "right": 296,
+            "bottom": 1303.53125,
+            "left": 49
+          }
+        }
+      ],
+      "axis": {
+        "x": 113,
+        "y": 520.15625,
+        "width": 119,
+        "height": 44,
+        "top": 520.15625,
+        "right": 232,
+        "bottom": 564.15625,
+        "left": 113
+      },
+      "ticks": [
+        112,
+        119.4375,
+        126.875,
+        134.3125,
+        141.75,
+        149.1875,
+        156.625,
+        164.0625,
+        171.5,
+        178.9375,
+        186.375,
+        193.8125,
+        201.25,
+        208.6875,
+        216.125,
+        223.5625,
+        231
+      ]
+    }
+  },
+  {
+    "id": "whole-plus-fraction-construction",
+    "error": "Error: locator.fill: Error: strict mode violation: locator('.app-episode:visible').getByLabel('Whole units', { exact: true }) resolved to 2 elements:\n    1) <input type=\"text\" autocomplete=\"off\" data-field=\"whole\" inputmode=\"numeric\" aria-describedby=\"plan58-guidance-visual\"/> aka getByRole('textbox', { name: 'Whole units' })\n    2) <input type=\"text\" autocomplete=\"off\" data-field=\"whole\" inputmode=\"numeric\" aria-describedby=\"plan58-guidance-linear\"/> aka getByLabel('Step-by-step reading view').getByLabel('Whole units')\n\nCall log:\n\u001b[2m  - waiting for locator('.app-episode:visible').getByLabel('Whole units', { exact: true })\u001b[22m\n"
+  },
+  {
+    "id": "mixed-to-improper-bridge",
+    "before": "Read the steps\nBack to start\n\nWhich fraction names the same amount?\n1\n2\n8\n8\n8\n9\n8\n12\n8\n10\n8\n\nCheck\nTry this problem again",
+    "after": "Read the steps\nBack to start\n\nWhich fraction names the same amount?\n1\n2\n8\n8\n8\n9\n8\n12\n8\n10\n8\n\nCheck\nTry this problem again",
+    "result": "Read the steps\nBack to start\n\nThat's right.\n\n0\n1\n2\n\n1\n2\n8\n=\n10\n8\n\nOne whole is 8 eighths; 8 eighths and 2 eighths make 10 eighths. Both names mark the same amount.\n\nOn a number line from 0 to 2, the whole intervals from 0 to 1 and 1 to 2 are equal. Both forms name the same point.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "linear": "Show the picture\nBack to start\n\nThat's right.\n\n1\n2\n8\n=\n10\n8\n\nOne whole is 8 eighths; 8 eighths and 2 eighths make 10 eighths. Both names mark the same amount.\n\nOn a number line from 0 to 2, the whole intervals from 0 to 1 and 1 to 2 are equal. Both forms name the same point.\n\nYou’ve tried every problem in this set.\n\nBack to start\nTry this problem again",
+    "metrics": {
+      "overflow": -15,
+      "inputs": [],
+      "buttons": [
+        {
+          "text": "Read the steps",
+          "rect": {
+            "x": 49,
+            "y": -80,
+            "width": 247,
+            "height": 116,
+            "top": -80,
+            "right": 296,
+            "bottom": 36,
+            "left": 49
+          }
+        },
+        {
+          "text": "Next problem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": 68,
+            "width": 247,
+            "height": 116,
+            "top": 68,
+            "right": 296,
+            "bottom": 184,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 49,
+            "y": 1243.109375,
+            "width": 241.109375,
+            "height": 83.375,
+            "top": 1243.109375,
+            "right": 290.109375,
+            "bottom": 1326.484375,
+            "left": 49
+          }
+        },
+        {
+          "text": "Back to start",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Need help?",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Replay the last change",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "text": "Try this problem again",
+          "rect": {
+            "x": 49,
+            "y": 1367.484375,
+            "width": 247,
+            "height": 153,
+            "top": 1367.484375,
+            "right": 296,
+            "bottom": 1520.484375,
+            "left": 49
+          }
+        }
+      ],
+      "axis": {
+        "x": 89,
+        "y": 505.15625,
+        "width": 167,
+        "height": 6.390625,
+        "top": 505.15625,
+        "right": 256,
+        "bottom": 511.546875,
+        "left": 89
+      },
+      "ticks": [
+        89,
+        99.4375,
+        109.875,
+        120.3125,
+        130.75,
+        141.1875,
+        151.625,
+        162.0625,
+        172.5,
+        182.9375,
+        193.375,
+        203.8125,
+        214.25,
+        224.6875,
+        235.125,
+        245.5625,
+        256
+      ]
+    }
+  }
+]
