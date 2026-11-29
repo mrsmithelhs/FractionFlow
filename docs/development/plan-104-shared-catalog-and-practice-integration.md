@@ -1,11 +1,9 @@
 ---
 id: plan-104
 title: Shared Catalog and Practice Integration
-status: draft
+status: in-progress
 depends_on: [plan-100, plan-101, plan-102, plan-103]
 gate: "Approve Requirement 0 before source work. Owner separately approves any default exposure and production release."
-superseded_by: null
-resolution: null
 summary: >-
   Expand the accepted activities into versioned problem banks and integrate them
   through the ordinary practice app for local review, with exposure and release gated.
@@ -17,7 +15,7 @@ summary: >-
 - Packet id: `plan-104`
 - Packet title: Shared Catalog and Practice Integration
 - Status: (see frontmatter)
-- Owner/model: Terra-high lead with disjoint family workers, using Terra medium for integration and review and Luna high for candidate problem proposals
+- Owner/model: Terra-medium implementer under orchestration, with one separate read-only Sol-medium review for this dispatch
 - Date: 2026-11-29
 - Packet type: feature and content integration
 - Mutation level: source-data, source and local verification

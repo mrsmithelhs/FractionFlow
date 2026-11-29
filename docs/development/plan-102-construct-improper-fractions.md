@@ -1,7 +1,8 @@
 ---
 id: plan-102
 title: Construct Improper Fractions
-status: in-progress
+status: complete
+resolution: "Owner accepted improper-fraction construction with grouped bars at 3bc4fcf. Shared integration carries to Plan 104 and line-to-notation investigation to Plan 105."
 depends_on: [plan-95]
 gate: "Approve Requirement 0 before source work. Owner reviews the rendered variation before wider exposure and release."
 summary: >-

@@ -1,7 +1,8 @@
 ---
 id: plan-100
 title: Fraction Products and Fractions of Sets
-status: in-progress
+status: complete
+resolution: "Owner accepted the structured product at 94bd8f7 and the set activity with optional grouping at 1f4477a. Shared catalog integration and release gates carry to Plan 104."
 depends_on: [plan-93]
 gate: "Approve Requirement 0 before source work. Review the fraction-of-a-set sequence and first batch before implementing that episode. Owner reviews both rendered episode types before exposure or release."
 summary: >-

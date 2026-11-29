@@ -1,7 +1,8 @@
 ---
 id: plan-101
 title: Finite Decimal Conversion
-status: in-progress
+status: complete
+resolution: "Owner accepted both worked-example conversion directions and revised layout at 3bc4fcf. Shared catalog integration and release gates carry to Plan 104."
 depends_on: [plan-94]
 gate: "Approve Requirement 0 before source work. Owner reviews the rendered sequence before exposure and release."
 summary: >-

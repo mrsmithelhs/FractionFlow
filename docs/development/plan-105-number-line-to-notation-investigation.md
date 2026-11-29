@@ -1,11 +1,9 @@
 ---
 id: plan-105
 title: Construct Fraction Notation from a Number Line
-status: draft
+status: in-progress
 depends_on: [plan-53, plan-58, plan-84]
 gate: "Report-only investigation. Owner reviews the recommended learner decision and first slice before implementation."
-superseded_by: null
-resolution: null
 summary: >-
   Investigate a task where learners use a marked point above one to construct
   improper-fraction or mixed-number notation.

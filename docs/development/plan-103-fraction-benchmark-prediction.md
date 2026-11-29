@@ -1,7 +1,8 @@
 ---
 id: plan-103
 title: Fraction Benchmark Prediction
-status: in-progress
+status: complete
+resolution: "Owner accepted the benchmark cue and explanation at 3bc4fcf. Shared catalog integration and release gates carry to Plan 104."
 depends_on: [plan-96]
 gate: "Approve Requirement 0 before source work. Owner reviews the rendered task before wider exposure and release."
 summary: >-
