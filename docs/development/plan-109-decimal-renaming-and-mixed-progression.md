@@ -1,7 +1,8 @@
 ---
 id: plan-109
 title: Decimal Renaming and Mixed Progression
-status: delivered
+status: complete
+resolution: "The owner accepted both staged conversion directions at c624feb. Exact staged replay and existing conversion variants were verified. Default exposure and release are separate."
 depends_on: [plan-101]
 gate: "Stop at Requirement 0 before source. Rendered acceptance, default exposure and release require separate owner decisions."
 summary: Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts.

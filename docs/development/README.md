@@ -115,7 +115,7 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-106` | Number-Line-to-Notation Implementation | complete | Let learners construct an improper fraction from a marked point on a partitioned number line. |
 | `plan-107` | Missing-Fraction Implementation | ready | Let learners enter a missing fraction in an additive equation and check it. |
 | `plan-108` | Introductory Fraction Division Implementation | ready | Introduce equal sharing and counting groups separately within one family. |
-| `plan-109` | Decimal Renaming and Mixed Progression | delivered | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
+| `plan-109` | Decimal Renaming and Mixed Progression | complete | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 | `plan-110` | Numeric Enter to Check | complete | Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions. |
 <!-- plan-index:end -->
 
