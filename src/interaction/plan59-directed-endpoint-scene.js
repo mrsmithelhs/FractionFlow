@@ -10,7 +10,7 @@ export function projectPlan59Endpoint(state) {
     || state.episodeDefinition.revision !== '1'
     || JSON.stringify(state.activeCondition) !== JSON.stringify(PLAN59_CONDITION)
     || !(active || resolved)) throw new TypeError('invalid directed endpoint scene state');
-  const admitted = admitPlan59Record(plan59RecordFromContext(context));
+  const admitted = admitPlan59Record(plan59RecordFromContext(context), context.setRevision);
   return deepFreeze({ context: plan59IntentContext(state), status: state.status,
     placementRevision: state.placementRevision, start: structuredClone(context.start),
     operation: context.operation, amount: structuredClone(context.amount), candidates: admitted.candidates,

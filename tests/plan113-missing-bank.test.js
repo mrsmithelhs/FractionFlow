@@ -1,0 +1,6 @@
+import {test,expect} from 'vitest';
+import {PLAN107_RECORDS,PLAN107_CANDIDATE_RECORDS,resolvePlan107} from '../src/content/plan107-missing-fraction-task.js';
+import {resolve107Staged} from '../src/interaction/plan107-staged.js';
+import {gradePlan107} from '../src/math/plan107-missing-fraction.js';
+const gcd=(a,b)=>b?gcd(b,a%b):a;const norm=f=>{let g=gcd(f.numerator,f.denominator);return `${f.numerator/g}/${f.denominator/g}`};const key=r=>`${r.relation}|${r.unknown}|${norm(r.first)}|${norm(r.second)}`;
+test('missing-fraction candidates have exact solutions and remain outside historical resolvers',()=>{expect(PLAN107_RECORDS).toHaveLength(6);expect(PLAN107_CANDIDATE_RECORDS).toHaveLength(24);expect(new Set([...PLAN107_RECORDS,...PLAN107_CANDIDATE_RECORDS].map(key)).size).toBe(30);for(const r of PLAN107_CANDIDATE_RECORDS){let {numerator:a,denominator:d}=r.first,{numerator:b,denominator:e}=r.second;let n=r.relation==='add'?b*d-a*e:r.unknown==='left'?a*e+b*d:a*e-b*d;expect(n).toBeGreaterThanOrEqual(0);expect(gradePlan107(r,{numerator:String(n),denominator:String(d*e)}).status).toBe('correct');if(n===0)expect(d).toBe(e);expect(()=>resolvePlan107({itemId:r.itemId,revision:'1'})).toThrow();expect(()=>resolve107Staged({itemId:r.itemId,revision:'2'})).toThrow();}});

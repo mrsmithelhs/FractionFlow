@@ -1,6 +1,6 @@
 import { createFraction, addFractions, subtractFractions, compareFractions, equalFractions } from '../math/index.js';
 import { deepFreeze } from './schema.js';
-import { PLAN59_RECORDS } from './data/plan59-directed-endpoint-records.js';
+import { PLAN59_RECORDS, PLAN59_REVISION_2_RECORDS } from './data/plan59-directed-endpoint-records.js';
 
 export const PLAN59_IDENTITY = deepFreeze({
   setId: 'directed-number-line-endpoint', setRevision: '1',
@@ -12,8 +12,9 @@ const canonical = value => Array.isArray(value) ? value.map(canonical)
 const same = (left, right) => JSON.stringify(canonical(left)) === JSON.stringify(canonical(right));
 const fail = () => { throw new TypeError('invalid directed endpoint content'); };
 
-export function admitPlan59Record(record) {
-  const registered = PLAN59_RECORDS.find(item => same(item, record));
+export function admitPlan59Record(record, setRevision = '1') {
+  if (setRevision !== '1' && setRevision !== '2') fail();
+  const registered = (setRevision === '1' ? PLAN59_RECORDS : PLAN59_REVISION_2_RECORDS).find(item => same(item, record));
   if (!registered || !['add', 'subtract'].includes(record.operation)
     || !['4', '6', '8'].includes(record.start.denominator)
     || record.amount.denominator !== record.start.denominator
@@ -39,15 +40,16 @@ export function admitPlan59Record(record) {
       direction: record.operation === 'add' ? 'right' : 'left',
       endpoint: { numerator: String(endpoint.numerator), denominator: String(endpoint.denominator) } } });
 }
-export function resolvePlan59Context(itemId) {
-  const record = PLAN59_RECORDS.find(item => item.itemId === itemId);
+export function resolvePlan59Context(itemId, setRevision = '1') {
+  if (setRevision !== '1' && setRevision !== '2') fail();
+  const record = (setRevision === '1' ? PLAN59_RECORDS : PLAN59_REVISION_2_RECORDS).find(item => item.itemId === itemId);
   if (!record) fail();
-  admitPlan59Record(record);
-  return deepFreeze({ ...PLAN59_IDENTITY, ...structuredClone(record) });
+  admitPlan59Record(record, setRevision);
+  return deepFreeze({ ...PLAN59_IDENTITY, setRevision, ...structuredClone(record) });
 }
 export function validatePlan59Context(context) {
-  if (!context || !same(context, resolvePlan59Context(context.itemId))) fail();
-  return resolvePlan59Context(context.itemId);
+  if (!context || !same(context, resolvePlan59Context(context.itemId, context.setRevision))) fail();
+  return resolvePlan59Context(context.itemId, context.setRevision);
 }
 export function plan59RecordFromContext(context) {
   return { itemId: context.itemId, itemRevision: context.itemRevision, start: context.start,

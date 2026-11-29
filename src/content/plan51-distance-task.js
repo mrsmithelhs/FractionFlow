@@ -1,6 +1,6 @@
 import { compareFractions, createFraction, subtractFractions } from '../math/index.js';
 import { deepFreeze } from './schema.js';
-import { PLAN51_DISTANCE_RECORDS } from './data/plan51-distance-records.js';
+import { PLAN51_DISTANCE_RECORDS, PLAN51_REVISION_2_RECORDS } from './data/plan51-distance-records.js';
 
 export const PLAN51_IDENTITY = deepFreeze({
   setId: 'fraction-distance', setRevision: '1',
@@ -36,16 +36,17 @@ export function admitPlan51Record(record) {
       end: Number(order > 0 ? forms[0].numerator : forms[1].numerator), denominator: Number(forms[0].denominator), count: Number(distance.numerator) } });
 }
 
-export function resolvePlan51Context(itemId) {
-  const record = PLAN51_DISTANCE_RECORDS.find(candidate => candidate.itemId === itemId);
+export function resolvePlan51Context(itemId, setRevision = '1') {
+  if (setRevision !== '1' && setRevision !== '2') invalid('unknown set revision');
+  const record = (setRevision === '1' ? PLAN51_DISTANCE_RECORDS : PLAN51_REVISION_2_RECORDS).find(candidate => candidate.itemId === itemId);
   if (!record) invalid('unknown item');
   admitPlan51Record(record);
-  return deepFreeze({ ...PLAN51_IDENTITY, ...structuredClone(record) });
+  return deepFreeze({ ...PLAN51_IDENTITY, setRevision, ...structuredClone(record) });
 }
 
 export function validatePlan51Context(context) {
   if (!keys(context, [...Object.keys(PLAN51_IDENTITY), 'itemId', 'itemRevision', 'sourceForms'])) invalid('context shape');
-  const expected = resolvePlan51Context(context.itemId);
+  const expected = resolvePlan51Context(context.itemId, context.setRevision);
   if (JSON.stringify(canonical(context)) !== JSON.stringify(canonical(expected))) invalid('unregistered or changed context');
   return expected;
 }

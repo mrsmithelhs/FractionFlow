@@ -37,7 +37,7 @@ export function applyPlan59Intent(state, intent) {
   const expected = identity(context);
   if (!intent || !keys(intent.context, Object.keys(expected))
     || !Object.keys(expected).every(key => intent.context[key] === expected[key])) fail('context');
-  const admitted = admitPlan59Record(plan59RecordFromContext(context));
+  const admitted = admitPlan59Record(plan59RecordFromContext(context), context.setRevision);
   const eventRevision = state.revision + 1;
   let next;
   if (intent.type === 'place-directed-endpoint') {
