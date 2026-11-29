@@ -1,0 +1,9 @@
+# Plan 111 — 1.44 candidate checkpoint
+
+2026-11-29. Requirement 0 approved by orchestration. The scoped CSS candidate changes the four fraction-column targets to 1.44 times the normal input width, preserving the original field widths and DEV-only gate. No shared styles, app routing, renderers or behavior were changed by this worker. `git diff --check` passed. This is a checkpoint awaiting a pinned mounted comparison, not rendered acceptance or release.
+
+An initial, explicitly provisional check injected the candidate stylesheet into the prior `5f4c699` archive at port 5212, in disposable headless Chrome. This is not the new archive or proof of the new pin. At 1280 and 360 normal sizes, line/input widths were 138.23/96 (108), 184.31/128 (101), 115.19/80 (106), and 161.27/112 (100): approximately 1.44. At 360/200% root text they were 247/192 (108, ratio 1.29), 247/247 (101, 1.00), 230.39/160 (106, 1.44), and 107.5/107.5 (100, 1.00). Plan 100 whole field remained 107.5. No document overflow occurred in these samples. Widths, interaction, focus, accessible output, production exclusion and screenshots must be rechecked against a new pinned archive with its own baseline; this preliminary injection is not a substitute.
+
+Local Vite on port 5216 started but sandbox Chrome timed out reaching it. Stop it and request orchestration's archive/elevated preview after committing. Between `5f4c699` and the current checkout, `src/app/main.js` and `src/app/styles.css` changed; do not claim a wholly matched cross-pin comparison without inspecting relevant differences. Prior archive is a qualified visual reference. No physical touch, actual zoom or real assistive-technology evidence was collected.
+
+Advisor disposition: orchestrator-gate-only for this bounded visual prototype checkpoint; the orchestrator independently reviews the mounted candidate. This is not a completed packet or owner acceptance.

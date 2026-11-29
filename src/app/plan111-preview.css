@@ -1,6 +1,6 @@
 /* DEV-only, route-scoped comparison; ordinary styles remain the baseline. */
 #app[data-fraction-entry-preview="p108-share"] .p108-fraction {
-  width: 7.2rem;
+  width: 8.64rem;
   max-width: 100%;
 }
 #app[data-fraction-entry-preview="p108-share"] .p108-fraction > label {
@@ -13,21 +13,21 @@
   width: min(6rem, 100%);
 }
 #app[data-fraction-entry-preview="p101-reverse"] .p101-fraction-entry {
-  width: 9.6rem;
+  width: 11.52rem;
 }
 #app[data-fraction-entry-preview="p101-reverse"] .p101-fraction-entry > label > input {
   width: min(8rem, 100%);
   align-self: center;
 }
 #app[data-fraction-entry-preview="p106-fixed"] .p106-fraction {
-  width: 6rem;
+  width: 7.2rem;
   max-width: 100%;
 }
 #app[data-fraction-entry-preview="p106-fixed"] .p106-fraction > input {
   width: min(5rem, 100%);
 }
 #app[data-fraction-entry-preview="p100-product"] .p100-structured {
-  grid-template-columns: minmax(0, 7rem) minmax(0, 8.4rem);
+  grid-template-columns: minmax(0, 7rem) minmax(0, 10.08rem);
 }
 #app[data-fraction-entry-preview="p100-product"] .p100-structured .p100-numerator > input,
 #app[data-fraction-entry-preview="p100-product"] .p100-structured .p100-denominator > input {
