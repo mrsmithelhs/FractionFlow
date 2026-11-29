@@ -15,8 +15,8 @@ async function createVisualWalkthrough({
   }
   if (!['mouse', 'keyboard', 'touch'].includes(mode) || !outputDir) throw new Error('Invalid pilot options');
   if (![viewport.width, viewport.height, maxActions, maxCaptures].every(Number.isInteger)
-    || viewport.width < 320 || viewport.height < 240 || maxActions < 1 || maxActions > 30
-    || maxCaptures < 1 || maxCaptures > 34) throw new Error('Invalid pilot bounds');
+    || viewport.width < 320 || viewport.height < 240 || maxActions < 1 || maxActions > 60
+    || maxCaptures < 1 || maxCaptures > 64) throw new Error('Invalid pilot bounds');
   const directory = path.resolve(outputDir);
   await fs.mkdir(directory, { recursive: true });
   if ((await fs.readdir(directory)).length) throw new Error('Use a new empty run directory');

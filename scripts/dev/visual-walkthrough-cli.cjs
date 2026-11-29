@@ -10,7 +10,7 @@ async function main() {
     const flag = args[i];
     if (flag === '--blank') options.startAtBlank = true;
     else if (flag === '--serve-built') serveBuilt = true;
-    else if (['--url', '--output-dir', '--mode', '--chrome-path', '--width', '--height'].includes(flag)) {
+    else if (['--url', '--output-dir', '--mode', '--chrome-path', '--width', '--height', '--max-actions'].includes(flag)) {
       const value = args[++i];
       if (!value) throw new Error(`Missing value for ${flag}`);
       if (flag === '--url') options.url = value;
@@ -19,6 +19,10 @@ async function main() {
       if (flag === '--chrome-path') options.executablePath = value;
       if (flag === '--width') options.viewport.width = Number(value);
       if (flag === '--height') options.viewport.height = Number(value);
+      if (flag === '--max-actions') {
+        options.maxActions = Number(value);
+        options.maxCaptures = options.maxActions + 4;
+      }
     } else throw new Error(`Unknown option ${flag}`);
   }
   let server;

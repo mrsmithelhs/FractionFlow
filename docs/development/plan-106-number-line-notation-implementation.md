@@ -1,7 +1,7 @@
 ---
 id: plan-106
 title: Number-Line-to-Notation Implementation
-status: in-progress
+status: delivered
 depends_on: [plan-105]
 gate: "Stop at Requirement 0 for orchestration approval before source changes. Rendered acceptance, default exposure and production release remain separate owner decisions."
 summary: Let learners construct an improper fraction from a marked point on a partitioned number line.
