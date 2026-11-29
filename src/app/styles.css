@@ -49,7 +49,7 @@
 .review-wave .p101-grid { display: grid; grid-template-columns: repeat(10,1fr); width: min(100%,15rem); aspect-ratio: 1; margin: 1rem 0; border: 1px solid var(--app-muted); }
 .review-wave .p101-grid-10 { aspect-ratio: 10/1; }
 .review-wave .p101-grid span { border: .5px solid var(--app-border); }
-.review-wave .p101-fraction-entry { display: inline-flex; flex-direction: column; align-items: center; width: 8rem; max-width: 100%; }
+.review-wave .p101-fraction-entry { display: flex; flex-direction: column; align-items: center; width: 8rem; max-width: 100%; }
 .review-wave .p101-fraction-entry label { margin: .25rem 0; width: 100%; }
 .review-wave .p101-fraction-entry label:first-child { padding-bottom: .35rem; border-bottom: 2px solid currentColor; }
 .review-wave .p101-fraction-entry input { width: 100%; }

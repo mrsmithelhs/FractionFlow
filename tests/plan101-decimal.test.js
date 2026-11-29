@@ -13,3 +13,12 @@ describe('Plan 101',()=>{
  it('pins identities and proves distinct capacity',()=>{expect(new Set(plan101CapacityKeys()).size).toBe(99); expect(()=>resolvePlan101({itemId:'p101-1-fd',revision:'2'})).toThrow(); expect(()=>resolvePlan101({itemId:'p101-1-fd',revision:'1',source:'altered'})).toThrow();});
  it('replays drafts, help, retry and submitted spelling',()=>{let s=createPlan101({itemId:'p101-3-df',revision:'1'}); for(const i of [{type:'edit',field:'numerator',value:'3'},{type:'help'},{type:'linear'},{type:'edit',field:'denominator',value:'10'},{type:'check'},{type:'edit',field:'denominator',value:'50'},{type:'check'}]) s=applyPlan101(s,i); expect(s.result).toEqual({status:'correct',submitted:'3/50'}); expect(replayPlan101(recordPlan101(s))).toEqual(s);});
 });
+import { plan101Example } from '../src/math/plan101-example.js';
+import { createFraction, equalFractions } from '../src/math/fraction.js';
+
+describe('worked example',()=>{
+ it('never equals the active value, including equivalent trailing-zero spellings',()=>{
+  const tasks=[...PLAN101_RECORDS, {direction:'decimal-to-fraction',source:{decimal:'0.10'}}, {direction:'fraction-to-decimal',source:{numerator:10,denominator:100}}, {direction:'decimal-to-fraction',source:{decimal:'0.01'}}];
+  for(const task of tasks){ const example=plan101Example(task); const source=task.direction==='fraction-to-decimal' ? createFraction(BigInt(task.source.numerator),BigInt(task.source.denominator)) : parsePlan101Decimal(task.source.decimal).value; expect(equalFractions(source,parsePlan101Decimal(example.decimal).value)).toBe(false); }
+ });
+});

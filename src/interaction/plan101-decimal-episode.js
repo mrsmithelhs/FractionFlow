@@ -1,3 +1,4 @@
+import { plan101Example } from '../math/plan101-example.js';
 import { resolvePlan101 } from '../content/plan101-decimal-task.js';
 import { gradePlan101 } from '../math/plan101-decimal.js';
 export { resolvePlan101 } from '../content/plan101-decimal-task.js';
@@ -24,3 +25,13 @@ export function replayPlan101(record) {
   return record.intents.reduce(applyPlan101, createPlan101(record.identity));
 }
 export function recordPlan101(state) { return {schema:'fractionflow.plan101-replay/v1',identity:{...state.identity},intents:state.intents.map(i=>({...i}))}; }
+
+// Display projections remain upstream of the renderer; historical linear intents remain replayable.
+export function plan101Display(task) {
+  const example = plan101Example(task);
+  const source = task.direction === 'fraction-to-decimal'
+    ? { count: task.source.numerator, places: task.source.denominator }
+    : { count: Number(task.source.decimal.split('.')[1]), places: 10 ** task.source.decimal.split('.')[1].length };
+  return { example, source };
+}
+
