@@ -1,7 +1,7 @@
 ---
 id: plan-112
 title: Integrate Ready Problem Banks
-status: ready
+status: in-progress
 depends_on: [plan-87, plan-89, plan-109]
 gate: "Requirement 0 before source. Pinned rendered review and explicit ordinary admission before enabling defaults. Deployment is separate."
 summary: Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit.

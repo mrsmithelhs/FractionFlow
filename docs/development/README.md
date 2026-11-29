@@ -118,9 +118,9 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-109` | Decimal Renaming and Mixed Progression | complete | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 | `plan-110` | Numeric Enter to Check | complete | Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions. |
 | `plan-111` | Fraction Entry Separator Prototype | delivered | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
-| `plan-112` | Integrate Ready Problem Banks | ready | Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit. |
-| `plan-113` | Expand Existing Recipe Banks | ready | Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions. |
-| `plan-114` | Expand Fit-Limited Problem Banks | ready | Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app. |
+| `plan-112` | Integrate Ready Problem Banks | in-progress | Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit. |
+| `plan-113` | Expand Existing Recipe Banks | in-progress | Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions. |
+| `plan-114` | Expand Fit-Limited Problem Banks | in-progress | Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app. |
 <!-- plan-index:end -->
 
 ## Report Folders

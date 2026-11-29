@@ -1,7 +1,7 @@
 ---
 id: plan-114
 title: Expand Fit-Limited Problem Banks
-status: ready
+status: in-progress
 depends_on: [plan-85, plan-106]
 gate: "Requirement 0 before source. Owner decision on broadened fit and eligibility, then pinned rendered review and explicit ordinary admission. Deployment is separate."
 summary: Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app.
