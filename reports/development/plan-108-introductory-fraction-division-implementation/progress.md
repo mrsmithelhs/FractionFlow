@@ -7,3 +7,9 @@ Verification: `npx vitest run tests/plan108-division.test.js tests/plan107-missi
 Mounted verification is **not complete**. A local Vite server reported ready at port 5208, but the installed Chrome process timed out connecting to the loopback URL. Therefore no visual, keyboard/IME/repeat, narrow/200%, Next/Back, real-browser production-query exclusion or shell behavior is claimed. Orchestration will start a pinned elevated preview and perform those checks. The build establishes compilation, not exclusion or mounted correctness. Actual assistive technology, physical touch and learners are also unverified. No owner rendered acceptance, default exposure or release is implied.
 
 Consultation disposition: orchestrator-gate-only; the bounded implementation has not received a separate advisor consultation. Orchestration will independently inspect and verify the mounted result.
+
+## Pinned rendered handback
+
+The repaired pin `63ef023` resizes the person and meter labels with root text and shows the measuring divisor as a stacked fraction. At 360×740 and 200% root text, Chromium measured 32px person labels and 28px meter labels with equal-width units and no horizontal document overflow. The retest exercised incorrect and equivalent shares above one, measuring 12 quarter-meter lengths, Help and draft persistence between views, Check, Next and Back. See [mounted witness](mounted-witness.md) and [independent checks](owner-preview-check.cjs). Real screen-reader speech, physical touch and real IME use remain unverified.
+
+The archived production build ignored both separate DEV mode queries and ordinary Start still opened a practice. The final focused run passed 35 tests covering Plans 107–110 and established replay and integration paths. The owner preview runs on port 5209. Rendered acceptance, default exposure and release remain separate.
