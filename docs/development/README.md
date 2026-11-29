@@ -104,8 +104,8 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-95` | Mixed and Improper Form Construction Design | complete | Compare existing grouping and recognition tasks with independent symbolic construction in both directions between mixed numbers and improper fractions. |
 | `plan-96` | Fraction Estimation and Reasonableness Design | complete | Design a short benchmark or reasonableness decision for existing fraction operations. |
 | `plan-97` | Strategic Fraction Simplification Design | delivered | Design a learner choice between simplifying a supplied operand and retaining a useful common unit. |
-| `plan-98` | Fraction Missing Quantities Design | delivered | Design missing-part and missing-start problems across additive fraction relationships. |
-| `plan-99` | Introductory Fraction Division Design | delivered | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
+| `plan-98` | Fraction Missing Quantities Design | complete | Design missing-part and missing-start problems across additive fraction relationships. |
+| `plan-99` | Introductory Fraction Division Design | complete | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
 | `plan-100` | Fraction Products and Fractions of Sets | complete | Implement direct fraction-by-whole-number products and fraction-of-a-set tasks as separate episode types with shared exact arithmetic. |
 | `plan-101` | Finite Decimal Conversion | complete | Implement one translation and one Check in both directions between direct tenths or hundredths and finite decimals. |
 | `plan-102` | Construct Improper Fractions | complete | Add a learner-constructed numerator variation to mixed-to-improper practice, including multiple wholes and exact-whole amounts. |
@@ -113,8 +113,8 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-104` | Shared Catalog and Practice Integration | delivered | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
 | `plan-105` | Construct Fraction Notation from a Number Line | complete | Investigate a task where learners use a marked point above one to construct improper-fraction or mixed-number notation. |
 | `plan-106` | Number-Line-to-Notation Implementation | complete | Let learners construct an improper fraction from a marked point on a partitioned number line. |
-| `plan-107` | Missing-Fraction Implementation | blocked | Let learners enter a missing fraction in an additive equation and check it. |
-| `plan-108` | Introductory Fraction Division Implementation | blocked | Introduce equal sharing and counting groups separately within one family. |
+| `plan-107` | Missing-Fraction Implementation | ready | Let learners enter a missing fraction in an additive equation and check it. |
+| `plan-108` | Introductory Fraction Division Implementation | ready | Introduce equal sharing and counting groups separately within one family. |
 | `plan-109` | Decimal Renaming and Mixed Progression | delivered | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 <!-- plan-index:end -->
 

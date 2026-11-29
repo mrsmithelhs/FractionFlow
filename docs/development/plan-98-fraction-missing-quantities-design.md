@@ -1,7 +1,8 @@
 ---
 id: plan-98
 title: Fraction Missing Quantities Design
-status: delivered
+status: complete
+resolution: "The owner adopted the symbolic missing-fraction slice in FF Owner Review. Plan 107 carries the adopted design into gated implementation."
 depends_on: [plan-40, plan-51, plan-59]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-

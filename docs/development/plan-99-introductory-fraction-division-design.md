@@ -1,7 +1,8 @@
 ---
 id: plan-99
 title: Introductory Fraction Division Design
-status: delivered
+status: complete
+resolution: "The owner adopted equal sharing and counting groups as separately introduced variants in one family. Plan 108 carries the adopted design into gated implementation."
 depends_on: [plan-39, plan-53]
 gate: "Approve Requirement 0 investigation scope. Owner reviews the proposed learner task and first slice before implementation."
 summary: >-
