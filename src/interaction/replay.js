@@ -1,3 +1,4 @@
+import {createPlan109,applyPlan109} from './plan109-decimal-episode.js';
 import { resolvePlan82Context, validatePlan82Context } from '../content/plan82-mixed-subtraction-task.js';
 import { resolvePlan84Context, validatePlan84Context } from '../content/plan84-mixed-improper-task.js';
 import { resolvePlan100 } from '../content/plan100-products.js';
@@ -505,6 +506,11 @@ function reconstructContent(identity) {
 }
 
 export function createReplayEnvelope(state) {
+  if (state?.plan109 === true) {
+    const envelope={schemaVersion:'fractionflow.episode-replay/v29',identity:state.identity,learnerIntents:state.intents};
+    if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 109 state does not match its intents');
+    assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
+  }
   if (typeof state?.identity?.id==='string' && state.identity.id.startsWith('line-v1-') && Array.isArray(state.intents)) {
     const envelope={schemaVersion:'fractionflow.episode-replay/v28',identity:state.identity,learnerIntents:state.intents};
     if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 106 state does not match its intents');
@@ -641,6 +647,11 @@ export function createReplayEnvelope(state) {
 export function replayEpisode(envelope) {
   assertJsonSafe(envelope, 'replay envelope');
   if (!envelope || typeof envelope !== 'object') throw new TypeError('replay envelope must be an object');
+  if (envelope.schemaVersion === 'fractionflow.episode-replay/v29') {
+    assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v29');
+    if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 109 intents');
+    return envelope.learnerIntents.reduce(applyPlan109,createPlan109(envelope.identity));
+  }
   if (envelope.schemaVersion === 'fractionflow.episode-replay/v28') {
     assertExactKeys(envelope,['schemaVersion','identity','learnerIntents'],'replay v28');
     if(!Array.isArray(envelope.learnerIntents)) throw new TypeError('Invalid Plan 106 intents');

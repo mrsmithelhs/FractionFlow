@@ -1290,3 +1290,8 @@ body,
 .app-history-settings button:focus-visible, .app-history-settings summary:focus-visible { outline: 3px solid #1d4f9b; outline-offset: 2px; }
 .app-history-settings h2 { font-size: 1rem; }
 .app-history-settings p { margin: .5rem 0; }
+
+.review-wave .p109-parts { display:flex; width:min(100%,25rem); height:2.5rem; margin:1rem 0; border:1px solid var(--app-muted); }
+.review-wave .p109-parts span { flex:1; min-width:0; border-right:1px solid var(--app-border); }
+.review-wave .p109-parts span:last-child { border-right:0; }
+.review-wave .p109-equation { display:flex; align-items:center; gap:.3rem; flex-wrap:wrap; }
