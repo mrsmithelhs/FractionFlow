@@ -1,0 +1,7 @@
+{
+  "method": "disposable browser: enable legacy and expanded consent, snapshot before/after wrong answer/help/return",
+  "legacyEnabled": true,
+  "expandedEnabled": true,
+  "recordsUnchanged": true,
+  "localStorageSentinelUnchanged": true
+}

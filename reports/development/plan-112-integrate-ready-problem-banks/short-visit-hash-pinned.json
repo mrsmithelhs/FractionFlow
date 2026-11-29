@@ -1,0 +1,18 @@
+{
+  "method": "immutable 7106c724 DEV review, invalid 500px initial and dynamic fragment then explicit gated launch at 360px",
+  "first": {
+    "hash": "",
+    "visible": false
+  },
+  "dynamic": {
+    "hash": "",
+    "visible": false
+  },
+  "rejected": true,
+  "heading": "This window size hasn’t been checked",
+  "valid": {
+    "hash": "",
+    "visible": true,
+    "item": "plan74-add-04"
+  }
+}
