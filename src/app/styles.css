@@ -42,6 +42,8 @@
 .review-wave .filled, .review-wave .shade { background: #82b6a4; }
 .review-wave .groups { display: flex; flex-wrap: wrap; gap: .5rem; }
 .review-wave .group { border: 1px dashed var(--app-muted); padding: .4rem; }
+.review-wave .p100-set-groups .group { box-sizing: border-box; min-width: 0; max-width: 100%; }
+.review-wave .p100-group-counters { display: flex; flex-wrap: wrap; }
 .review-wave .group.selected { border: 3px solid #256344; }
 .review-wave .group span:first-child { display: block; }
 .review-wave .counter { margin: .15rem; }

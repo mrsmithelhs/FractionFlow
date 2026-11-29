@@ -1,0 +1,587 @@
+{
+  "pin": "10742c4",
+  "condition": "360x740 200% CSS root text",
+  "rows": [
+    {
+      "name": "set initial 30 counters",
+      "item": "p104-set-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Group counters",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "How many counters?",
+          "width": 224,
+          "height": 79
+        },
+        {
+          "name": "Help",
+          "width": 132.015625,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "set grouped",
+      "item": "p104-set-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Group counters",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "How many counters?",
+          "width": 224,
+          "height": 79
+        },
+        {
+          "name": "Help",
+          "width": 132.015625,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "set grouped help",
+      "item": "p104-set-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Group counters",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "How many counters?",
+          "width": 224,
+          "height": 79
+        },
+        {
+          "name": "Hide help",
+          "width": 202.21875,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "set wrong",
+      "item": "p104-set-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Group counters",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "How many counters?",
+          "width": 224,
+          "height": 79
+        },
+        {
+          "name": "Hide help",
+          "width": 202.21875,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "set correct grouped result",
+      "item": "p104-set-4",
+      "body": 514,
+      "viewport": 360,
+      "over": [
+        {
+          "class": "group selected",
+          "right": 514.421875
+        },
+        {
+          "class": "",
+          "right": 498.625
+        },
+        {
+          "class": "counter",
+          "right": 378.140625
+        },
+        {
+          "class": "counter",
+          "right": 407.0625
+        },
+        {
+          "class": "counter",
+          "right": 435.984375
+        }
+      ],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "set correct text",
+      "item": "p104-set-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Show the picture",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "product 15 lengths help",
+      "item": "p104-product-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Whole number",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Top (numerator)",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Bottom (denominator)",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Hide help",
+          "width": 202.21875,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "product wrong",
+      "item": "p104-product-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Whole number",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Top (numerator)",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Bottom (denominator)",
+          "width": 107.5,
+          "height": 79
+        },
+        {
+          "name": "Hide help",
+          "width": 202.21875,
+          "height": 77
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "product correct",
+      "item": "p104-product-4",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Read the steps",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "improper help",
+      "item": "p104-improper-21",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "text",
+          "width": 160,
+          "height": 79
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Close help",
+          "width": 212.796875,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "improper grouped result",
+      "item": "p104-improper-21",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Show text only",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "improper text result",
+      "item": "p104-improper-21",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Show picture",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "decimal rename wrong",
+      "item": "p109-fd-20",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Read the steps",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "text",
+          "width": 200,
+          "height": 79
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Help",
+          "width": 132.015625,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "decimal 100-part model help",
+      "item": "p109-fd-20",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Read the steps",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "text",
+          "width": 224,
+          "height": 79
+        },
+        {
+          "name": "Check",
+          "width": 151.34375,
+          "height": 77
+        },
+        {
+          "name": "Close help",
+          "width": 212.796875,
+          "height": 77
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    },
+    {
+      "name": "decimal correct 100-part model",
+      "item": "p109-fd-20",
+      "body": 345,
+      "viewport": 360,
+      "over": [],
+      "controls": [
+        {
+          "name": "Read the steps",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Back to start",
+          "width": 247,
+          "height": 116
+        },
+        {
+          "name": "Next problem",
+          "width": 234.203125,
+          "height": 120
+        },
+        {
+          "name": "Try this problem again",
+          "width": 247,
+          "height": 153
+        }
+      ]
+    }
+  ]
+}

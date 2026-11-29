@@ -1,0 +1,254 @@
+{
+  "method": "current workspace DEV candidate, not final pin; disposable browser, success view plus text toggle",
+  "results": [
+    {
+      "id": "p104-set-4",
+      "width": 1280,
+      "height": 800,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 1265,
+        "viewport": 1280,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 15,
+            "right": 357.078125
+          },
+          {
+            "selected": false,
+            "dots": 15,
+            "right": 596.65625
+          }
+        ],
+        "summary": "30 counters split into 2 equal groups make 15 counters in each group. Taking 1 groups gives 15 counters."
+      },
+      "textBody": 1265
+    },
+    {
+      "id": "p104-set-28",
+      "width": 1280,
+      "height": 800,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 1265,
+        "viewport": 1280,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 284.8125
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 452.125
+          }
+        ],
+        "summary": "20 counters split into 2 equal groups make 10 counters in each group. Taking 1 groups gives 10 counters."
+      },
+      "textBody": 1265
+    },
+    {
+      "id": "p104-set-29",
+      "width": 1280,
+      "height": 800,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 1265,
+        "viewport": 1280,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 284.8125
+          },
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 456.125
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 623.4375
+          }
+        ],
+        "summary": "30 counters split into 3 equal groups make 10 counters in each group. Taking 2 groups gives 20 counters."
+      },
+      "textBody": 1265
+    },
+    {
+      "id": "p104-set-4",
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 15,
+            "right": 260.578125
+          },
+          {
+            "selected": false,
+            "dots": 15,
+            "right": 256.578125
+          }
+        ],
+        "summary": "30 counters split into 2 equal groups make 15 counters in each group. Taking 1 groups gives 15 counters."
+      },
+      "textBody": 345
+    },
+    {
+      "id": "p104-set-28",
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 188.3125
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 184.3125
+          }
+        ],
+        "summary": "20 counters split into 2 equal groups make 10 counters in each group. Taking 1 groups gives 10 counters."
+      },
+      "textBody": 345
+    },
+    {
+      "id": "p104-set-29",
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 188.3125
+          },
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 188.3125
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 184.3125
+          }
+        ],
+        "summary": "30 counters split into 3 equal groups make 10 counters in each group. Taking 2 groups gives 20 counters."
+      },
+      "textBody": 345
+    },
+    {
+      "id": "p104-set-4",
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 15,
+            "right": 296
+          },
+          {
+            "selected": false,
+            "dots": 15,
+            "right": 296
+          }
+        ],
+        "summary": "30 counters split into 2 equal groups make 15 counters in each group. Taking 1 groups gives 15 counters."
+      },
+      "textBody": 345
+    },
+    {
+      "id": "p104-set-28",
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 296
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 296
+          }
+        ],
+        "summary": "20 counters split into 2 equal groups make 10 counters in each group. Taking 1 groups gives 10 counters."
+      },
+      "textBody": 345
+    },
+    {
+      "id": "p104-set-29",
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "pressed": "true",
+      "wrong": "Check your answer and try again.",
+      "visual": {
+        "body": 345,
+        "viewport": 360,
+        "groups": [
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 296
+          },
+          {
+            "selected": true,
+            "dots": 10,
+            "right": 296
+          },
+          {
+            "selected": false,
+            "dots": 10,
+            "right": 296
+          }
+        ],
+        "summary": "30 counters split into 3 equal groups make 10 counters in each group. Taking 2 groups gives 20 counters."
+      },
+      "textBody": 345
+    }
+  ]
+}

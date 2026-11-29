@@ -1,0 +1,838 @@
+{
+  "pin": "10742c4",
+  "condition": "360x740 CSS 200% text, successful visual result",
+  "results": [
+    {
+      "position": 1,
+      "id": "p104-set-1",
+      "quantity": 15,
+      "groups": [
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 3,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 2,
+      "id": "p104-set-2",
+      "quantity": 5,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 3,
+      "id": "p104-set-3",
+      "quantity": 18,
+      "groups": [
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        }
+      ],
+      "groupSize": 6,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 4,
+      "id": "p104-set-4",
+      "quantity": 30,
+      "groups": [
+        {
+          "width": 465.421875,
+          "right": 514.421875
+        },
+        {
+          "width": 461.421875,
+          "right": 510.421875
+        }
+      ],
+      "groupSize": 15,
+      "body": 514,
+      "viewport": 360
+    },
+    {
+      "position": 5,
+      "id": "p104-set-5",
+      "quantity": 2,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 6,
+      "id": "p104-set-9",
+      "quantity": 4,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 2,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 7,
+      "id": "p104-set-6",
+      "quantity": 5,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 8,
+      "id": "p104-set-13",
+      "quantity": 6,
+      "groups": [
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 3,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 9,
+      "id": "p104-set-7",
+      "quantity": 6,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 10,
+      "id": "p104-set-17",
+      "quantity": 8,
+      "groups": [
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 4,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 11,
+      "id": "p104-set-8",
+      "quantity": 8,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 12,
+      "id": "p104-set-21",
+      "quantity": 10,
+      "groups": [
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        }
+      ],
+      "groupSize": 5,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 13,
+      "id": "p104-set-30",
+      "quantity": 3,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 1,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 14,
+      "id": "p104-set-10",
+      "quantity": 10,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 2,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 15,
+      "id": "p104-set-11",
+      "quantity": 12,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 111.796875,
+          "right": 288.59375
+        },
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 2,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 16,
+      "id": "p104-set-12",
+      "quantity": 16,
+      "groups": [
+        {
+          "width": 111.796875,
+          "right": 160.796875
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 2,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 17,
+      "id": "p104-set-14",
+      "quantity": 15,
+      "groups": [
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 3,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 18,
+      "id": "p104-set-15",
+      "quantity": 18,
+      "groups": [
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 3,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 19,
+      "id": "p104-set-16",
+      "quantity": 24,
+      "groups": [
+        {
+          "width": 118.359375,
+          "right": 167.359375
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 3,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 20,
+      "id": "p104-set-18",
+      "quantity": 16,
+      "groups": [
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 4,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 21,
+      "id": "p104-set-19",
+      "quantity": 24,
+      "groups": [
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 4,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 22,
+      "id": "p104-set-20",
+      "quantity": 28,
+      "groups": [
+        {
+          "width": 147.28125,
+          "right": 196.28125
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        },
+        {
+          "width": 167.765625,
+          "right": 216.765625
+        }
+      ],
+      "groupSize": 4,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 23,
+      "id": "p104-set-22",
+      "quantity": 20,
+      "groups": [
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        }
+      ],
+      "groupSize": 5,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 24,
+      "id": "p104-set-23",
+      "quantity": 25,
+      "groups": [
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        }
+      ],
+      "groupSize": 5,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 25,
+      "id": "p104-set-24",
+      "quantity": 30,
+      "groups": [
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 176.203125,
+          "right": 225.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        },
+        {
+          "width": 172.203125,
+          "right": 221.203125
+        }
+      ],
+      "groupSize": 5,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 26,
+      "id": "p104-set-25",
+      "quantity": 12,
+      "groups": [
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        }
+      ],
+      "groupSize": 6,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 27,
+      "id": "p104-set-26",
+      "quantity": 24,
+      "groups": [
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        }
+      ],
+      "groupSize": 6,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 28,
+      "id": "p104-set-27",
+      "quantity": 30,
+      "groups": [
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 205.125,
+          "right": 254.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        },
+        {
+          "width": 201.125,
+          "right": 250.125
+        }
+      ],
+      "groupSize": 6,
+      "body": 345,
+      "viewport": 360
+    },
+    {
+      "position": 29,
+      "id": "p104-set-28",
+      "quantity": 20,
+      "groups": [
+        {
+          "width": 320.8125,
+          "right": 369.8125
+        },
+        {
+          "width": 316.8125,
+          "right": 365.8125
+        }
+      ],
+      "groupSize": 10,
+      "body": 370,
+      "viewport": 360
+    },
+    {
+      "position": 30,
+      "id": "p104-set-29",
+      "quantity": 30,
+      "groups": [
+        {
+          "width": 320.8125,
+          "right": 369.8125
+        },
+        {
+          "width": 320.8125,
+          "right": 369.8125
+        },
+        {
+          "width": 316.8125,
+          "right": 365.8125
+        }
+      ],
+      "groupSize": 10,
+      "body": 370,
+      "viewport": 360
+    }
+  ]
+}
