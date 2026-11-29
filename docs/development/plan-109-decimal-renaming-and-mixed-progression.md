@@ -1,7 +1,7 @@
 ---
 id: plan-109
 title: Decimal Renaming and Mixed Progression
-status: in-progress
+status: delivered
 depends_on: [plan-101]
 gate: "Stop at Requirement 0 before source. Rendered acceptance, default exposure and release require separate owner decisions."
 summary: Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts.
