@@ -28,10 +28,11 @@ for (const size of [1,2,3,4,5,6,10,15]) {
   for (let i=0;i<Math.min(4,candidates.length);i++) setRows.push(candidates[Math.floor(i*candidates.length/Math.min(4,candidates.length))]);
 }
 for (const candidate of sets) if (setRows.length<30 && !setRows.includes(candidate)) setRows.push(candidate);
-setRows.length=30;
+const setWitnesses=[[3,5,15],[3,5,5],[2,3,18],[1,2,30]];
+const curatedSets=select([...setWitnesses,...setRows],r=>r.join(':'),30);
 
 export const PLAN104_PRODUCTS = freeze(uniqueProducts.map(([a,b,quantity],i)=>({itemId:`p104-product-${i+1}`,itemRevision:'2',a,b,quantity,context:'length'})));
-export const PLAN104_SETS = freeze(setRows.map(([a,b,quantity],i)=>({itemId:`p104-set-${i+1}`,itemRevision:'2',a,b,quantity,context:'counters'})));
+export const PLAN104_SETS = freeze(curatedSets.map(([a,b,quantity],i)=>({itemId:`p104-set-${i+1}`,itemRevision:'2',a,b,quantity,context:'counters'})));
 
 // Distinct values, including tenths, internal zero and trailing-zero spellings.
 const hundredths = [10,20,30,40,50,60,70,80,90,1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19,21,22,23];
@@ -57,11 +58,12 @@ for(let b=2;b<=10;b++) for(let a=1;a<b;a++) for(let d=2;d<=10;d++) for(let c=1;c
   benchmark.push({a,b,c,d,relation,pair});
 }
 benchmark.sort((x,y)=>mix(x.a,x.b,x.c,x.d)-mix(y.a,y.b,y.c,y.d));
-const benchmarkGroups = [-1,0,1].map(relation=>select(benchmark.filter(r=>r.relation===relation),r=>r.pair,15));
+const benchmarkWitnesses=[[7,8,2,9],[3,4,1,4],[3,8,2,5]].map(([a,b,c,d])=>({a,b,c,d,relation:Math.sign(a*d+c*b-b*d),pair:[key(a,b),key(c,d)].sort().join('+')}));
+const benchmarkGroups = [-1,0,1].map(relation=>select([...benchmarkWitnesses,...benchmark].filter(r=>r.relation===relation),r=>r.pair,15));
 const benchmarkRows=Array.from({length:10},(_,i)=>benchmarkGroups.map(group=>group[i])).flat();
 // Replace two cases with valid same-side-of-half examples while retaining
 // unique normalized operand pairs and below/above balance.
-benchmarkRows[0]={a:1,b:3,c:1,d:4}; benchmarkRows[2]={a:2,b:3,c:3,d:4};
+benchmarkRows[3]={a:1,b:3,c:1,d:4}; benchmarkRows[5]={a:2,b:3,c:3,d:4};
 benchmarkRows.sort((x,y)=>mix(x.a,x.b,x.c,x.d)-mix(y.a,y.b,y.c,y.d));
 const orderedGroups=new Map([-1,0,1].map(relation=>[relation,benchmarkRows.filter(r=>Math.sign(r.a*r.d+r.c*r.b-r.b*r.d)===relation)]));
 const relationOrder=[-1,1,-1,0,1,1,0,-1,0,1,-1,-1,0,1,0,-1,1,0,0,-1,1,-1,0,1,-1,0,1,0,-1,1];

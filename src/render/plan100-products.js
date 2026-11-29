@@ -16,10 +16,12 @@ function arrangeCounters(svg, projection) {
  for (const [groupIndex, group] of projection.groups.entries()) for (const [index, dotIndex] of group.entries()) {
   // The admitted recipe allows up to 15 counters in a group; compact those
   // larger clusters instead of assuming the current records' maximum of six.
-  const offset=group.length<=offsets.length ? offsets[index] : [(index%5-2)*10,(Math.floor(index/5)-1)*10];
-  const [x,y]=projection.grouped ? [40+(groupIndex%4)*80+offset[0],40+Math.floor(groupIndex/4)*90+offset[1]] : counterPositions[dotIndex];
+  const compact=group.length>offsets.length;
+  const offset=compact ? [(index%5-2)*14,(Math.floor(index/5)-1)*14] : offsets[index];
+  const center=compact ? [320*(groupIndex+.5)/projection.groups.length,90] : [40+(groupIndex%4)*80,40+Math.floor(groupIndex/4)*90];
+  const [x,y]=projection.grouped ? [center[0]+offset[0],center[1]+offset[1]] : counterPositions[dotIndex];
   dots[dotIndex].setAttribute('cx',x); dots[dotIndex].setAttribute('cy',y);
-  dots[dotIndex].setAttribute('r',projection.grouped && group.length>offsets.length?'4':'8');
+  dots[dotIndex].setAttribute('r',projection.grouped && compact?'6':'8');
  }
  svg.setAttribute('aria-label',projection.grouped?projection.summary:`${dots.length} ungrouped counters.`);
 }

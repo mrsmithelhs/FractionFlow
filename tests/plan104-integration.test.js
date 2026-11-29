@@ -40,6 +40,8 @@ describe('Plan 104 admitted review banks',()=>{
   expect(PLAN104_PRODUCTS.some(r=>r.a===3&&r.b===5&&r.quantity===8)).toBe(true);
   expect(PLAN104_PRODUCTS.some(r=>r.a===3&&r.b===5&&r.quantity===15)).toBe(true);
   expect(new Set(PLAN104_SETS.map(r=>`${r.a}:${r.b}:${r.quantity}`)).size).toBe(30);
+  for(const [a,b,quantity] of [[3,5,15],[3,5,5],[2,3,18],[1,2,30]]) expect(PLAN104_SETS.some(r=>r.a===a&&r.b===b&&r.quantity===quantity)).toBe(true);
+  expect(PLAN104_SETS[0]).toMatchObject({a:3,b:5,quantity:15});
   expect(new Set(PLAN104_SETS.map(r=>r.quantity/r.b)).size).toBeGreaterThanOrEqual(5);
   expect(Math.max(...PLAN104_SETS.map(r=>r.quantity))).toBe(30);
   expect(PLAN104_DECIMALS.filter(r=>r.direction==='decimal-to-fraction').some(r=>r.source.decimal.length===3)).toBe(true);
@@ -49,6 +51,7 @@ describe('Plan 104 admitted review banks',()=>{
   expect(PLAN104_IMPROPER.some(r=>r.source.whole===2&&r.source.kind==='mixed')).toBe(true);
   const relations=PLAN104_BENCHMARK.map(relationPlan103); for(const x of ['less','equal','greater']) expect(relations.filter(r=>r===x)).toHaveLength(10);
   expect(PLAN104_BENCHMARK.filter(r=>r.cueKind==='half')).toHaveLength(2);
+  for(const [a,b,c,d] of [[7,8,2,9],[3,4,1,4],[3,8,2,5]]) expect(PLAN104_BENCHMARK.some(r=>r.operands[0].numerator===a&&r.operands[0].denominator===b&&r.operands[1].numerator===c&&r.operands[1].denominator===d)).toBe(true);
   expect(relations.join(',')).not.toContain('equal,equal,equal');
  });
 });
