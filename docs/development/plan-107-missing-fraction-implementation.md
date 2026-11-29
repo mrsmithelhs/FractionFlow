@@ -1,7 +1,7 @@
 ---
 id: plan-107
 title: Missing-Fraction Implementation
-status: in-progress
+status: delivered
 depends_on: [plan-98]
 gate: "Stop at Requirement 0 for orchestration approval before source changes. Rendered acceptance, default exposure and production release remain separate owner decisions."
 summary: Let learners enter a missing fraction in an additive equation and check it.
