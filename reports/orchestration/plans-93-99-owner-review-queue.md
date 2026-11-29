@@ -33,7 +33,7 @@ Use the live local FractionFlow app on port 5199. Each link starts at the first 
 | 100 · Multiply a fraction by a whole number | [Try the single structured answer](http://127.0.0.1:5199/FractionFlow/?review-wave=100-product). Check `0` wholes with `3/4`, then try later whole and mixed results. | Owner accepted the revised multiplication activity at `94bd8f7`. |
 | 100 · Find a fraction of a set | [Try Group counters](http://127.0.0.1:5199/FractionFlow/?review-wave=100-set). Compare `3/5` of 15 with `2/3` of 18 two problems later. | Owner accepted the revised set activity at `1f4477a`. Both Plan 100 activities have passed rendered owner review. |
 | 101 · Convert decimals and fractions | [Fraction to decimal](http://127.0.0.1:5199/FractionFlow/?review-wave=101-fd) and [decimal to fraction](http://127.0.0.1:5199/FractionFlow/?review-wave=101-df), both with optional worked examples. | Owner accepted both revised directions at `3bc4fcf`. |
-| 102 · Write an improper fraction | [Grouped bars](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) and [0–3 number line](http://127.0.0.1:5199/FractionFlow/?review-wave=102-line) appear after a correct Check. | On November 29, the owner preferred the grouped bars at review pin `3bc4fcf`. |
+| 102 · Write an improper fraction | [Grouped-bar explanation](http://127.0.0.1:5199/FractionFlow/?review-wave=102-group) after a correct Check. | Owner accepted the activity with grouped bars at `3bc4fcf`. |
 | 103 · Compare a sum with 1 | [Predict a fraction sum](http://127.0.0.1:5199/FractionFlow/?review-wave=103-benchmark). | Owner accepted the cue and explanation at `3bc4fcf`. |
 
 [Live Chrome captures](review-wave-evidence/live/) · [Independent verification](plans-100-103-rendered-review-goal.md#independent-rendered-verification) · [Integration report](review-wave-integration-progress.md) · [Plan 100 paired critique](plan-100-rendered-critique.md) · [Plans 101–103 paired critiques](plans-101-103-rendered-critiques.md)
@@ -64,7 +64,9 @@ On November 29 in FF Owner Review, the owner approved trying **Group counters**.
 
 On November 29 in FF Owner Review, the owner approved the optional worked example in both directions. At `3bc4fcf`, Help models a different value from the active problem, the forward grid shows the given fraction throughout, and the reverse grid appears for the given decimal after correct Check. The reverse Check sits below both fields. Orchestration verified all five values in both directions at 360px, 360px with 200% root text, and 1280px in live Chrome, including equivalent responses, Help focus and draft retention, corrected retry, the source shading, and direct Next. The revised activity awaits rendered acceptance. [Forward Help](../development/plan-101-finite-decimal-conversion/revision-fd-360-2-2.png) · [Reverse Help](../development/plan-101-finite-decimal-conversion/revision-df-360-2-2.png) · [Progress and verification](../development/plan-101-finite-decimal-conversion/progress.md)
 
-### Plan 102 presentation decision
+### Plan 102 rendered acceptance
+
+**Rendered decision.** On November 29 in FF Owner Review, the owner said, “I accept Plan 102’s improper-fraction activity with the grouped-bars explanation.” Rendered acceptance is recorded at `3bc4fcf4a0e90cacd52e58268107345207980c64`.
 
 On November 29 in FF Owner Review, the owner said, “I prefer the grouped bars for Plan 102.” This records the presentation preference at `3bc4fcf4a0e90cacd52e58268107345207980c64`. The owner also asked whether FractionFlow already lets learners construct improper or mixed notation from a number line above one. Plan 53 gives the notation and asks for placement. Plan 84 asks learners to recognize an equivalent notation and reveals the line after Check. Plan 58 asks for whole-plus-fraction construction with divided wholes. Those activities leave line-to-notation construction as a distinct task. [Plan 53](../../docs/development/plan-53-two-whole-number-line-location.md) · [Plan 58](../../docs/development/plan-58-whole-plus-fraction-construction.md) · [Plan 84](../../docs/development/plan-84-mixed-to-improper-number-line-bridge.md)
 
@@ -75,6 +77,10 @@ On November 29 in FF Owner Review, the owner requested a bounded design investig
 ### Plan 103 rendered acceptance
 
 On November 29 in FF Owner Review, the owner said, “The Plan 103 cue and explanation look good. I accept them.” Rendered acceptance is recorded at `3bc4fcf4a0e90cacd52e58268107345207980c64`. Chooser exposure, integration, and production release remain separate decisions.
+
+### Rendered review checkpoint
+
+As of November 29, the owner has accepted all rendered activities in Plans 100–103. Plan 102 uses the grouped-bars explanation for further integration planning. Catalog admission, ordinary practice integration, and production release each require their own decision. The line-to-notation investigation remains queued separately.
 
 ## Design review and decision record
 
