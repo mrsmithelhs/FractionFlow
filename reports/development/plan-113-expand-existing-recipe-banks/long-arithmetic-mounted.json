@@ -1,0 +1,677 @@
+{
+  "rows": [
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-01"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "nested-one-half-plus-three-eighths"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "two-thirds-plus-one-fourth"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-19"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-03"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-half-plus-one-third"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-10"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-identify-half-three-tenths-10"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-construct-half-fifth-10"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-05"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-third-plus-one-fourth"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-07"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "takeaway-8-5-minus-2"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-identify-five-sixths-one-third-6"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-05"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-construct-half-fifth-10"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-inspect-two-thirds-one-fourth-12"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-06"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-identify-three-fourths-one-half-4"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-24"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-13"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-construct-five-sixths-one-fourth-12"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-23"
+    },
+    {
+      "width": 1000,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-inspect-four-fifths-one-half-10"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-01"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "nested-one-half-plus-three-eighths"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "two-thirds-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-19"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-03"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-half-plus-one-third"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-10"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-identify-half-three-tenths-10"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-05"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-third-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-07"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "takeaway-8-5-minus-2"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-identify-five-sixths-one-third-6"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-05"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-inspect-two-thirds-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-06"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-identify-three-fourths-one-half-4"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-24"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-13"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-construct-five-sixths-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-23"
+    },
+    {
+      "width": 360,
+      "text": 1,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-inspect-four-fifths-one-half-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-01"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "nested-one-half-plus-three-eighths"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "two-thirds-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-19"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-03"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-half-plus-one-third"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-identify-half-three-tenths-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan35-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-05"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "one-third-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "add",
+      "id": "plan113-like-add-07"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "takeaway-8-5-minus-2"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-identify-five-sixths-one-third-6"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-05"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan40-inspect-two-thirds-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-06"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-identify-three-fourths-one-half-4"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-24"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-13"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-construct-five-sixths-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-takeaway-23"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "visual",
+      "operation": "subtract",
+      "id": "plan85-isolated-inspect-four-fifths-one-half-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-01"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "nested-one-half-plus-three-eighths"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "two-thirds-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-19"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-03"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "one-half-plus-one-third"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan35-identify-half-three-tenths-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan35-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-05"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "one-third-plus-one-fourth"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "add",
+      "id": "plan113-like-add-07"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "takeaway-8-5-minus-2"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan40-identify-five-sixths-one-third-6"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-takeaway-05"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan40-construct-half-fifth-10"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan40-inspect-two-thirds-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-takeaway-06"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-isolated-identify-three-fourths-one-half-4"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-takeaway-24"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-takeaway-13"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-isolated-construct-five-sixths-one-fourth-12"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-takeaway-23"
+    },
+    {
+      "width": 360,
+      "text": 2,
+      "view": "linear",
+      "operation": "subtract",
+      "id": "plan85-isolated-inspect-four-fifths-one-half-10"
+    }
+  ],
+  "overflows": []
+}

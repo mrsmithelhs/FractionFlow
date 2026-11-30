@@ -1,0 +1,1180 @@
+{
+  "rows": [
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 48,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Close help",
+          "x": 48,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(234, 241, 255)",
+          "textAlign": "start",
+          "expanded": true,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 48,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 62,
+          "w": 352,
+          "h": 48,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 64,
+          "w": 116,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 431,
+          "w": 352,
+          "h": 48,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 433,
+          "w": 87,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "H2",
+          "cls": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 62,
+          "w": 721,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "left",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 48,
+          "w": 142,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 190,
+          "w": 128,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 327,
+          "w": 88,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 190,
+          "w": 123,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "true",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 86,
+          "w": 88,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 190,
+          "w": 128,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 327,
+          "w": 88,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "width": 860,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 860,
+        "doc": 845,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 86,
+          "w": 672,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 86,
+          "w": 142,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 21,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Close help",
+          "x": 21,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": true,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 21,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 35,
+          "w": 275,
+          "h": 48,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 37,
+          "w": 91,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 35,
+          "w": 275,
+          "h": 48,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 37,
+          "w": 68,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "H2",
+          "cls": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 35,
+          "w": 275,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "left",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 21,
+          "w": 142,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 139,
+          "w": 104,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 35,
+          "w": 64,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 139,
+          "w": 99,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "true",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 35,
+          "w": 64,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 139,
+          "w": 104,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 35,
+          "w": 64,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "width": 360,
+      "scale": 1,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 35,
+          "w": 275,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 35,
+          "w": 118,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 33,
+          "w": 246,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Close help",
+          "x": 33,
+          "w": 232,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": true,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 33,
+          "w": 246,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 60,
+          "w": 226,
+          "h": 96,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 62,
+          "w": 74,
+          "h": 92,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "cls": "plan45-model-track",
+          "text": "",
+          "x": 60,
+          "w": 226,
+          "h": 96,
+          "bg": "rgb(241, 245, 249)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "SPAN",
+          "cls": "plan45-model-part is-shaded",
+          "text": "",
+          "x": 62,
+          "w": 56,
+          "h": 92,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "H2",
+          "cls": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 60,
+          "w": 226,
+          "h": 142,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "left",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 33,
+          "w": 279,
+          "h": 128,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 47,
+          "w": 206,
+          "h": 79,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 47,
+          "w": 196,
+          "h": 79,
+          "bg": "rgb(253, 254, 255)",
+          "textAlign": "center",
+          "expanded": "true",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 47,
+          "w": 206,
+          "h": 79,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "width": 360,
+      "scale": 2,
+      "view": "visual",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 47,
+          "w": 251,
+          "h": 142,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 47,
+          "w": 235,
+          "h": 85,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 33,
+          "w": 246,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Close help",
+          "x": 33,
+          "w": 232,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": true,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "SUMMARY",
+          "cls": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 33,
+          "w": 246,
+          "h": 88,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "start",
+          "expanded": false,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "H2",
+          "cls": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 60,
+          "w": 226,
+          "h": 142,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "left",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 33,
+          "w": 279,
+          "h": 128,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 47,
+          "w": 206,
+          "h": 79,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 47,
+          "w": 196,
+          "h": 79,
+          "bg": "rgb(254, 255, 255)",
+          "textAlign": "center",
+          "expanded": "true",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 47,
+          "w": 206,
+          "h": 79,
+          "bg": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-submit-btn",
+          "text": "Check",
+          "x": 47,
+          "w": 128,
+          "h": 77,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "width": 360,
+      "scale": 2,
+      "view": "linear",
+      "fit": {
+        "vp": 360,
+        "doc": 345,
+        "out": []
+      },
+      "data": [
+        {
+          "tag": "DIV",
+          "cls": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 47,
+          "w": 251,
+          "h": 142,
+          "bg": "rgb(241, 250, 244)",
+          "textAlign": "start",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 47,
+          "w": 235,
+          "h": 85,
+          "bg": "rgb(2, 132, 199)",
+          "textAlign": "center",
+          "focus": true
+        }
+      ]
+    }
+  ]
+}
