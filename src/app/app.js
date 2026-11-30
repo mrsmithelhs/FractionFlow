@@ -32,6 +32,7 @@ import { PLAN72_CONDITION, PLAN72_ID } from '../interaction/plan72-mixed-additio
 import { createPlan72Renderer } from '../render/plan72-mixed-addition.js';
 const isPlan72 = state => [PLAN72_ID, PLAN74_ID, PLAN78_ID, PLAN82_ID, PLAN84_ID].includes(state?.episodeDefinition?.id);
 import { projectEntryCapabilities } from './entry-projection.js';
+import { resolveMixedAdditionPreview } from './plan113-mixed-preview.js';
 const DOCUMENT_ROTATION_DAY = Math.floor(Date.now() / 86_400_000);
 import { createComparisonRecordController } from './comparison-record-controller.js';
 import { createComparisonRecordPanel } from './comparison-record-panel.js';
@@ -491,6 +492,7 @@ export function createFractionFlowApp({
   reviewStartIndex = 0,
   plan112Review = false,
   plan113Review = false,
+  mixedAdditionReview = false,
   stagedReview = null,
   missingReview = null,
   divisionReview = null,
@@ -502,6 +504,7 @@ export function createFractionFlowApp({
   if (!root) throw new Error('app root element is required');
   if (prototypeReview && (!import.meta.env.DEV || !Object.hasOwn(PLAN114_PREVIEW_TYPES,prototypeReview.mode) || !Number.isInteger(prototypeReview.sample) || prototypeReview.sample<1 || prototypeReview.sample>PLAN114_PREVIEW_TYPES[prototypeReview.mode].items.length || Object.keys(prototypeReview).sort().join(',')!=='mode,sample')) throw new TypeError('Invalid Plan 114 review');
   if (plan113Review && !import.meta.env.DEV) throw new TypeError('Plan 113 review requires development mode');
+  if (mixedAdditionReview && (!import.meta.env.DEV || !plan113Review || navigationMode !== 'direct' || entryMode !== 'compact' || suppliedInstance !== null)) throw new TypeError('Invalid mixed addition preview');
   if (stagedReview && (!import.meta.env.DEV || !['fd','df'].includes(stagedReview.direction) || !Number.isInteger(stagedReview.sample))) throw new TypeError('Invalid staged review');
   if (missingReview && (!import.meta.env.DEV || (missingReview.staged !== undefined && typeof missingReview.staged !== 'boolean') || !Number.isInteger(missingReview.sample) || missingReview.sample < 1 || missingReview.sample > 6)) throw new TypeError('Invalid missing fraction review');
   if (measureR2Review && (!import.meta.env.DEV || !Number.isInteger(measureR2Review.sample) || measureR2Review.sample < 1 || measureR2Review.sample > 9)) throw new TypeError('Invalid revised measuring review');
@@ -513,6 +516,8 @@ export function createFractionFlowApp({
   let selectedSupportLevel = getRegisteredSupportLevel(initialSupportLevelId);
   let selectedPracticeType = null;
   let activePracticeItemIndex = null;
+  const mixedSequence = mixedAdditionReview ? resolveMixedAdditionPreview(practiceTypes) : null;
+  let mixedCursor = null;
   let state = null;
   let currentScene = null;
   let visualView = true;
@@ -1034,11 +1039,19 @@ export function createFractionFlowApp({
         button.setAttribute('data-entry-role', role);
         return button;
       };
+      const isMixedAdditionType = type => mixedAdditionReview && ['sum-under-one', 'like-denominator-addition'].includes(type.id);
+      const makeMixedButton = role => {
+        const button = createButton({label: 'Add fractions', className: 'app-practice-choice', onClick: () => { if (shellActive()) launchMixedAddition(); }});
+        if (role === 'primary') button.classList.add('app-practice-button');
+        button.setAttribute('data-practice-type', 'mixed-addition-preview');
+        button.setAttribute('data-entry-role', role);
+        return button;
+      };
       if (projection.primary) {
         const featuredLabel = makeElement('p', 'app-featured-label');
         featuredLabel.textContent = 'Featured today';
         entryPage.appendChild(featuredLabel);
-        entryPage.appendChild(makePracticeButton(projection.primary.type, 'primary'));
+        entryPage.appendChild(isMixedAdditionType(projection.primary.type) ? makeMixedButton('primary') : makePracticeButton(projection.primary.type, 'primary'));
       }
 
       {
@@ -1061,8 +1074,11 @@ export function createFractionFlowApp({
         const section = makeElement('section', 'app-chooser-group');
         const heading = makeElement('h2'); heading.textContent = group.label; section.appendChild(heading);
         const list = makeElement('div', 'app-practice-list');
+        let mixedAdded = false;
         for (const capability of group.entries) {
-          if (capability.kind === 'practice') list.appendChild(makePracticeButton(capability.type, 'browse'));
+          if (capability.kind === 'practice' && isMixedAdditionType(capability.type)) {
+            if (!mixedAdded) { list.appendChild(makeMixedButton('browse')); mixedAdded = true; }
+          } else if (capability.kind === 'practice') list.appendChild(makePracticeButton(capability.type, 'browse'));
           else {
             sessionEntryButton = createButton({ label: 'Compare fractions, then find a distance', className: 'app-practice-choice', onClick: () => { if (shellActive()) startMagnitudeSession(); } });
             sessionEntryButton.setAttribute('data-session-entry', 'magnitude');
@@ -1489,6 +1505,7 @@ export function createFractionFlowApp({
 
   function launchEntryPractice(practiceType, options = {}) {
     if (!practiceType || !practiceTypes.includes(practiceType)) return;
+    mixedCursor = null;
     let prepared;
     try {
       entryTestHooks.prepare?.(practiceType);
@@ -1503,6 +1520,20 @@ export function createFractionFlowApp({
       setHidden(sessionEntryNotice, true);
       installFreshEpisode(practiceType, prepared.itemIndex, prepared.state, { ...options, entryLaunch: true });
     } catch {
+      recoverEntryDisplayFailure();
+    }
+  }
+
+  function launchMixedAddition() {
+    if (!mixedSequence) return;
+    try {
+      const first = mixedSequence[0];
+      const prepared = registeredItemEpisode(first.type, first.index);
+      clearFragment();
+      mixedCursor = 0;
+      installFreshEpisode(first.type, first.index, prepared.state, {focusEpisode: true, entryLaunch: true});
+    } catch {
+      mixedCursor = null;
       recoverEntryDisplayFailure();
     }
   }
@@ -1529,6 +1560,7 @@ export function createFractionFlowApp({
 
   function startPractice(practiceType, { focusEpisode = false, updateFragment = false } = {}) {
     if (!practiceType || !practiceTypes.includes(practiceType)) return;
+    mixedCursor = null;
     const injected = suppliedInstance !== null;
     const prepared = injected
       ? { state: createInitialState(suppliedInstance, practiceType, selectedCondition, selectedSupportLevel), itemIndex: null }
@@ -1556,6 +1588,15 @@ export function createFractionFlowApp({
   }
 
   function computeProgressionDescriptor() {
+    if (mixedCursor !== null && state && selectedPracticeType) {
+      const terminal = (state.status === 'active' && state.beat === 'resolve' && state.schedulePosition === state.beatSchedule.length - 1 && Boolean(state.established?.operation))
+        || (state.status === 'resolved' && state.beat === 'reflect' && Boolean(state.established?.reflection));
+      if (terminal) {
+        const generation = currentEpisodeGeneration, final = mixedCursor === mixedSequence.length - 1;
+        return {phase:'terminal-accepted', actionKind:final?'return':'advance', label:final?STRINGS.app.returnButton:STRINGS.app.nextProblemButton,
+          notice:final?STRINGS.app.problemsExhausted:null, onAction:()=>final?returnFromCompletedSet(generation):advanceMixedAddition(generation)};
+      }
+    }
     if ((state?.plan104 || state?.plan109staged || state?.plan107 || state?.plan107staged || state?.plan113Missing || state?.plan108division || state?.plan108measureR2 || state?.plan108measurePrototype || state?.plan108sharingPrototype) && selectedPracticeType && activePracticeItemIndex !== null && ((state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) ? state.status==='resolved' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
       const generation=currentEpisodeGeneration, hasNext=activePracticeItemIndex<selectedPracticeType.items.length-1;
       return {phase:'resolved-comparison',actionKind:hasNext?'advance':'return',label:hasNext?STRINGS.app.nextProblemButton:STRINGS.app.returnButton,notice:hasNext?null:STRINGS.app.problemsExhausted,onAction:()=>hasNext?advanceToNextItem(generation):returnFromCompletedSet(generation)};
@@ -1737,6 +1778,27 @@ export function createFractionFlowApp({
     }
   }
 
+  function advanceMixedAddition(generation) {
+    if (isTransitioning || generation !== currentEpisodeGeneration || mixedCursor === null) return;
+    const descriptor = computeProgressionDescriptor();
+    if (descriptor.actionKind !== 'advance') return;
+    isTransitioning = true;
+    try {
+      const completion = prepareProgressionTransaction({currentState:state, actionKind:'return'});
+      if (!completion.ok) throw new Error('Current episode is not complete');
+      const nextCursor = mixedCursor + 1, next = mixedSequence[nextCursor];
+      const prepared = registeredItemEpisode(next.type, next.index);
+      installFreshEpisode(next.type, next.index, prepared.state, {focusEpisode:true});
+      mixedCursor = nextCursor;
+      render();
+    } catch {
+      navigationRefusal = true;
+      navigationNotice.textContent = STRINGS.app.nextProblemUnavailable;
+      setHidden(navigationNotice, false);
+      render(); focusNavigationNotice();
+    } finally { isTransitioning = false; }
+  }
+
   function returnFromCompletedSet(capturedGeneration) {
     if (isTransitioning) return;
     if (capturedGeneration !== undefined && capturedGeneration !== currentEpisodeGeneration) return;
@@ -1761,6 +1823,7 @@ export function createFractionFlowApp({
   }
 
   function returnToEntry() {
+    mixedCursor = null;
     appRoot.querySelectorAll('.plan109-staged, .plan108-division').forEach(node=>node.remove());
     recordController?.retire();
     visualPlan59Renderer?.destroy(); linearPlan59Renderer?.destroy();
@@ -1805,6 +1868,7 @@ export function createFractionFlowApp({
   }
 
   function handleHashChange() {
+    mixedCursor = null;
     const practiceType = visiblePracticeTypeFromFragment();
     if (magnitudeSession) { clearFragment(); askSessionExit(practiceType); return; }
     const episode = appRoot?.querySelector('.app-episode');
