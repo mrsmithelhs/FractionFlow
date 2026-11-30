@@ -28,6 +28,13 @@ async function runHouseMigration({ browser, base }) {
       assert.ok(x.doc <= x.vp && !x.bad.length, `${label}/${JSON.stringify(spec)} ${JSON.stringify(x)}`);
     }
     async function primary(button) {
+      await page.mouse.move(1, 1);
+      const element = await button.elementHandle();
+      await page.waitForFunction(
+        (node) => getComputedStyle(node).backgroundColor === "rgb(2, 132, 199)",
+        element,
+        { timeout: 1500 },
+      );
       assert.equal(await button.evaluate((e) => getComputedStyle(e).backgroundColor), "rgb(2, 132, 199)");
     }
     async function toggle(area2) {
