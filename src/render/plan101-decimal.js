@@ -38,7 +38,7 @@ export function mountPlan101(root, identity, onNext = () => {}, options = {}) {
     if(result?.status === 'malformed') status.textContent=task.direction === 'fraction-to-decimal' ? 'Enter a decimal with digits on both sides of the dot.' : 'Use whole numbers. The denominator must be greater than zero.';
     if(result?.status === 'unequal') status.textContent='Not quite. Try again.';
     root.append(status);
-    const help=button(state.help?'Close help':'Help',()=>send({type:'help'})); help.classList.add('fraction-control','app-secondary-button'); root.append(help);
+    const help=button(state.help?'Close help':'Help',()=>send({type:'help'})); help.classList.add('fraction-control','app-secondary-button'); help.setAttribute('aria-expanded',String(state.help)); root.append(help);
     if (state.help) {
       const section=document.createElement('section'); section.setAttribute('aria-label','Help');
       const example=display.example; const unit=example.places===10?'tenths':'hundredths'; const place=example.places===10?'first':'second';

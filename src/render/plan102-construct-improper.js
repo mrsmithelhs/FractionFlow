@@ -15,7 +15,7 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
   const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;input.disabled=state.result?.status==='correct';input.oninput=()=>{const intent={type:'edit',value:input.value};state=options.applyIntent?options.applyIntent(intent):applyPlan102(state,intent);root.querySelector('[role=status]').textContent='';};
   const denominator=document.createElement('span');denominator.className='p102-denominator';denominator.setAttribute('aria-hidden','true');denominator.textContent=d;fraction.append(label,input,denominator);form.append(fraction);
   const check=document.createElement('button');check.classList.add('fraction-control','control-btn');check.textContent='Check';check.disabled=state.result?.status==='correct';form.append(check);content.append(form);
-  content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.classList.add('fraction-control','app-secondary-button');help.dataset.help='';content.append(help);
+  content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.classList.add('fraction-control','app-secondary-button');help.setAttribute('aria-expanded',String(state.help));help.dataset.help='';content.append(help);
   if(state.help){const p=document.createElement('p');p.textContent=`One whole has ${d} equal ${scene.unit}.`;content.append(p);}}
   status.textContent=({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:'Not quite. Try again.',correct:"That's right."})[state.result?.status]||'';
   status.classList.toggle('plan50-success',state.result?.status==='correct');
