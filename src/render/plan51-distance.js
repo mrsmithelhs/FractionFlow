@@ -113,7 +113,7 @@ export function renderPlan51Distance(container, scene, options) {
       append(wrap, input); append(form, wrap);
     }
   }
-  const check = el('button', 'app-primary-button', 'Check'); check.type = 'submit'; append(form, check);
+  const check = el('button', 'fraction-control control-btn', 'Check'); check.type = 'submit'; append(form, check);
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (d.stage === 'compare') options.action({ type: 'submit-distance-comparison', proposed: options.draft.relation });

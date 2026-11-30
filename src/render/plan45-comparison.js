@@ -149,7 +149,7 @@ function makeConstruction(comparison, callbacks) {
   }
   if (work.recovery === 'dependent-work-cleared') { const notice = element('p'); notice.setAttribute('role', 'status'); notice.textContent = 'Choose a new denominator. Your earlier renaming was cleared.'; append(form, notice); }
   append(form, input);
-  const check = element('button', 'app-secondary-button'); check.type = 'submit'; check.textContent = 'Check'; append(form, check);
+  const check = element('button', 'fraction-control control-btn'); check.type = 'submit'; check.textContent = 'Check'; append(form, check);
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (!/^(0|[1-9][0-9]{0,29})$/.test(input.value)) { input.setCustomValidity?.('Enter a whole number.'); input.reportValidity?.(); return; }
@@ -346,7 +346,7 @@ export function createPlan45ComparisonRenderer({
     });
     append(group, options);
     append(response, group);
-    const check = element('button', 'app-primary-button plan45-check-button');
+    const check = element('button', 'fraction-control control-btn plan45-check-button');
     check.type = 'submit';
     check.setAttribute('data-plan45-focus-key', 'check');
     check.textContent = STRINGS.plan45.check;

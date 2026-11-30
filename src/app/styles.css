@@ -989,10 +989,18 @@ body,
   min-height: 2.75rem;
   display: inline-flex;
   align-items: center;
-  color: var(--app-accent);
-  font-weight: 700;
+  box-sizing: border-box;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid var(--app-border);
+  border-radius: 0.375rem;
+  background: var(--app-surface);
+  color: var(--app-ink);
+  font-weight: 600;
   cursor: pointer;
 }
+.plan45-help-summary::-webkit-details-marker { display: none; }
+.plan45-help-summary:hover { border-color: var(--app-accent); background: var(--app-accent-soft); }
+.plan45-help-summary:focus-visible { outline: 3px solid var(--ff-color-border-focus); outline-offset: 2px; }
 
 .plan45-help-choices {
   display: flex;
@@ -1112,7 +1120,9 @@ body,
 .plan51-between { outline: 3px solid #5948a2; outline-offset: -3px; }
 .plan51-distance .plan45-model-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; width: 100%; }
 .plan51-distance button { min-height: 44px; padding: 0.6rem 1rem; border: 1px solid var(--app-border); border-radius: 0.5rem; background: var(--app-surface); color: var(--app-ink); font: inherit; font-weight: 700; cursor: pointer; }
-.plan51-distance button[type="submit"], .plan51-distance .plan51-next { background: var(--app-accent); color: white; }
+.plan51-distance button[type="submit"] { background: var(--ff-btn-primary-bg); color: var(--ff-btn-primary-text); border-color: var(--ff-btn-primary-bg); }
+.plan51-distance button[type="submit"]:hover { background: var(--ff-btn-primary-hover); }
+.plan51-distance .plan51-next { background: var(--app-accent); color: white; }
 .plan51-distance .plan45-help { display: grid; gap: 0.5rem; }
 .plan53-tray { min-height: 64px; padding: 8px; border: 1px dashed #6b7c85; border-radius: 8px; }
 .plan53-frame, .plan53-bars { margin-inline: max(28px, 2em); }
