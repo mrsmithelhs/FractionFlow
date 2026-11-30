@@ -1,4 +1,5 @@
 import '../../../src/app/styles.css';import '../../../src/styles/render.css';
+import {withinReviewEnvelope,checkRenderedReviewFit} from './short-visit-fit.js';
 import {createFractionFlowApp} from '../../../src/app/app.js';import {makeReviewVisits,restoreReviewVisit} from './short-visit-policy.js';
 if(!import.meta.env.DEV)throw new Error('Review preview requires Vite development mode');
 const params=new URLSearchParams(location.search),raw=params.get('seed');if(raw!==null&&!/^\d+$/.test(raw))throw new TypeError('Invalid review seed');
@@ -13,13 +14,17 @@ const root=document.querySelector('#app'),dialog=document.querySelector('#layout
 const noRecord={read:async()=>null,enable:async()=>null,stop:async()=>null,clear:async()=>null,record:async()=>null,reset:async()=>null,close(){}};
 const app=createFractionFlowApp({root,practiceTypes:visits.map(v=>v.type),presentationMode:'instant-test',sessionTestHooks:{recordStorage:noRecord}}).mount();
 root.querySelectorAll('[data-session-entry],#fractionflow-session-cue,.comparison-record-panel').forEach(e=>e.remove());
-const exact=()=>innerHeight===740&&(innerWidth===360||innerWidth===1093)&&getComputedStyle(document.documentElement).fontSize==='16px';
-const measured=()=>{if(!exact())return false;const host=root.querySelector('.app-visual-view:not([hidden]),.app-linear-view:not([hidden])'),w=host?.getBoundingClientRect().width;const expected=innerWidth===360?295:955.8125;return Number.isFinite(w)&&Math.abs(w-expected)<=.1;};
-let previousFocus=null;function refuse(){if(dialog.open)return;previousFocus=document.activeElement;document.querySelector('#recovery-detail').textContent=(active()?'Your problem is still here. ':'')+'Use 360 × 740 or 1093 × 740 at normal text size to try this preview.';dialog.showModal();}
+const envelope=()=>withinReviewEnvelope({width:innerWidth,height:innerHeight,font:Number.parseFloat(getComputedStyle(document.documentElement).fontSize)});
+const measured=()=>checkRenderedReviewFit(root).ok;
+let previousFocus=null;function refuse(){if(dialog.open)return;previousFocus=document.activeElement;document.querySelector('#recovery-detail').textContent=(active()?'Your problem is still here. ':'')+'Adjust the window or text size, then check again.';dialog.showModal();}
 function active(){return !!app.getState()&&!root.querySelector('.app-episode')?.hasAttribute('hidden');}
 function syncNew(){newVisit.hidden=active();}
-window.addEventListener('resize',()=>{if(active()&&!measured())refuse();});
-dialog.addEventListener('cancel',e=>e.preventDefault());document.querySelector('#recheck-layout').addEventListener('click',()=>{if(!(active()?measured():exact())){notice.textContent='This window size hasn’t been checked.';return;}notice.textContent='';dialog.close();if(previousFocus?.isConnected)previousFocus.focus();});document.querySelector('#recovery-exit').addEventListener('click',()=>{dialog.close();root.querySelector('.app-return-button').click();syncNew();});
-root.addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;const launch=button.matches('[data-practice-type]'),next=button.closest('.plan74-result,.plan78-result,.plan82-result'),back=button.matches('.app-return-button');if(back){queueMicrotask(syncNew);return;}if(!launch&&!next)return;if(!exact()||(next&&!measured())){event.preventDefault();event.stopImmediatePropagation();refuse();return;}queueMicrotask(()=>{syncNew();if(active()&&!measured())refuse();});},true);
+function recheckActive(){if(active()&&!measured())refuse();}
+window.addEventListener('resize',recheckActive);
+new ResizeObserver(recheckActive).observe(root);
+let pending=false;new MutationObserver(()=>{if(pending)return;pending=true;queueMicrotask(()=>{pending=false;recheckActive();});}).observe(root,{subtree:true,childList:true,attributes:true,characterData:true});
+dialog.addEventListener('cancel',e=>e.preventDefault());document.querySelector('#recheck-layout').addEventListener('click',()=>{if(!(active()?measured():envelope())){notice.textContent='The layout still needs more room.';return;}notice.textContent='';dialog.close();if(previousFocus?.isConnected)previousFocus.focus();else if(active())root.querySelector('.app-episode')?.focus();});document.querySelector('#recovery-exit').addEventListener('click',()=>{dialog.close();root.querySelector('.app-return-button').click();syncNew();});
+root.addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;const launch=button.matches('[data-practice-type]'),next=button.closest('.plan74-result,.plan78-result,.plan82-result'),back=button.matches('.app-return-button');if(back){queueMicrotask(syncNew);return;}if(!launch&&!next){if(active()&&!measured()){event.preventDefault();event.stopImmediatePropagation();refuse();}return;}if(!envelope()||!measured()){event.preventDefault();event.stopImmediatePropagation();refuse();return;}queueMicrotask(()=>{syncNew();if(active()&&!measured())refuse();});},true);
+root.addEventListener('keydown',event=>{if(active()&&!measured()){event.preventDefault();event.stopImmediatePropagation();refuse();}},true);
 newVisit.addEventListener('click',()=>{if(!active())location.href=location.pathname;});
-window.shortReviewDiagnostics=()=>({seed,manifests:visits.map(v=>structuredClone(v.manifest)),fit:measured(),state:app.getState()});
+window.shortReviewDiagnostics=()=>({seed,manifests:visits.map(v=>structuredClone(v.manifest)),fit:measured(),fitResult:checkRenderedReviewFit(root),state:app.getState()});
