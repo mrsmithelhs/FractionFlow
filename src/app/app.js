@@ -1466,6 +1466,8 @@ export function createFractionFlowApp({
     resetEpisodeUiState();
     const episodeEl = appRoot.querySelector('.app-episode');
     if (episodeEl) {
+      if (mixedCursor !== null) episodeEl.setAttribute('data-mixed-addition-preview', '');
+      else episodeEl.removeAttribute('data-mixed-addition-preview');
       const definition = state?.episodeDefinition;
       if (definition?.id === 'phase-3-like-denominator-addition' && definition.revision === '2') {
         episodeEl.setAttribute('data-episode-definition', 'phase-3-like-denominator-addition@2');
@@ -1552,6 +1554,7 @@ export function createFractionFlowApp({
     state = selectedPracticeType = activePracticeItemIndex = null;
     visualHost.replaceChildren(); linearHost.replaceChildren();
     appRoot.querySelector('.app-episode')?.removeAttribute('data-episode-definition');
+    appRoot.querySelector('.app-episode')?.removeAttribute('data-mixed-addition-preview');
     setHidden(appRoot.querySelector('.app-episode'), true); setHidden(entryPage, false);
     clearFragment(); closeDisplayMenu(); updateSupportMetadata();
     sessionEntryNotice.textContent = 'This practice could not be displayed. Please try again or choose another practice.';
@@ -1855,6 +1858,7 @@ export function createFractionFlowApp({
     if (episodeEl) {
       episodeEl.removeAttribute('data-current-item-id');
       episodeEl.removeAttribute('data-episode-definition');
+      episodeEl.removeAttribute('data-mixed-addition-preview');
       setHidden(episodeEl, true);
     }
     setHidden(entryPage, false);
@@ -1869,6 +1873,7 @@ export function createFractionFlowApp({
 
   function handleHashChange() {
     mixedCursor = null;
+    appRoot.querySelector('.app-episode')?.removeAttribute('data-mixed-addition-preview');
     const practiceType = visiblePracticeTypeFromFragment();
     if (magnitudeSession) { clearFragment(); askSessionExit(practiceType); return; }
     const episode = appRoot?.querySelector('.app-episode');

@@ -17,6 +17,23 @@
   font-family: var(--ff-font-family);
 }
 
+/* The mixed review contains unlike episodes with the same narrow fit needs. */
+@media (max-width: 480px) {
+  .app-episode[data-mixed-addition-preview] { min-width: 0; padding: 8px; }
+  .app-episode[data-mixed-addition-preview] .episode-beat-container,
+  .app-episode[data-mixed-addition-preview] .accessible-linear-path { min-width: 0; padding: 0; }
+  .app-episode[data-mixed-addition-preview] .active-beat-section,
+  .app-episode[data-mixed-addition-preview] .linear-context-section { min-width: 0; padding: 12px; }
+  .app-episode[data-mixed-addition-preview] .render-symbolic-section { min-width: 0; padding: 8px; }
+  .app-episode[data-mixed-addition-preview] .symbolic-expression {
+    display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%; gap: 0.25rem;
+  }
+  .app-episode[data-mixed-addition-preview] .fraction-control {
+    max-width: 100%; min-height: 44px; white-space: normal; overflow-wrap: anywhere; padding-inline: 0.5rem;
+  }
+  .app-episode[data-mixed-addition-preview] .nested-side-choice { flex: 1 0 100%; }
+}
+
 .review-wave { max-width: 52rem; }
 .review-wave-header { font-weight: 700; margin-bottom: 2rem; }
 .review-wave-episode { min-width: 0; }

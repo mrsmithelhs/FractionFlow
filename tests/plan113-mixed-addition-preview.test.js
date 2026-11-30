@@ -16,6 +16,7 @@ test('preview traverses canonical identities and replay, then returns; the sampl
   expect(root.querySelector('[data-entry-role="browse"][data-practice-type="like-denominator-addition"]')).toBeNull();
   expect(root.querySelector('[data-entry-role="browse"][data-practice-type="sum-under-one"]')).toBeNull();
   root.querySelector('[data-practice-type="mixed-addition-preview"]').click();
+  expect(root.querySelector('.app-episode').hasAttribute('data-mixed-addition-preview')).toBe(true);
   app.dispatch({type:'acknowledge-encounter'});
   app.dispatch({type:'submit-notice',matchesUnits:false});
   expect(app.getState().beat).toBe('notice');
@@ -38,6 +39,7 @@ test('preview traverses canonical identities and replay, then returns; the sampl
    if(i===0) {button.click();expect(root.querySelector('.app-episode').getAttribute('data-current-item-id')).toBe(seq[1].type.items[seq[1].index].id);}
   }
   expect(root.querySelector('.app-entry-page').hasAttribute('hidden')).toBe(false);
+  expect(root.querySelector('.app-episode').hasAttribute('data-mixed-addition-preview')).toBe(false);
  } finally {app.destroy();teardownMockDOM();}
 });
 test('resolver rejects missing or duplicate source identities',()=>{
