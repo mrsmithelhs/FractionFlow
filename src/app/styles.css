@@ -1323,3 +1323,39 @@ body,
 .plan107-staged .p107-rename { flex-wrap:wrap; }
 .plan107-staged .p107-stage-group > label { display:flex; flex-direction:column; align-items:flex-start; max-width:100%; }
 .plan107-staged .p107-stage-group > label input { width:8rem; max-width:100%; box-sizing:border-box; }
+
+/* Plan 113 like-addition rev2: preserve readable equation and controls at narrow widths. */
+@media (max-width: 480px) {
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] {
+    min-width: 0;
+    padding: 8px;
+  }
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .episode-beat-container,
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .accessible-linear-path {
+    min-width: 0;
+    padding: 0;
+  }
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .active-beat-section,
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .linear-context-section {
+    min-width: 0;
+    padding: 12px;
+  }
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .render-symbolic-section {
+    min-width: 0;
+    padding: 8px;
+  }
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .symbolic-expression {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
+    gap: 0.25rem;
+  }
+  .app-episode[data-episode-definition="phase-3-like-denominator-addition@2"] .fraction-control {
+    max-width: 100%;
+    min-height: 44px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding-inline: 0.5rem;
+  }
+}

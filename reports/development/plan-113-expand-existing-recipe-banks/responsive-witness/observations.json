@@ -1,0 +1,1762 @@
+{
+  "method": "held chooser, real browser; root CSS font-size enlargement, not browser zoom",
+  "item": "plan113-like-add-19",
+  "rows": [
+    {
+      "sample": {
+        "name": "narrow",
+        "width": 360,
+        "height": 740,
+        "scale": 1,
+        "view": "visual"
+      },
+      "stages": [
+        {
+          "stage": "encounter",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 121.5,
+              "right": 156.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 160.15625,
+              "right": 184.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 188.828125,
+              "right": 223.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 35,
+              "right": 310,
+              "width": 275,
+              "height": 44,
+              "scroll": 273,
+              "client": 273,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 121.5,
+              "right": 156.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 160.15625,
+              "right": 184.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 188.828125,
+              "right": 223.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 35,
+              "right": 165.09375,
+              "width": 130.09375,
+              "height": 44,
+              "scroll": 128,
+              "client": 128,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 35,
+              "right": 190.8125,
+              "width": 155.8125,
+              "height": 44,
+              "scroll": 154,
+              "client": 154,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice-recovery",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 121.5,
+              "right": 156.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 160.15625,
+              "right": 184.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 188.828125,
+              "right": 223.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 35,
+              "right": 165.09375,
+              "width": 130.09375,
+              "height": 44,
+              "scroll": 128,
+              "client": 128,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 35,
+              "right": 190.8125,
+              "width": 155.8125,
+              "height": 44,
+              "scroll": 154,
+              "client": 154,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "wrong-operation",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 121.5,
+              "right": 156.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 160.15625,
+              "right": 184.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 188.828125,
+              "right": 223.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-submit-btn",
+              "left": 35,
+              "right": 99.03125,
+              "width": 64.03125,
+              "height": 44,
+              "scroll": 64,
+              "client": 64,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control app-secondary-button",
+              "left": 35,
+              "right": 310,
+              "width": 275,
+              "height": 44,
+              "scroll": 273,
+              "client": 273,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "accepted",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 87.84375,
+              "right": 122.5,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 126.5,
+              "right": 151.171875,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 155.171875,
+              "right": 189.828125,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 193.828125,
+              "right": 218.5,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 222.5,
+              "right": 257.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "active-beat-header house-success",
+              "left": 35,
+              "right": 310,
+              "width": 275,
+              "height": 72,
+              "scroll": 273,
+              "client": 273,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-control control-action-btn",
+              "left": 35,
+              "right": 310,
+              "width": 275,
+              "height": 44,
+              "scroll": 271,
+              "client": 271,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "next",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 21,
+              "right": 264,
+              "width": 243,
+              "height": 44,
+              "scroll": 239,
+              "client": 239,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 134.828125,
+              "right": 156.15625,
+              "width": 21.328125,
+              "height": 56.78125,
+              "scroll": 21,
+              "client": 21,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 160.15625,
+              "right": 184.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 188.828125,
+              "right": 210.15625,
+              "width": 21.328125,
+              "height": 56.78125,
+              "scroll": 21,
+              "client": 21,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 35,
+              "right": 310,
+              "width": 275,
+              "height": 44,
+              "scroll": 273,
+              "client": 273,
+              "tag": "BUTTON"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "sample": {
+        "name": "narrow-enlarged",
+        "width": 360,
+        "height": 740,
+        "scale": 2,
+        "view": "visual"
+      },
+      "stages": [
+        {
+          "stage": "encounter",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice-recovery",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "wrong-operation",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-submit-btn",
+              "left": 47,
+              "right": 175.046875,
+              "width": 128.046875,
+              "height": 77,
+              "scroll": 128,
+              "client": 128,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control app-secondary-button",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "accepted",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 109.1875,
+              "right": 158.515625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 166.515625,
+              "right": 235.8125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "active-beat-header house-success",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 233.9375,
+              "scroll": 249,
+              "client": 249,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-control control-action-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 81,
+              "scroll": 247,
+              "client": 247,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "next",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 33,
+              "right": 192,
+              "width": 159,
+              "height": 88,
+              "scroll": 155,
+              "client": 155,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 97.171875,
+              "right": 139.828125,
+              "width": 42.65625,
+              "height": 109.59375,
+              "scroll": 43,
+              "client": 43,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 247.8125,
+              "width": 42.65625,
+              "height": 109.59375,
+              "scroll": 43,
+              "client": 43,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "sample": {
+        "name": "linear-enlarged",
+        "width": 360,
+        "height": 740,
+        "scale": 2,
+        "view": "linear"
+      },
+      "stages": [
+        {
+          "stage": "encounter",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice-recovery",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 116,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "wrong-operation",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-submit-btn",
+              "left": 47,
+              "right": 175.046875,
+              "width": 128.046875,
+              "height": 77,
+              "scroll": 128,
+              "client": 128,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control app-secondary-button",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "accepted",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 70.53125,
+              "right": 139.828125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 274.453125,
+              "width": 69.296875,
+              "height": 109.59375,
+              "scroll": 69,
+              "client": 69,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "active-beat-header house-success",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 233.9375,
+              "scroll": 249,
+              "client": 249,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-control control-action-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 81,
+              "scroll": 247,
+              "client": 247,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "next",
+          "viewport": 360,
+          "scroll": 345,
+          "bounds": [
+            {
+              "kind": "symbolic-fraction",
+              "left": 97.171875,
+              "right": 139.828125,
+              "width": 42.65625,
+              "height": 109.59375,
+              "scroll": 43,
+              "client": 43,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 147.828125,
+              "right": 197.15625,
+              "width": 49.328125,
+              "height": 64,
+              "scroll": 49,
+              "client": 49,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 205.15625,
+              "right": 247.8125,
+              "width": 42.65625,
+              "height": 109.59375,
+              "scroll": 43,
+              "client": 43,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 47,
+              "right": 298,
+              "width": 251,
+              "height": 79,
+              "scroll": 249,
+              "client": 249,
+              "tag": "BUTTON"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "sample": {
+        "name": "desktop",
+        "width": 1280,
+        "height": 800,
+        "scale": 1,
+        "view": "visual"
+      },
+      "stages": [
+        {
+          "stage": "encounter",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 573.5,
+              "right": 608.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 620.15625,
+              "right": 644.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 656.828125,
+              "right": 691.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 286.5,
+              "right": 978.5,
+              "width": 692,
+              "height": 44,
+              "scroll": 690,
+              "client": 690,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 573.5,
+              "right": 608.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 620.15625,
+              "right": 644.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 656.828125,
+              "right": 691.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 286.5,
+              "right": 440.59375,
+              "width": 154.09375,
+              "height": 44,
+              "scroll": 152,
+              "client": 152,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 452.59375,
+              "right": 632.40625,
+              "width": 179.8125,
+              "height": 44,
+              "scroll": 178,
+              "client": 178,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "notice-recovery",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 573.5,
+              "right": 608.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 620.15625,
+              "right": 644.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 656.828125,
+              "right": 691.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 286.5,
+              "right": 440.59375,
+              "width": 154.09375,
+              "height": 44,
+              "scroll": 152,
+              "client": 152,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control control-choice-btn",
+              "left": 452.59375,
+              "right": 632.40625,
+              "width": 179.8125,
+              "height": 44,
+              "scroll": 178,
+              "client": 178,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "wrong-operation",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 573.5,
+              "right": 608.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 620.15625,
+              "right": 644.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 656.828125,
+              "right": 691.484375,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-submit-btn",
+              "left": 286.5,
+              "right": 374.53125,
+              "width": 88.03125,
+              "height": 44,
+              "scroll": 88,
+              "client": 88,
+              "tag": "BUTTON"
+            },
+            {
+              "kind": "fraction-control app-secondary-button",
+              "left": 286.5,
+              "right": 978.5,
+              "width": 692,
+              "height": 44,
+              "scroll": 690,
+              "client": 690,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "accepted",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 531.84375,
+              "right": 566.5,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 578.5,
+              "right": 603.171875,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 615.171875,
+              "right": 649.828125,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 661.828125,
+              "right": 686.5,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 698.5,
+              "right": 733.15625,
+              "width": 34.65625,
+              "height": 56.78125,
+              "scroll": 35,
+              "client": 35,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "active-beat-header house-success",
+              "left": 286.5,
+              "right": 978.5,
+              "width": 692,
+              "height": 49,
+              "scroll": 690,
+              "client": 690,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-control control-action-btn",
+              "left": 286.5,
+              "right": 978.5,
+              "width": 692,
+              "height": 44,
+              "scroll": 688,
+              "client": 688,
+              "tag": "BUTTON"
+            }
+          ]
+        },
+        {
+          "stage": "next",
+          "viewport": 1280,
+          "scroll": 1265,
+          "bounds": [
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "fraction-bar-track fraction-bar-track-persistent",
+              "left": 264.5,
+              "right": 940.5,
+              "width": 676,
+              "height": 44,
+              "scroll": 672,
+              "client": 672,
+              "tag": "DIV"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 586.828125,
+              "right": 608.15625,
+              "width": 21.328125,
+              "height": 56.78125,
+              "scroll": 21,
+              "client": 21,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-operator",
+              "left": 620.15625,
+              "right": 644.828125,
+              "width": 24.671875,
+              "height": 32,
+              "scroll": 25,
+              "client": 25,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "symbolic-fraction",
+              "left": 656.828125,
+              "right": 678.15625,
+              "width": 21.328125,
+              "height": 56.78125,
+              "scroll": 21,
+              "client": 21,
+              "tag": "SPAN"
+            },
+            {
+              "kind": "fraction-control control-btn",
+              "left": 286.5,
+              "right": 978.5,
+              "width": 692,
+              "height": 44,
+              "scroll": 690,
+              "client": 690,
+              "tag": "BUTTON"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

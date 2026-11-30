@@ -632,6 +632,7 @@ export function createFractionFlowApp({
     state = null; selectedPracticeType = null; activePracticeItemIndex = null;
     visualComparisonRenderer = null; linearComparisonRenderer = null;
     visualHost.replaceChildren(); linearHost.replaceChildren();
+    appRoot.querySelector('.app-episode')?.removeAttribute('data-episode-definition');
     setHidden(appRoot.querySelector('.app-episode'), true); setHidden(entryPage, false);
     updateSupportMetadata(); clearFragment(); closeDisplayMenu();
     sessionEntryNotice.textContent = 'This practice could not be displayed. Please try again or choose another practice.';
@@ -1448,6 +1449,12 @@ export function createFractionFlowApp({
     }
     resetEpisodeUiState();
     const episodeEl = appRoot.querySelector('.app-episode');
+    if (episodeEl) {
+      const definition = state?.episodeDefinition;
+      if (definition?.id === 'phase-3-like-denominator-addition' && definition.revision === '2') {
+        episodeEl.setAttribute('data-episode-definition', 'phase-3-like-denominator-addition@2');
+      } else episodeEl.removeAttribute('data-episode-definition');
+    }
     const currentItem = practiceType?.items?.[itemIndex];
     if (episodeEl && currentItem) {
       episodeEl.setAttribute('data-current-item-id', currentItem.id);
@@ -1513,6 +1520,7 @@ export function createFractionFlowApp({
     visualPlan53Renderer = linearPlan53Renderer = visualPlan58Renderer = linearPlan58Renderer = visualPlan59Renderer = linearPlan59Renderer = null;
     state = selectedPracticeType = activePracticeItemIndex = null;
     visualHost.replaceChildren(); linearHost.replaceChildren();
+    appRoot.querySelector('.app-episode')?.removeAttribute('data-episode-definition');
     setHidden(appRoot.querySelector('.app-episode'), true); setHidden(entryPage, false);
     clearFragment(); closeDisplayMenu(); updateSupportMetadata();
     sessionEntryNotice.textContent = 'This practice could not be displayed. Please try again or choose another practice.';
@@ -1783,6 +1791,7 @@ export function createFractionFlowApp({
     const episodeEl = appRoot.querySelector('.app-episode');
     if (episodeEl) {
       episodeEl.removeAttribute('data-current-item-id');
+      episodeEl.removeAttribute('data-episode-definition');
       setHidden(episodeEl, true);
     }
     setHidden(entryPage, false);
