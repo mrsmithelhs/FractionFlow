@@ -44,12 +44,13 @@ const prototypeReview = parsePlan114Preview(params, import.meta.env.DEV);
 const review113 = import.meta.env.DEV && params.get('review-plan113') === '1';
 const mixedAdditionReview = review113 && params.get('review-mixed-addition') === '1';
 const housePairReview = review113 && params.get('review-house-pair') === '1';
+const longArithmeticReview = review113 && params.get('review-long-arithmetic') === '1';
 const review112 = import.meta.env.DEV && params.get('review-plan112') === '1';
 const review104 = import.meta.env.DEV && new URLSearchParams(location.search).get('review-plan104') === '1';
 const sample = Number(new URLSearchParams(location.search).get('sample') ?? '1');
 const reviewStartIndex = (review104 || review112 || review113) && Number.isInteger(sample) && sample>=1 && sample<=(review113 ? 36 : review112 ? 36 : 30) ? sample-1 : 0;
 const reviewTypes = review113 ? (await import('./plan113-catalog.js')).PLAN113_TYPES : review112 ? (await import('./plan112-catalog.js')).PLAN112_TYPES : review104 ? [...(await import('./practice-types.js')).PRACTICE_TYPES,...(await import('../interaction/plan104-registry.js')).PLAN104_TYPES] : undefined;
-createFractionFlowApp({ root, ...(prototypeReview ? {prototypeReview} : {}), ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(divisionReview ? {divisionReview} : {}), ...(measureR2Review ? {measureR2Review} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex,plan112Review:review112 || review113,plan113Review:review113,mixedAdditionReview,housePairReview} : {}), practiceRecordHooks: {
+createFractionFlowApp({ root, ...(prototypeReview ? {prototypeReview} : {}), ...(stagedReview ? {stagedReview} : {}), ...(missingReview ? {missingReview} : {}), ...(divisionReview ? {divisionReview} : {}), ...(measureR2Review ? {measureR2Review} : {}), ...(reviewTypes ? {practiceTypes:reviewTypes,reviewStartIndex,plan112Review:review112 || review113,plan113Review:review113,mixedAdditionReview,housePairReview,longArithmeticReview} : {}), practiceRecordHooks: {
   ...practiceRecord.hooks,
   mountPracticeRecord(host, onClear) { panel = createPlan92RecordPanel({ root: host, bridge: practiceRecord.bridge, onClear }); void panel.refresh(); },
   setPracticeRecordNotice: handler => practiceRecord.setNotice(handler),

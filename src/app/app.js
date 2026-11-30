@@ -32,7 +32,7 @@ import { PLAN72_CONDITION, PLAN72_ID } from '../interaction/plan72-mixed-additio
 import { createPlan72Renderer } from '../render/plan72-mixed-addition.js';
 const isPlan72 = state => [PLAN72_ID, PLAN74_ID, PLAN78_ID, PLAN82_ID, PLAN84_ID].includes(state?.episodeDefinition?.id);
 import { projectEntryCapabilities } from './entry-projection.js';
-import { resolveMixedAdditionPreview } from './plan113-mixed-preview.js';
+import { resolveMixedAdditionPreview, resolveLongArithmeticPreview } from './plan113-mixed-preview.js';
 const DOCUMENT_ROTATION_DAY = Math.floor(Date.now() / 86_400_000);
 import { createComparisonRecordController } from './comparison-record-controller.js';
 import { createComparisonRecordPanel } from './comparison-record-panel.js';
@@ -494,6 +494,7 @@ export function createFractionFlowApp({
   plan113Review = false,
   mixedAdditionReview = false,
   housePairReview = false,
+  longArithmeticReview = false,
   stagedReview = null,
   missingReview = null,
   divisionReview = null,
@@ -507,6 +508,7 @@ export function createFractionFlowApp({
   if (plan113Review && !import.meta.env.DEV) throw new TypeError('Plan 113 review requires development mode');
   if (mixedAdditionReview && (!import.meta.env.DEV || !plan113Review || navigationMode !== 'direct' || entryMode !== 'compact' || suppliedInstance !== null)) throw new TypeError('Invalid mixed addition preview');
   if (housePairReview && (!import.meta.env.DEV || !plan113Review || mixedAdditionReview || suppliedInstance !== null)) throw new TypeError('Invalid house pair preview');
+  if (longArithmeticReview && (!import.meta.env.DEV || !plan113Review || mixedAdditionReview || housePairReview || navigationMode !== 'direct' || entryMode !== 'compact' || suppliedInstance !== null)) throw new TypeError('Invalid long arithmetic preview');
   if (stagedReview && (!import.meta.env.DEV || !['fd','df'].includes(stagedReview.direction) || !Number.isInteger(stagedReview.sample))) throw new TypeError('Invalid staged review');
   if (missingReview && (!import.meta.env.DEV || (missingReview.staged !== undefined && typeof missingReview.staged !== 'boolean') || !Number.isInteger(missingReview.sample) || missingReview.sample < 1 || missingReview.sample > 6)) throw new TypeError('Invalid missing fraction review');
   if (measureR2Review && (!import.meta.env.DEV || !Number.isInteger(measureR2Review.sample) || measureR2Review.sample < 1 || measureR2Review.sample > 9)) throw new TypeError('Invalid revised measuring review');
@@ -518,7 +520,9 @@ export function createFractionFlowApp({
   let selectedSupportLevel = getRegisteredSupportLevel(initialSupportLevelId);
   let selectedPracticeType = null;
   let activePracticeItemIndex = null;
-  const mixedSequence = mixedAdditionReview ? resolveMixedAdditionPreview(practiceTypes) : null;
+  const fourMixedSequence = mixedAdditionReview ? resolveMixedAdditionPreview(practiceTypes) : null;
+  const longSequences = longArithmeticReview ? {add:resolveLongArithmeticPreview(practiceTypes,'add'), subtract:resolveLongArithmeticPreview(practiceTypes,'subtract')} : null;
+  let mixedSequence = null;
   let mixedCursor = null;
   let state = null;
   let currentScene = null;
@@ -1043,10 +1047,17 @@ export function createFractionFlowApp({
       };
       const isMixedAdditionType = type => mixedAdditionReview && ['sum-under-one', 'like-denominator-addition'].includes(type.id);
       const makeMixedButton = role => {
-        const button = createButton({label: 'Add fractions', className: 'app-practice-choice', onClick: () => { if (shellActive()) launchMixedAddition(); }});
+        const button = createButton({label: 'Add fractions', className: 'app-practice-choice', onClick: () => { if (shellActive()) launchMixedAddition(fourMixedSequence); }});
         if (role === 'primary') button.classList.add('app-practice-button');
         button.setAttribute('data-practice-type', 'mixed-addition-preview');
         button.setAttribute('data-entry-role', role);
+        return button;
+      };
+      const makeLongButton = operation => {
+        const label = operation === 'add' ? 'Add fractions with same and different denominators' : 'Subtract fractions with same and different denominators';
+        const button = createButton({label, className:'app-practice-choice', onClick:()=>{if(shellActive()) launchMixedAddition(longSequences[operation]);}});
+        button.setAttribute('data-practice-type', `long-${operation}-preview`);
+        button.setAttribute('data-entry-role', 'browse');
         return button;
       };
       if (projection.primary) {
@@ -1080,7 +1091,11 @@ export function createFractionFlowApp({
         for (const capability of group.entries) {
           if (capability.kind === 'practice' && isMixedAdditionType(capability.type)) {
             if (!mixedAdded) { list.appendChild(makeMixedButton('browse')); mixedAdded = true; }
-          } else if (capability.kind === 'practice') list.appendChild(makePracticeButton(capability.type, 'browse'));
+          } else if (capability.kind === 'practice') {
+            list.appendChild(makePracticeButton(capability.type, 'browse'));
+            if (longArithmeticReview && capability.type.id === 'like-denominator-addition') list.appendChild(makeLongButton('add'));
+            if (longArithmeticReview && capability.type.id === 'unlike-denominator-subtraction') list.appendChild(makeLongButton('subtract'));
+          }
           else {
             sessionEntryButton = createButton({ label: 'Compare fractions, then find a distance', className: 'app-practice-choice', onClick: () => { if (shellActive()) startMagnitudeSession(); } });
             sessionEntryButton.setAttribute('data-session-entry', 'magnitude');
@@ -1530,12 +1545,13 @@ export function createFractionFlowApp({
     }
   }
 
-  function launchMixedAddition() {
-    if (!mixedSequence) return;
+  function launchMixedAddition(sequence) {
+    if (!sequence) return;
     try {
-      const first = mixedSequence[0];
+      const first = sequence[0];
       const prepared = registeredItemEpisode(first.type, first.index);
       clearFragment();
+      mixedSequence = sequence;
       mixedCursor = 0;
       installFreshEpisode(first.type, first.index, prepared.state, {focusEpisode: true, entryLaunch: true});
     } catch {
