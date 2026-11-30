@@ -40,6 +40,8 @@ All three plans remain in progress. The production chooser and existing episode 
 
 ## Short-visit prototype review
 
+The owner accepted the responsive preview at `cd51582` in FF Owner Review, specifically its useful variety and behavior in the owner's browser window. This is scoped rendered acceptance. Production selection and replay, managed Start, ordinary admission, full fit and release remain separate decisions. [Evidence and acceptance](../development/plan-112-integrate-ready-problem-banks/short-visit-prototype.md)
+
 The owner approved trying up to four distinct problems with meaningful variety among fitted cases, in preview only. Source pin `7106c72` offers three measured mixed-number banks. The five-item regrouping pool produces four-item visits with both an exact-whole and a remainder example. Each subtraction pool contains three validated items and varies their order. Supported conditions are the two measured viewport and working-area combinations under normal text. This is a reviewed fixture boundary; it does not establish an ordinary sizing policy.
 
 Orchestration independently reproduced membership variation across seed 0 and seed 1, unknown-window recovery preserving the same draft, and exclusion of direct fragment launch. The full pinned witness records both consent settings enabled with no record changes, Retry, Next, return and resize after a correct response. The production build excluded the preview. Managed Start, ordinary chooser membership, history and deployment remain unchanged. Universal historical visit replay and production selection are separate decisions. [Pinned prototype and evidence](../development/plan-112-integrate-ready-problem-banks/short-visit-prototype.md)

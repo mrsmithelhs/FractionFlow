@@ -1,5 +1,7 @@
 # Plan 112 short-visit prototype — review checkpoint
 
+**Owner rendered acceptance.** On November 29, 2026, in FF Owner Review at `cd51582c8aa56d66f15b822a83a3e0abec65b3d4`, the owner said, “The short sets provide useful variety and work well in my browser window. I accept the responsive prototype.” This records acceptance of the short sets' variety and responsive behavior in preview. Production selection and replay, managed Start, ordinary admission, full fit and release remain separate decisions.
+
 2026-11-29. The exact-size restrictions described in the original `7106c724` checkpoint below have been superseded by the responsive repair described at the end of this report.
 
 **DEV-only prototype; no default admission, product scheduler, managed Start, history change or deployment.** Owner authorized trying up to four distinct fitted problems with meaningful variety. Source baseline before these report-local artifacts: `f16b3e606de2c6e4da27df511214cedd387c30ce`. The review route is `reports/development/plan-112-integrate-ready-problem-banks/short-visit.html` served by Vite DEV; it is separate from the existing fixed-order `?review-plan112=1` app. Use the pinned preview URL supplied by orchestration, not a production URL. The current working-tree browser test used port 5246 and is not itself an immutable source pin.
