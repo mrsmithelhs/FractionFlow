@@ -3,7 +3,7 @@ import { createButton } from './controls.js';
 import { createSymbolicFraction } from './symbolic.js';
 
 // One view owns its gesture; committed placements always arrive through scene.
-export function createNumberLineCollectionRenderer({container, view, dispatch, progression, helpOpen, toggleHelp}) {
+export function createNumberLineCollectionRenderer({container, view, dispatch, progression, helpOpen, toggleHelp, houseMigration = false}) {
   let root=null, scene=null, gesture=null, destroyed=false;
   const el=(tag, cls, text) => { const n=document.createElement(tag); if(cls)n.className=cls; if(text!==undefined)n.textContent=text; return n; };
   const button=(label,handler,cls='') => {const b=createButton({label,className:cls==='plan50-next'?'control-btn':'app-secondary-button',onClick:event=>{if(!destroyed && root?.isConnected && root.contains(b)) handler(event);}});if(cls)b.classList.add(cls);return b;};
@@ -25,10 +25,10 @@ export function createNumberLineCollectionRenderer({container, view, dispatch, p
     if(active && model.evaluation.status==='unchecked') feedback.setAttribute('role','status');
     if(model.evaluation.status==='incomplete') feedback.textContent='Place the unplaced fractions before checking.';
     else if(model.evaluation.status==='incorrect') feedback.textContent='Check the marked placements. You can move any fraction.';
-    else if(model.evaluation.status==='accepted') feedback.textContent='All placed correctly.';
+    else if(model.evaluation.status==='accepted') feedback.textContent=houseMigration?"That's right.":'All placed correctly.';
     else if(model.evaluation.placementRevision!==null) feedback.textContent='Placement changed. Check again.';
     if(active && feedback.textContent) feedback.classList.add(model.evaluation.status==='incorrect' ? 'house-retry' : 'house-attention');
-    if(!active) r.append(feedback);
+    if(!active && !houseMigration) r.append(feedback);
     const list=el('div','plan50-member-list'); list.setAttribute('aria-label','Fractions'); list.setAttribute('aria-live','polite');
     for(const m of model.members) {
       const pos=model.placements[m.id]; const count=pos ? Object.values(model.placements).filter(v=>v===pos).length : 0; const status=pos ? `${pos.slice(5)} of ${model.lattice}${count>1 ? `, ${count} labels at this point` : ''}` : 'unplaced';
@@ -61,6 +61,7 @@ export function createNumberLineCollectionRenderer({container, view, dispatch, p
       for(let i=0;i<model.members.length;i++) {const m=model.members[i], id=model.placements[m.id]; if(!id)continue; const token=makeToken(m); token.style.bottom=`calc(44px + ${i} * max(48px, 4em))`; token.style.left=`calc(var(--plan50-inset) + (100% - 2 * var(--plan50-inset)) * ${Number(id.slice(5))/model.lattice})`; area.append(token); const tether=el('span','plan50-tether'); tether.style.left=`calc(var(--plan50-inset) + (100% - 2 * var(--plan50-inset)) * ${Number(id.slice(5))/model.lattice})`; tether.style.height=`calc(22px + ${i} * max(48px, 4em))`; area.append(tether); }
       r.append(area); const ends=el('div','plan50-endpoints'); ends.append(el('span','','0'),el('span','','1'));r.append(ends);
     }
+    if(!active && houseMigration) r.append(feedback);
     if(active) {
       const controls=el('div','plan50-controls');
       const selected=model.members.find(m=>m.id===model.selectedMemberId); const pos=selected ? model.placements[selected.id] : null;
@@ -68,9 +69,10 @@ export function createNumberLineCollectionRenderer({container, view, dispatch, p
       const left=button('Move left',()=>placeIndex(pos?Math.max(0,Number(pos.slice(5))-1):0)); left.disabled=!selected; left.dataset.focusKey='left';
       const right=button('Move right',()=>placeIndex(pos?Math.min(model.lattice,Number(pos.slice(5))+1):model.lattice)); right.disabled=!selected;right.dataset.focusKey='right'; controls.append(left,right);
       if(view==='linear') { const label=el('label','','Choose a position ');const select=el('select');select.dataset.focusKey='position'; select.disabled=!selected; const empty=el('option','','Choose a position');empty.value='';select.append(empty);for(const p of model.candidates){const o=el('option','',`${p.form.numerator} of ${model.lattice}`);o.value=p.id;select.append(o);}select.value=pos||'';select.addEventListener('change',()=>{if(!destroyed && root?.isConnected && root.contains(select) && select.value)dispatch(intent('place-collection-member',{memberId:selected.id,candidateId:select.value}));});label.append(select);controls.append(label); }
-      const help=button(helpOpen()?'Close help':'Help',toggleHelp); help.dataset.focusKey='help';help.setAttribute('aria-expanded',String(helpOpen()));if(helpOpen())help.setAttribute('aria-controls',`plan50-help-${view}`);controls.append(help);
+      const help=button(helpOpen()?'Close help':houseMigration?'Need help?':'Help',toggleHelp); help.dataset.focusKey='help';help.setAttribute('aria-expanded',String(helpOpen()));if(helpOpen())help.setAttribute('aria-controls',`plan50-help-${view}`);controls.append(help);
+      if(houseMigration && helpOpen()) {const helpText=el('p','plan50-help','Think about the size of the parts and compare the positions.');helpText.id=`plan50-help-${view}`;controls.append(helpText);}
       const check=button('Check',()=>dispatch(intent('check-collection',{revision:model.placementRevision})));check.classList.remove('app-secondary-button');check.classList.add('fraction-control','control-btn');check.dataset.focusKey='check';controls.append(check);r.append(controls);
-      if(helpOpen()) {const helpText=el('p','plan50-help','Think about the size of the parts and compare the positions.');helpText.id=`plan50-help-${view}`;r.append(helpText);}
+      if(!houseMigration && helpOpen()) {const helpText=el('p','plan50-help','Think about the size of the parts and compare the positions.');helpText.id=`plan50-help-${view}`;r.append(helpText);}
     } else { const p=progression(); if(p?.actionKind!=='none'){if(p.notice)r.append(el('p','',p.notice));r.append(button(p.label,()=>p.onAction(),'plan50-next'));} }
     function makeToken(m) {const t=active ? button('',()=>dispatch(intent('select-collection-member',{memberId:m.id})),'plan50-token') : el('span','plan50-token plan50-token-static');t.dataset.memberId=m.id;if(active){t.tabIndex=-1;t.setAttribute('aria-label',`${m.form.numerator} over ${m.form.denominator}`);}t.append(fraction(m,active));if(active)t.addEventListener('pointerdown',e=>begin(e,t,m.id));return t;}
     function nearest(axis,x,y) { const box=axis.getBoundingClientRect();const cy=box.top+box.height/2;if(x<box.left||x>box.right||Math.abs(y-cy)>44)return null;const f=(x-box.left)/box.width*model.lattice;return `step-${Math.max(0,Math.min(model.lattice,Math.ceil(f-0.5)))}`; }

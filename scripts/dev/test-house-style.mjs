@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 const base = process.argv[2];
+const migration = process.argv.includes('--migration');
 if (!base || !/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?\/FractionFlow\/$/.test(base)) throw new Error("Pass a local Vite base URL ending in /FractionFlow/");
 const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--no-proxy-server"] });
 const migrationDebt = [];
@@ -275,6 +276,7 @@ try {
     await page.close();
   }
   await auditOtherRoutes();
+  if (migration) await (await import('./test-house-migration.mjs')).runHouseMigration({browser, base});
   if (process.env.FF_HOUSE_STYLE_STRICT === "1") assert.deepEqual(migrationDebt, [], `House-style migration debt:
 ${migrationDebt.join("\n")}`);
 } finally {

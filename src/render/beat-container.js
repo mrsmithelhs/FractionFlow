@@ -33,6 +33,7 @@ export function createBeatContainer({
   dispatchAction,
   strings = STRINGS,
   isTaskHelpOpen = () => false,
+  isHouseMigration = () => false,
   isInspectChangeOpen = () => false,
   onInspectChangeOpen = () => {},
   getProgression = null,
@@ -763,7 +764,8 @@ export function createBeatContainer({
             || scene.meaning.operation?.acceptedResponseForm
             || scene.meaning.operation?.rawResult;
           const taskContext = scene.derivation?.sourceContext?.instructional?.taskContext;
-          promptText.textContent = taskContext?.definitionId === 'phase-3-reusable-subtraction-recipes'
+          const exactTakeaway = accepted.denominator === scene.meaning.quantities.left.currentForm.denominator;
+          promptText.textContent = (isHouseMigration() && exactTakeaway) || taskContext?.definitionId === 'phase-3-reusable-subtraction-recipes'
             ? strings.resolve.crossingAcceptedCue
             : typeof strings.subtraction.thatAmountLeft === 'function'
             ? strings.subtraction.thatAmountLeft(accepted.numerator, accepted.denominator)

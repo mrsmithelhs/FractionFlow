@@ -53,13 +53,15 @@ export function renderPlan51Distance(container, scene, options) {
     return figure;
   };
   if (d.stage === 'resolve') {
-    append(root, el('p', 'plan51-success', "That's right."));
+    const success = el('p', 'plan51-success', "That's right.");
+    if (!options.houseMigration) append(root, success);
     const result = el('p', 'plan51-result', 'Distance: ');
     append(result, createSymbolicFraction(d.acceptedDistance.numerator, d.acceptedDistance.denominator));
     append(root, result, el('p', '', `The distance is ${d.distanceRange.count} of the ${d.distanceRange.denominator} equal parts, from part ${d.distanceRange.start} to part ${d.distanceRange.end}.`));
     const pair = el('div', 'plan45-model-pair');
     append(pair, model('first', d.distanceRange), model('second', d.distanceRange));
     append(root, pair);
+    if (options.houseMigration) append(root, success);
     const progression = options.progression();
     if (progression?.notice) append(root, el('p', '', progression.notice));
     if (progression?.onAction) {
@@ -113,17 +115,17 @@ export function renderPlan51Distance(container, scene, options) {
       append(wrap, input); append(form, wrap);
     }
   }
-  const check = el('button', 'fraction-control control-btn', 'Check'); check.type = 'submit'; append(form, check);
+  const check = el('button', 'fraction-control control-btn', 'Check'); check.type = 'submit';
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (d.stage === 'compare') options.action({ type: 'submit-distance-comparison', proposed: options.draft.relation });
     else options.action({ type: 'submit-distance-fraction', numerator: options.draft.numerator, denominator: options.draft.denominator });
   });
   const details = el('details', 'plan45-help'); details.open = options.helpOpen;
-  const summary = el('summary', 'plan45-help-summary', 'Help');
+  const summary = el('summary', 'plan45-help-summary', options.houseMigration ? (details.open ? 'Close help' : 'Need help?') : 'Help');
   summary.addEventListener('click', () => options.setHelpOpen(!details.open));
   append(details, summary);
-  details.addEventListener('toggle', () => options.setHelpOpen(details.open));
+  details.addEventListener('toggle', () => { options.setHelpOpen(details.open); if (options.houseMigration) summary.textContent = details.open ? 'Close help' : 'Need help?'; });
   if (d.stage === 'compare') {
     if (d.comparisonHelp) append(details, el('p', '', d.comparisonHelp === 'notation' ? 'The open side faces the greater amount.' : 'Compare same-size parts.'));
     append(details, button('Comparison tip', { type: 'request-distance-comparison-help', helpKind: 'reasoning' }), button('Symbol tip', { type: 'request-distance-comparison-help', helpKind: 'notation' }));
@@ -134,6 +136,7 @@ export function renderPlan51Distance(container, scene, options) {
     if (!d.pairedAmounts) append(details, button('Show both amounts', { type: 'request-distance-help', helpKind: 'both-amounts' }));
     else { const pair = el('div', 'plan45-model-pair'); append(pair, model('first'), model('second')); append(details, pair); }
   }
-  append(root, details, form);
+  if (options.houseMigration && d.stage === 'distance') { append(form, details, check); append(root, form); }
+  else { append(form, check); append(root, details, form); }
   container.replaceChildren(root);
 }
