@@ -15,7 +15,8 @@
     "build:prototype": "vite build --config vite.subtraction.config.js",
     "preview": "vite preview",
     "test": "vitest run --passWithNoTests",
-    "test:routes": "node scripts/dev/run-route-matrix.js"
+    "test:routes": "node scripts/dev/run-route-matrix.js",
+    "test:house-style": "node scripts/dev/test-house-style.mjs"
   },
   "devDependencies": {
     "playwright": "^1.63.0",
