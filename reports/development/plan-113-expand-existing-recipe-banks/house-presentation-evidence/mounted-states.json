@@ -1,0 +1,1685 @@
+{
+  "source": "c10335db",
+  "rows": [
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 48,
+          "y": 351,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": false,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 380,
+          "y": 482,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Close help",
+          "x": 48,
+          "y": 409,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": true,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 380,
+          "y": 673,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan45-recovery house-retry",
+          "text": "That sign does not fit yet. Try again.",
+          "x": 48,
+          "y": 347,
+          "w": 748,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 48,
+          "y": 468,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": false,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 380,
+          "y": 599,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "H2",
+          "classes": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 356,
+          "y": 311,
+          "w": 133,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "plan45-model-track",
+          "text": "",
+          "x": 62,
+          "y": 396,
+          "w": 352,
+          "h": 48,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(69, 84, 107)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "plan45-model-track",
+          "text": "",
+          "x": 431,
+          "y": 396,
+          "w": 352,
+          "h": 48,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(69, 84, 107)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 343,
+          "y": 482,
+          "w": 160,
+          "h": 44,
+          "bg": "rgb(240, 240, 240)",
+          "border": "rgb(0, 0, 0)",
+          "expanded": null,
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 184,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 248,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 190,
+          "y": 476,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 86,
+          "y": 537,
+          "w": 672,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 184,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 248,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 190,
+          "y": 506,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 86,
+          "y": 568,
+          "w": 672,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 184,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 248,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "active-beat-feedback recovery-feedback",
+          "text": "Not the same amount yet. Try a different number of parts.",
+          "x": 86,
+          "y": 441,
+          "w": 672,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 190,
+          "y": 535,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 86,
+          "y": 596,
+          "w": 672,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent",
+          "text": "",
+          "x": 64,
+          "y": 184,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "fraction-bar-track fraction-bar-track-persistent subdivided",
+          "text": "",
+          "x": 64,
+          "y": 248,
+          "w": 656,
+          "h": 44,
+          "bg": "rgb(241, 245, 249)",
+          "border": "rgb(51, 65, 85)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "DIV",
+          "classes": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 86,
+          "y": 441,
+          "w": 672,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 86,
+          "y": 506,
+          "w": 672,
+          "h": 44,
+          "bg": "rgb(240, 240, 240)",
+          "border": "rgb(0, 0, 0)",
+          "expanded": null,
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "initial",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 25,
+          "y": 295,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": false,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 130,
+          "y": 426,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "help",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Close help",
+          "x": 25,
+          "y": 374,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": true,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 130,
+          "y": 821,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "retry",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan45-recovery house-retry",
+          "text": "That sign does not fit yet. Try again.",
+          "x": 25,
+          "y": 291,
+          "w": 295,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "SUMMARY",
+          "classes": "plan45-help-summary",
+          "text": "Need help?",
+          "x": 25,
+          "y": 433,
+          "w": 124,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "nativeOpen": false,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan45-check-button",
+          "text": "Check",
+          "x": 130,
+          "y": 564,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "comparison",
+      "stage": "success",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "H2",
+          "classes": "plan45-verification-heading house-success",
+          "text": "That's right.",
+          "x": 106,
+          "y": 263,
+          "w": 133,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "app-primary-button plan45-progression-button",
+          "text": "Next problem",
+          "x": 93,
+          "y": 507,
+          "w": 160,
+          "h": 44,
+          "bg": "rgb(240, 240, 240)",
+          "border": "rgb(0, 0, 0)",
+          "expanded": null,
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "initial",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 167,
+          "y": 379,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 63,
+          "y": 440,
+          "w": 219,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "help",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 167,
+          "y": 384,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 63,
+          "y": 446,
+          "w": 219,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "retry",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "active-beat-feedback recovery-feedback",
+          "text": "Not the same amount yet. Try a different number of parts.",
+          "x": 63,
+          "y": 294,
+          "w": 219,
+          "h": 85,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-submit-btn",
+          "text": "Submit",
+          "x": 167,
+          "y": 480,
+          "w": 94,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(255, 255, 255)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Need help?",
+          "x": 63,
+          "y": 541,
+          "w": 219,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "addition",
+      "stage": "success",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "DIV",
+          "classes": "active-beat-header house-success",
+          "text": "That's right.",
+          "x": 63,
+          "y": 294,
+          "w": 219,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-action-btn",
+          "text": "Next problem",
+          "x": 63,
+          "y": 359,
+          "w": 219,
+          "h": 44,
+          "bg": "rgb(240, 240, 240)",
+          "border": "rgb(0, 0, 0)",
+          "expanded": null,
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "initial",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Help",
+          "x": 48,
+          "y": 643,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 131,
+          "y": 643,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "help",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Close help",
+          "x": 48,
+          "y": 643,
+          "w": 107,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 172,
+          "y": 643,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "retry",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan72-feedback house-retry",
+          "text": "Check both amounts and try again.",
+          "x": 48,
+          "y": 398,
+          "w": 748,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Help",
+          "x": 48,
+          "y": 804,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 131,
+          "y": 804,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "success",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan72-feedback plan50-success",
+          "text": "That's right.",
+          "x": 48,
+          "y": 383,
+          "w": 748,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Next problem",
+          "x": 48,
+          "y": 850,
+          "w": 131,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "initial",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 298,
+          "y": 646,
+          "w": 76,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 382,
+          "y": 646,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "help",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 298,
+          "y": 646,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 423,
+          "y": 646,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "retry",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-feedback house-retry",
+          "text": "Check the marked placements. You can move any fraction.",
+          "x": 48,
+          "y": 67,
+          "w": 748,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 298,
+          "y": 621,
+          "w": 76,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 382,
+          "y": 621,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "success",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-feedback plan50-success",
+          "text": "All placed correctly.",
+          "x": 48,
+          "y": 168,
+          "w": 748,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan50-next",
+          "text": "Next problem",
+          "x": 48,
+          "y": 562,
+          "w": 142,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "initial",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 48,
+          "y": 465,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 48,
+          "y": 522,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "help",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 48,
+          "y": 465,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 48,
+          "y": 522,
+          "w": 107,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "retry",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 48,
+          "y": 465,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 48,
+          "y": 522,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "success",
+      "w": 860,
+      "view": "visual",
+      "width": 748,
+      "documentWidth": 845,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-success",
+          "text": "That's right.",
+          "x": 48,
+          "y": 269,
+          "w": 748,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "text": "Next problem",
+          "x": 48,
+          "y": 726,
+          "w": 131,
+          "h": 44,
+          "bg": "rgb(234, 241, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "initial",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 864,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 108,
+          "y": 864,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "help",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Close help",
+          "x": 25,
+          "y": 640,
+          "w": 107,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 148,
+          "y": 640,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "retry",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan72-feedback house-retry",
+          "text": "Check both amounts and try again.",
+          "x": 25,
+          "y": 333,
+          "w": 295,
+          "h": 43,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 698,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Check",
+          "x": 108,
+          "y": 698,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "mixed-addition",
+      "stage": "success",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan72-feedback plan50-success",
+          "text": "That's right.",
+          "x": 25,
+          "y": 318,
+          "w": 295,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "control-btn",
+          "text": "Next problem",
+          "x": 25,
+          "y": 744,
+          "w": 131,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "initial",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 600,
+          "w": 76,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 109,
+          "y": 600,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "help",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 25,
+          "y": 600,
+          "w": 117,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 150,
+          "y": 600,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "retry",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-feedback house-retry",
+          "text": "Check the marked placements. You can move any fraction.",
+          "x": 25,
+          "y": 326,
+          "w": 295,
+          "h": 64,
+          "bg": "rgb(254, 242, 242)",
+          "border": "rgb(254, 202, 202)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 644,
+          "w": 76,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 109,
+          "y": 644,
+          "w": 86,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "collection",
+      "stage": "success",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-feedback plan50-success",
+          "text": "All placed correctly.",
+          "x": 25,
+          "y": 145,
+          "w": 295,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn plan50-next",
+          "text": "Next problem",
+          "x": 25,
+          "y": 426,
+          "w": 142,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "initial",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 25,
+          "y": 463,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 520,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "help",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 25,
+          "y": 463,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Close help",
+          "x": 25,
+          "y": 520,
+          "w": 107,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "true",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "retry",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control control-btn",
+          "text": "Check",
+          "x": 25,
+          "y": 463,
+          "w": 77,
+          "h": 44,
+          "bg": "rgb(2, 132, 199)",
+          "border": "rgb(2, 132, 199)",
+          "expanded": null,
+          "focus": false
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "fraction-control app-secondary-button",
+          "text": "Help",
+          "x": 25,
+          "y": 520,
+          "w": 67,
+          "h": 44,
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": "false",
+          "focus": false
+        }
+      ]
+    },
+    {
+      "family": "equal-sharing",
+      "stage": "success",
+      "w": 360,
+      "view": "linear",
+      "width": 295,
+      "documentWidth": 345,
+      "controls": [
+        {
+          "tag": "P",
+          "classes": "plan50-success",
+          "text": "That's right.",
+          "x": 25,
+          "y": 267,
+          "w": 295,
+          "h": 49,
+          "bg": "rgb(241, 250, 244)",
+          "border": "rgb(184, 211, 195)",
+          "expanded": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "text": "Next problem",
+          "x": 25,
+          "y": 452,
+          "w": 131,
+          "h": 44,
+          "bg": "rgb(234, 241, 255)",
+          "border": "rgb(215, 222, 234)",
+          "expanded": null,
+          "focus": false
+        }
+      ]
+    }
+  ]
+}
