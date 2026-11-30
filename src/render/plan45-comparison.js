@@ -201,7 +201,7 @@ export function createPlan45ComparisonRenderer({
       verification.setAttribute('aria-label', STRINGS.plan45.verificationLabel);
       const heading = element('h2', 'plan45-verification-heading house-success');
       heading.textContent = STRINGS.plan45.promptVerification;
-      append(verification, heading);
+      if (!callbacks.housePairPreview) append(verification, heading);
       if (view === 'visual') {
         const models = element('div', 'plan45-model-pair');
         append(models,
@@ -217,6 +217,7 @@ export function createPlan45ComparisonRenderer({
         );
         append(verification, models);
       }
+      if (callbacks.housePairPreview) append(verification, heading);
       append(root, verification);
       const progression = makeProgression(scene, getProgression, isActive);
       if (progression) append(root, progression);

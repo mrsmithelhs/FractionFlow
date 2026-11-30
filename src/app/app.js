@@ -493,6 +493,7 @@ export function createFractionFlowApp({
   plan112Review = false,
   plan113Review = false,
   mixedAdditionReview = false,
+  housePairReview = false,
   stagedReview = null,
   missingReview = null,
   divisionReview = null,
@@ -505,6 +506,7 @@ export function createFractionFlowApp({
   if (prototypeReview && (!import.meta.env.DEV || !Object.hasOwn(PLAN114_PREVIEW_TYPES,prototypeReview.mode) || !Number.isInteger(prototypeReview.sample) || prototypeReview.sample<1 || prototypeReview.sample>PLAN114_PREVIEW_TYPES[prototypeReview.mode].items.length || Object.keys(prototypeReview).sort().join(',')!=='mode,sample')) throw new TypeError('Invalid Plan 114 review');
   if (plan113Review && !import.meta.env.DEV) throw new TypeError('Plan 113 review requires development mode');
   if (mixedAdditionReview && (!import.meta.env.DEV || !plan113Review || navigationMode !== 'direct' || entryMode !== 'compact' || suppliedInstance !== null)) throw new TypeError('Invalid mixed addition preview');
+  if (housePairReview && (!import.meta.env.DEV || !plan113Review || mixedAdditionReview || suppliedInstance !== null)) throw new TypeError('Invalid house pair preview');
   if (stagedReview && (!import.meta.env.DEV || !['fd','df'].includes(stagedReview.direction) || !Number.isInteger(stagedReview.sample))) throw new TypeError('Invalid staged review');
   if (missingReview && (!import.meta.env.DEV || (missingReview.staged !== undefined && typeof missingReview.staged !== 'boolean') || !Number.isInteger(missingReview.sample) || missingReview.sample < 1 || missingReview.sample > 6)) throw new TypeError('Invalid missing fraction review');
   if (measureR2Review && (!import.meta.env.DEV || !Number.isInteger(measureR2Review.sample) || measureR2Review.sample < 1 || measureR2Review.sample > 9)) throw new TypeError('Invalid revised measuring review');
@@ -1468,6 +1470,8 @@ export function createFractionFlowApp({
     if (episodeEl) {
       if (mixedCursor !== null) episodeEl.setAttribute('data-mixed-addition-preview', '');
       else episodeEl.removeAttribute('data-mixed-addition-preview');
+      if (housePairReview && ['symbolic-fraction-comparison', 'sum-under-one'].includes(practiceType.id)) episodeEl.setAttribute('data-house-pair-preview', practiceType.id);
+      else episodeEl.removeAttribute('data-house-pair-preview');
       const definition = state?.episodeDefinition;
       if (definition?.id === 'phase-3-like-denominator-addition' && definition.revision === '2') {
         episodeEl.setAttribute('data-episode-definition', 'phase-3-like-denominator-addition@2');
@@ -1555,6 +1559,7 @@ export function createFractionFlowApp({
     visualHost.replaceChildren(); linearHost.replaceChildren();
     appRoot.querySelector('.app-episode')?.removeAttribute('data-episode-definition');
     appRoot.querySelector('.app-episode')?.removeAttribute('data-mixed-addition-preview');
+    appRoot.querySelector('.app-episode')?.removeAttribute('data-house-pair-preview');
     setHidden(appRoot.querySelector('.app-episode'), true); setHidden(entryPage, false);
     clearFragment(); closeDisplayMenu(); updateSupportMetadata();
     sessionEntryNotice.textContent = 'This practice could not be displayed. Please try again or choose another practice.';
@@ -1859,6 +1864,7 @@ export function createFractionFlowApp({
       episodeEl.removeAttribute('data-current-item-id');
       episodeEl.removeAttribute('data-episode-definition');
       episodeEl.removeAttribute('data-mixed-addition-preview');
+      episodeEl.removeAttribute('data-house-pair-preview');
       setHidden(episodeEl, true);
     }
     setHidden(entryPage, false);
@@ -2255,14 +2261,27 @@ export function createFractionFlowApp({
       return;
     }
     helpButton.hidden = false;
-    if (helpButton.parentNode !== controls && helpButton.parentNode) {
+    const pairedWork = housePairReview && selectedPracticeType?.id === 'sum-under-one';
+    const pairedTransform = pairedWork && state.beat === 'transform';
+    const check = pairedWork ? controls.querySelector('.control-submit-btn') : null;
+    if (!check && helpButton.parentNode !== controls && helpButton.parentNode) {
       helpButton.parentNode.removeChild(helpButton);
     }
-    controls.appendChild(helpButton);
+    if (check?.parentNode) {
+      const helperError = pairedTransform && transformHelpOpen && scene?.meaning?.taskHelp?.status === 'incorrect' ? controls.querySelector('.recovery-feedback') : null;
+      if (helperError && (helperError.parentNode !== check.parentNode || helperError.nextSibling !== check)) check.parentNode.insertBefore(helperError, check);
+      const following = state.beat === 'decide' && decideHelpOpen && helpCue.parentNode === check.parentNode ? helpCue : helperError || check;
+      if (helpButton.parentNode !== check.parentNode || helpButton.nextSibling !== following) check.parentNode.insertBefore(helpButton, following);
+    } else if (helpButton.parentNode !== controls || helpButton !== controls.lastChild) controls.appendChild(helpButton);
     if (state.beat === 'transform') {
       helpButton.textContent = transformHelpOpen ? STRINGS.app.closeHelpButton : STRINGS.app.helpButton;
       helpButton.setAttribute('aria-expanded', String(transformHelpOpen));
-      if (transformHelpOpen) helpButton.setAttribute('aria-controls', `${visualView ? 'visual' : 'linear'}-transform-task-help`);
+      if (transformHelpOpen) {
+        const helperText = controls.querySelector(`#${visualView ? 'visual' : 'linear'}-transform-task-help-equation`);
+        const target = pairedTransform && helperText ? helperText.id : `${visualView ? 'visual' : 'linear'}-transform-task-help`;
+        if (pairedTransform && !helperText && controls.querySelector(`#${target}`)?.contains(helpButton)) helpButton.removeAttribute('aria-controls');
+        else helpButton.setAttribute('aria-controls', target);
+      }
       else helpButton.removeAttribute('aria-controls');
       return;
     }
@@ -2285,7 +2304,9 @@ export function createFractionFlowApp({
       if (helpCue.parentNode !== controls && helpCue.parentNode) helpCue.parentNode.removeChild(helpCue);
       helpButton.setAttribute('aria-controls', helpCue.getAttribute('id'));
       helpButton.setAttribute('aria-expanded', 'true');
-      controls.appendChild(helpCue);
+      if (pairedWork && check?.parentNode) {
+        if (helpCue.parentNode !== check.parentNode || helpCue.nextSibling !== check) check.parentNode.insertBefore(helpCue, check);
+      } else controls.appendChild(helpCue);
       helpCue.textContent = cue;
     }
     else {
@@ -2646,6 +2667,7 @@ export function createFractionFlowApp({
         getHelpOpen: () => responseHandle?.readHelpOpen() ?? false,
         setHelpOpen: (open) => responseHandle?.writeHelpOpen(open) ?? false,
         getProgression: () => computeProgressionDescriptor(),
+        housePairPreview: housePairReview && selectedPracticeType?.id === 'symbolic-fraction-comparison',
       });
       if (!visualComparisonRenderer) {
         visualComparisonRenderer = createPlan45ComparisonRenderer({ container: visualHost, view: 'visual' });
@@ -2755,6 +2777,11 @@ export function createFractionFlowApp({
       linearRenderer.mount(scene);
     } else {
       linearRenderer.update(scene);
+    }
+
+    if (housePairReview && selectedPracticeType?.id === 'sum-under-one' && ['decide', 'transform', 'operate'].includes(state.beat)
+      && scene.meaning.currentTask?.inputKind !== 'inspect-candidate') {
+      for (const host of [visualHost, linearHost]) for (const button of host.querySelectorAll('.control-submit-btn')) button.textContent = STRINGS.controls.check;
     }
 
     updateConditionMetadata();

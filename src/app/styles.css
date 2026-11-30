@@ -1105,6 +1105,44 @@ body,
 
 .plan45-progression-notice { margin: 0; color: var(--app-muted); }
 
+/* Held paired house-presentation review; legacy and distance remain unchanged. */
+.app-episode[data-house-pair-preview] .control-action-btn,
+.app-episode[data-house-pair-preview] .plan45-check-button,
+.app-episode[data-house-pair-preview] .plan45-progression-button {
+  min-height: 44px;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid var(--ff-btn-primary-bg);
+  border-radius: 0.375rem;
+  background: var(--ff-btn-primary-bg);
+  color: var(--ff-btn-primary-text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.app-episode[data-house-pair-preview] :is(.control-action-btn, .plan45-check-button, .plan45-progression-button):hover { background: var(--ff-btn-primary-hover); }
+.app-episode[data-house-pair-preview] :is(.control-action-btn, .plan45-check-button, .plan45-progression-button):focus-visible { outline: 3px solid var(--ff-color-border-focus); outline-offset: 2px; }
+.app-episode[data-house-pair-preview] .control-action-btn { align-self: start; }
+.app-episode[data-house-pair-preview] :is(.plan45-check-button, .plan45-progression-button) { min-width: 0; }
+.app-episode[data-house-pair-preview] .control-input-group { flex-wrap: wrap; }
+.app-episode[data-house-pair-preview] .active-beat-controls > .app-secondary-button { align-self: flex-start; }
+.app-episode[data-house-pair-preview] .control-input-group > .app-secondary-button { align-self: center; }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-verification { justify-items: stretch; }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-verification-heading { box-sizing: border-box; width: 100%; text-align: left; }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-progression { justify-items: start; }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-model-track { border-color: var(--ff-bar-border); background: var(--ff-bar-unshaded); }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-model-part { border-color: var(--ff-bar-subdivide-line); background: var(--ff-bar-unshaded); }
+.app-episode[data-house-pair-preview="symbolic-fraction-comparison"] .plan45-model-part.is-shaded { background: var(--ff-bar-shaded); }
+
+@media (max-width: 480px) {
+  .app-episode[data-house-pair-preview] { min-width: 0; padding: 8px; }
+  .app-episode[data-house-pair-preview] :is(.episode-beat-container, .accessible-linear-path) { min-width: 0; padding: 0; }
+  .app-episode[data-house-pair-preview] :is(.active-beat-section, .linear-context-section) { min-width: 0; padding: 12px; }
+  .app-episode[data-house-pair-preview] .render-symbolic-section { min-width: 0; padding: 8px; }
+  .app-episode[data-house-pair-preview] .symbolic-expression { display:flex; flex-wrap:wrap; justify-content:center; max-width:100%; gap:0.25rem; }
+  .app-episode[data-house-pair-preview] .fraction-control { max-width:100%; min-height:44px; white-space:normal; overflow-wrap:anywhere; padding-inline:0.5rem; }
+  .app-episode[data-house-pair-preview] .nested-side-choice { flex:1 0 100%; }
+}
+
 @media (max-width: 32rem) {
   .plan45-model-pair,
   .plan45-linear-model-pair { grid-template-columns: 1fr; }
