@@ -12,6 +12,17 @@ Keep Plan 52 success, retry, incomplete/attention and optional help meanings, sp
 
 Default reading and keyboard order is task and expression, conditional feedback/working material, optional Help, response, then Check. Help stays near the work and accurately exposes its native state. DOM, visible and keyboard order must agree. Numeric construction and direct manipulation can put their working controls before Help when those controls create the working area.
 
+## House roles for migration
+
+The owner accepted these roles on the held comparison and unlike-addition preview at `9282bb19`. Apply them in reviewed batches. Each batch records its mounted evidence and the scope of its acceptance. [Paired review evidence](../../reports/development/plan-113-expand-existing-recipe-banks/paired-house-preview-checkpoint.md#pinned-rendered-handback)
+
+- **Outcome.** Display the accepted equation, relation or model first, then one green outcome panel across the working column, with text aligned to the start. Use **That's right.** for straightforward correctness and retain useful equivalence and placement information. Keep retry and incomplete cues distinct, and preserve the outcome's focus and announcement behavior.
+- **Primary action.** Use the filled blue treatment for Check and for Next problem or the final return once the work is accepted. Use content width by default and wrap or stretch when the space requires it. Keep actionable targets at least 44 CSS px high and preserve keyboard focus, scoped Enter and any genuinely necessary intermediate decision.
+- **Help.** Use an outlined, compact disclosure close to its work and before the relevant Check in reading, visual and keyboard order. Keep open content and the control near each other. An interactive tool inside Help keeps its own response and Check. Preserve reveal rules, drafts, support level, truthful expanded state and focus.
+- **Fraction bars.** Use the shared shaded amount, unshaded amount, border and partition treatments for ordinary bars. Compare lengths on an equal-whole scale, including after reflow. Preserve model availability and timing, subtraction hatching, grouping boundaries and equivalent text.
+
+Verify migrated routes with `npm run test:house-style -- <local Vite base URL> --migration` and mounted witnesses for their actual variants. The `--migration` flag adds the first held batch to the paired and legacy checks. Add the route to the browser suite as its treatment is reviewed. Record remaining discrepancies by route and state. `FF_HOUSE_STYLE_STRICT=1` treats sampled migration gaps as failures.
+
 ## Response variants
 
 - **Relation choice — implemented for comparison and the first distance stage.** A labeled radio group and Check form a centered unit; Help precedes the response. The question mark is decorative; accepted relation retains its spoken meaning. Model selection and task-specific support remain distinct.

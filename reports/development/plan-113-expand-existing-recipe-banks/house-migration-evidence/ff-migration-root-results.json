@@ -1,0 +1,139 @@
+{
+  "rows": [
+    {
+      "family": "same addition",
+      "key": "plan113-like-add-19",
+      "w": 890,
+      "s": 1,
+      "v": "visual",
+      "doc": 875,
+      "out": []
+    },
+    {
+      "family": "same subtraction",
+      "key": "takeaway-8-5-minus-2",
+      "w": 890,
+      "s": 1,
+      "v": "visual",
+      "doc": 875,
+      "out": []
+    },
+    {
+      "family": "unlike subtraction",
+      "key": "plan40-construct-half-fifth-10",
+      "w": 890,
+      "s": 1,
+      "v": "visual",
+      "doc": 875,
+      "out": []
+    },
+    {
+      "family": "distance",
+      "key": "distance-plan85-01",
+      "w": 890,
+      "s": 1,
+      "v": "visual",
+      "doc": 875,
+      "out": []
+    },
+    {
+      "family": "collection",
+      "key": "collection-plan85-01",
+      "w": 890,
+      "s": 1,
+      "v": "visual",
+      "doc": 875,
+      "out": []
+    },
+    {
+      "family": "same addition",
+      "key": "plan113-like-add-19",
+      "w": 360,
+      "s": 2,
+      "v": "visual",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "same subtraction",
+      "key": "takeaway-8-5-minus-2",
+      "w": 360,
+      "s": 2,
+      "v": "visual",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "unlike subtraction",
+      "key": "plan40-construct-half-fifth-10",
+      "w": 360,
+      "s": 2,
+      "v": "visual",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "distance",
+      "key": "distance-plan85-01",
+      "w": 360,
+      "s": 2,
+      "v": "visual",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "collection",
+      "key": "collection-plan85-01",
+      "w": 360,
+      "s": 2,
+      "v": "visual",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "same addition",
+      "key": "plan113-like-add-19",
+      "w": 360,
+      "s": 2,
+      "v": "linear",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "same subtraction",
+      "key": "takeaway-8-5-minus-2",
+      "w": 360,
+      "s": 2,
+      "v": "linear",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "unlike subtraction",
+      "key": "plan40-construct-half-fifth-10",
+      "w": 360,
+      "s": 2,
+      "v": "linear",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "distance",
+      "key": "distance-plan85-01",
+      "w": 360,
+      "s": 2,
+      "v": "linear",
+      "doc": 345,
+      "out": []
+    },
+    {
+      "family": "collection",
+      "key": "collection-plan85-01",
+      "w": 360,
+      "s": 2,
+      "v": "linear",
+      "doc": 345,
+      "out": []
+    }
+  ]
+}
