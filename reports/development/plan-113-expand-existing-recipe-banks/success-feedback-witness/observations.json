@@ -1,0 +1,101 @@
+{
+  "method": "held chooser; root CSS font-size enlargement, not browser zoom",
+  "results": [
+    {
+      "case": {
+        "name": "visual-exact",
+        "view": "visual",
+        "width": 360,
+        "scale": 1,
+        "index": 19,
+        "n": 11,
+        "d": 12
+      },
+      "expected": "That's right.",
+      "label": "Next problem",
+      "geometry": {
+        "height": 44,
+        "left": 35,
+        "right": 310,
+        "background": "rgb(2, 132, 199)",
+        "scroll": 273,
+        "client": 273,
+        "document": 345,
+        "viewport": 360
+      },
+      "errors": []
+    },
+    {
+      "case": {
+        "name": "visual-equivalent",
+        "view": "visual",
+        "width": 360,
+        "scale": 2,
+        "index": 19,
+        "n": 22,
+        "d": 24
+      },
+      "expected": "That names the same amount.",
+      "label": "Next problem",
+      "geometry": {
+        "height": 79,
+        "left": 47,
+        "right": 298,
+        "background": "rgb(2, 132, 199)",
+        "scroll": 249,
+        "client": 249,
+        "document": 345,
+        "viewport": 360
+      },
+      "errors": []
+    },
+    {
+      "case": {
+        "name": "linear-exact-final",
+        "view": "linear",
+        "width": 360,
+        "scale": 2,
+        "index": 30,
+        "n": 7,
+        "d": 8
+      },
+      "expected": "That's right.",
+      "label": "Back to start",
+      "geometry": {
+        "height": 79,
+        "left": 47,
+        "right": 298,
+        "background": "rgb(2, 132, 199)",
+        "scroll": 249,
+        "client": 249,
+        "document": 345,
+        "viewport": 360
+      },
+      "errors": []
+    },
+    {
+      "case": {
+        "name": "linear-equivalent-final",
+        "view": "linear",
+        "width": 1280,
+        "scale": 1,
+        "index": 30,
+        "n": 14,
+        "d": 16
+      },
+      "expected": "That names the same amount.",
+      "label": "Back to start",
+      "geometry": {
+        "height": 44,
+        "left": 286.5,
+        "right": 978.5,
+        "background": "rgb(2, 132, 199)",
+        "scroll": 690,
+        "client": 690,
+        "document": 1265,
+        "viewport": 1280
+      },
+      "errors": []
+    }
+  ]
+}
