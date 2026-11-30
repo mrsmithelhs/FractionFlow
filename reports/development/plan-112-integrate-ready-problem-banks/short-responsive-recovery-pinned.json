@@ -1,0 +1,26 @@
+{
+  "method": "immutable cd51582c preview; 570×668 to 914×668 supported, 330×668 refused, recovery at 570×490",
+  "before": {
+    "id": "plan74-add-04",
+    "draft": {
+      "whole": "3",
+      "pieces": ""
+    }
+  },
+  "supportedNoModal": true,
+  "held": {
+    "id": "plan74-add-04",
+    "draft": {
+      "whole": "3",
+      "pieces": ""
+    }
+  },
+  "restored": {
+    "id": "plan74-add-04",
+    "draft": {
+      "whole": "3",
+      "pieces": ""
+    },
+    "focused": true
+  }
+}

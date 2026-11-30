@@ -1,0 +1,18 @@
+{
+  "method": "immutable cd51582c DEV review, invalid 330px initial and dynamic fragment then explicit gated launch at 360px",
+  "first": {
+    "hash": "",
+    "visible": false
+  },
+  "dynamic": {
+    "hash": "",
+    "visible": false
+  },
+  "rejected": true,
+  "heading": "The layout needs more room",
+  "valid": {
+    "hash": "",
+    "visible": true,
+    "item": "plan74-add-04"
+  }
+}

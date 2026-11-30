@@ -1,0 +1,3871 @@
+{
+  "method": "immutable cd51582c DEV preview, selected seed 1 Plan74 members; actual learner controls, CSS root text, stages initial/help/wrong/correct",
+  "layouts": [
+    [
+      360,
+      740
+    ],
+    [
+      500,
+      480
+    ],
+    [
+      570,
+      668
+    ],
+    [
+      914,
+      668
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1600,
+      900
+    ]
+  ],
+  "rows": [
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 500,
+      "height": 480,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 570,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 914,
+      "height": 668,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 16,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": false,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-15",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-30",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-06",
+      "stage": "correct",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "initial",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "help",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "wrong",
+      "ok": true
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "font": 32,
+      "linear": true,
+      "bank": "mixed-number-addition-with-regrouping",
+      "problem": "plan74-add-01",
+      "stage": "correct",
+      "ok": true
+    }
+  ]
+}
