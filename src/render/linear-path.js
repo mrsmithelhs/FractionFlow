@@ -925,6 +925,8 @@ export function createLinearPathRenderer({
         const nested = nestedContext?.definitionId === 'phase-3-nested-renaming-addition'
           && nestedContext.definitionRevision === '1';
         const plan20 = scene.meaning.currentTask.promptId?.startsWith('phase3.like-addition.');
+        const definition = scene.derivation?.sourceContext?.instructional?.episodeDefinition;
+        const plan113LikeAddition = definition?.id === 'phase-3-like-denominator-addition' && definition.revision === '2';
 
         if (compact && raw) {
           promptText.textContent = strings.resolve.compactReady(pref.numerator, pref.denominator);
@@ -939,7 +941,7 @@ export function createLinearPathRenderer({
         } else if (pref && scene.meaning.operation.resultStack !== undefined) {
           promptText.textContent = strings.resolve.crossingAcceptedCue;
         } else if (plan20) {
-          promptText.textContent = strings.resolve.likeAdditionReady;
+          promptText.textContent = plan113LikeAddition ? strings.resolve.crossingAcceptedCue : strings.resolve.likeAdditionReady;
         } else if (pref) {
           promptText.textContent = strings.resolve.summary(pref.numerator, pref.denominator);
         }
@@ -953,7 +955,7 @@ export function createLinearPathRenderer({
           }
           controlsContainer.appendChild(createButton({
             label: progression.label,
-            className: 'control-action-btn',
+            className: plan113LikeAddition ? 'control-btn' : 'control-action-btn',
             onClick: () => progression.onAction?.(),
           }));
           break;
