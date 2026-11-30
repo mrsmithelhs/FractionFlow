@@ -38,6 +38,11 @@ Plan 114 released its shared window at `3ad13ed` with canonical, DEV-only review
 
 All three plans remain in progress. The production chooser and existing episode selection remain unchanged for the held banks. No release or deployment occurred.
 
+## Scoped owner review decisions
+
+- **Plan 112, grouped counters.** At `dca216f`, sample 4, the owner said in FF Owner Review, “The larger grouped result is clear in my browser. I accept the layout repair.” This accepts the grouped result layout. Full bank fit, ordinary admission and deployment remain open.
+- **Plan 113, same-unit addition.** At `7b0dc90`, sample 19, the owner reported that twelfths fit in their browser. The owner identified the chooser label as a cue that makes the same-size-parts question predictable and requested the house success cue. This is scoped fit feedback. The mixed chooser is a design proposal, and bank admission and deployment remain open. [Twelfths evidence](../development/plan-113-expand-existing-recipe-banks/twelfths-pinned-review.md) · [Mixed addition investigation](../development/plan-113-expand-existing-recipe-banks/mixed-addition-investigation.md)
+
 ## Short-visit prototype review
 
 The owner accepted the responsive preview at `cd51582` in FF Owner Review, specifically its useful variety and behavior in the owner's browser window. This is scoped rendered acceptance. Production selection and replay, managed Start, ordinary admission, full fit and release remain separate decisions. [Evidence and acceptance](../development/plan-112-integrate-ready-problem-banks/short-visit-prototype.md)
