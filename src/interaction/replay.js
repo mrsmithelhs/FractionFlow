@@ -51,6 +51,7 @@ import { isPlan45ComparisonEpisode } from './plan45-comparison-episode.js';
 import { validateSupportConfiguration } from './support.js';
 
 export const REPLAY_SCHEMA_VERSION = 'fractionflow.episode-replay/v1';
+export const REPLAY_V40_SCHEMA_VERSION = 'fractionflow.episode-replay/v40';
 export const REPLAY_V2_SCHEMA_VERSION = 'fractionflow.episode-replay/v2';
 export const REPLAY_V3_SCHEMA_VERSION = 'fractionflow.episode-replay/v3';
 export const REPLAY_V4_SCHEMA_VERSION = 'fractionflow.episode-replay/v4';
@@ -633,7 +634,7 @@ export function createReplayEnvelope(state) {
     return deepFreeze(envelope);
   }
   const envelope = {
-    schemaVersion: isComparison
+    schemaVersion: state.episodeDefinition?.id === 'phase-3-like-denominator-addition' && state.episodeDefinition?.revision === '2' ? REPLAY_V40_SCHEMA_VERSION : isComparison
       ? (state.episodeDefinition.revision === '2' ? REPLAY_V10_SCHEMA_VERSION : REPLAY_V9_SCHEMA_VERSION)
       : isPlan37BarToLineBridgeRepairDefinition(state.episodeDefinition)
       ? REPLAY_V8_SCHEMA_VERSION
@@ -824,10 +825,11 @@ export function replayEpisode(envelope) {
     for (const intent of envelope.learnerIntents) state = applyIntent(state,intent);
     return state;
   }
-  if (![REPLAY_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V39_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
+  if (![REPLAY_SCHEMA_VERSION, REPLAY_V40_SCHEMA_VERSION, REPLAY_V2_SCHEMA_VERSION, REPLAY_V3_SCHEMA_VERSION, REPLAY_V4_SCHEMA_VERSION, REPLAY_V5_SCHEMA_VERSION, REPLAY_V39_SCHEMA_VERSION, REPLAY_V6_SCHEMA_VERSION, REPLAY_V7_SCHEMA_VERSION, REPLAY_V8_SCHEMA_VERSION, REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope?.schemaVersion)) {
     throw new Error('unsupported replay envelope version');
   }
   assertReplayEnvelopeShape(envelope);
+  if ((envelope.episodeDefinition?.id === 'phase-3-like-denominator-addition' && envelope.episodeDefinition?.revision === '2') !== (envelope.schemaVersion === REPLAY_V40_SCHEMA_VERSION)) throw new TypeError('Plan 113 like addition requires replay v40');
   const content = [REPLAY_V9_SCHEMA_VERSION, REPLAY_V10_SCHEMA_VERSION].includes(envelope.schemaVersion)
     ? null
     : reconstructContent(envelope.contentIdentity);

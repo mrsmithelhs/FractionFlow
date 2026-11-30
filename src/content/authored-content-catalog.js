@@ -9,6 +9,7 @@ import {
   MATERIALIZED_PLAN17_ADDITIONS,
   MATERIALIZED_PLAN32_ADDITIONS,
   MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS,
+  MATERIALIZED_PLAN113_LIKE_ADDITIONS,
   MATERIALIZED_PLAN36_SUBTRACTIONS,
   MATERIALIZED_PLAN36_PLAN113,
 } from './authored-problem-materializer.js';
@@ -31,7 +32,7 @@ function identityKey(fixtureId, authoringRevision) {
 const plan32ByIdentity = new Map(MATERIALIZED_PLAN32_ADDITIONS.map((entry) => [
   identityKey(entry.fixtureId, entry.authoringRevision), entry,
 ]));
-const plan20ByIdentity = new Map(MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS.map((entry) => [
+const plan20ByIdentity = new Map([...MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS, ...MATERIALIZED_PLAN113_LIKE_ADDITIONS].map((entry) => [
   identityKey(entry.fixtureId, entry.authoringRevision), entry,
 ]));
 const plan19ByIdentity = new Map(MATERIALIZED_PLAN19_ADDITIONS.map((entry) => [
@@ -63,7 +64,7 @@ for (const item of MATERIALIZED_PLAN32_ADDITIONS) {
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, item.fixture);
 }
-for (const item of MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS) {
+for (const item of [...MATERIALIZED_PLAN20_LIKE_DENOMINATOR_ADDITIONS, ...MATERIALIZED_PLAN113_LIKE_ADDITIONS]) {
   const key = identityKey(item.fixtureId, item.authoringRevision);
   if (curatedFixturesByIdentity.has(key)) throw new TypeError(`duplicate curated fixture identity: ${key}`);
   curatedFixturesByIdentity.set(key, item.fixture);

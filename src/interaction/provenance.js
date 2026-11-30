@@ -203,7 +203,7 @@ function visibleFields(state) {
     };
   }
   const isPlan20 = state.episodeDefinition?.id === 'phase-3-like-denominator-addition'
-    && state.episodeDefinition?.revision === '1';
+    && ['1','2'].includes(state.episodeDefinition?.revision);
   if (isPlan20 && state.beat === 'operate') {
     return {
       representationRole: state.established.route === 'symbolic-continuation'

@@ -468,7 +468,7 @@ function currentTaskHelp(state) {
   if (request.beat === 'decide') return { kind: 'common-denominator', status: 'requested' };
   if (request.beat === 'operate'
     && state.episodeDefinition?.id === 'phase-3-like-denominator-addition'
-    && state.episodeDefinition?.revision === '1') {
+    && ['1','2'].includes(state.episodeDefinition?.revision)) {
     return { kind: 'like-denominator-operation', status: 'requested' };
   }
   return {

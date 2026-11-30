@@ -1,4 +1,6 @@
 import { PLAN112_TYPES } from './plan112-catalog.js';
+import { PLAN113_LIKE_ADDITION_RECORDS, PLAN113_LIKE_ADDITION_SET } from '../content/data/plan113-like-addition.js';
+import { PLAN113_LIKE_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN35_PLAN113_RECORDS, PLAN35_PLAN113_SET } from '../content/data/plan35-addition-recipe-records.js';
 import { PLAN36_PLAN113_RECORDS, PLAN36_PLAN113_SET } from '../content/data/plan36-like-denominator-subtraction-records.js';
 import { PLAN45_COMPARISON_PRACTICE_SET_V2 } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
@@ -17,6 +19,7 @@ const banks = new Map([
   ['mixed-number-addition-without-regrouping',PLAN72_REVISION_2_RECORDS],
 ]);
 const types=PLAN112_TYPES.map(base=>{
+ if(base.id==='like-denominator-addition') return {...base,setId:PLAN113_LIKE_ADDITION_SET.id,setRevision:PLAN113_LIKE_ADDITION_SET.revision,episodeDefinition:PLAN113_LIKE_ADDITION_EPISODE_DEFINITION,items:PLAN113_LIKE_ADDITION_RECORDS.map(r=>({id:r.itemId,fixtureId:r.fixtureId,authoringRevision:r.authoringRevision,episodeDefinitionId:PLAN113_LIKE_ADDITION_EPISODE_DEFINITION.id,episodeDefinitionRevision:'2'}))};
  if(base.id==='sum-under-one') {
   const prior=new Map(base.items.map(item=>[item.id,item])), candidates=new Map(PLAN35_PLAN113_RECORDS.map(record=>[record.itemId,record]));
   const items=PLAN35_PLAN113_SET.itemIds.map(id=>{if(prior.has(id))return prior.get(id);const r=candidates.get(id);if(!r)throw new TypeError('Missing Plan 35 item');return {id:r.itemId,fixtureId:r.fixtureId,authoringRevision:r.authoringRevision,episodeDefinitionId:r.definitionId,episodeDefinitionRevision:r.definitionRevision,patternId:r.recipeId,patternRevision:r.patternRevision,targetDenominator:r.targetDenominator,taskDataId:r.taskDataId,taskDataRevision:r.taskDataRevision};});

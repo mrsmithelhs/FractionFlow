@@ -191,7 +191,7 @@ function responseForEntry(definition, entry, taskContext = null) {
 
 function isPlan20Definition(definition) {
   return definition?.id === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.id
-    && definition?.revision === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.revision;
+    && ['1','2'].includes(definition?.revision);
 }
 
 function sharedUnitFromValidatedContent(instance) {
@@ -330,9 +330,11 @@ function assertInstance(instance, definition) {
   const isPlan17Contract = identityContract?.resultStackCapability === 'plan17-two-whole-stack-v1';
   const isPlan20Contract = definition.id === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.id
     && definition.revision === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.revision;
+  const isPlan113Like = definition.id === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.id && definition.revision === '2';
   const isPlan18 = definition.id === PLAN18_NESTED_DEFINITION_ID && definition.revision === '1';
   const isPlan35 = definition.id === 'phase-3-reusable-addition-recipes' && definition.revision === '1';
   const isPlan40 = isPlan40SubtractionRecipeDefinition(definition);
+  const registeredPlan113Like = isPlan113Like ? resolveAuthoredContent(instance.provenance?.fixtureId, instance.provenance?.authoringRevision) : null;
   const registeredCrossing = identityContract?.resultStackCapability === 'plan17-two-whole-stack-v1'
     ? resolveAuthoredContent(identityContract.fixtureId, identityContract.authoringRevision)
     : null;
@@ -384,6 +386,12 @@ function assertInstance(instance, definition) {
     && instance.classification?.transformations?.canonicalRenaming?.right === false
     && definition.includeReflection === false
   );
+  const plan113LikeMatches = !isPlan113Like || (registeredPlan113Like?.authoringRevision === 'plan113-like-add-v1'
+    && registeredPlan113Like?.recipe?.id === 'plan113-like-addition' && registeredPlan113Like.recipe.revision === '1'
+    && registeredPlan113Like?.fixture?.selector === 'like-denominator-addition' && registeredPlan113Like.fixture.profileId === 'curated-review'
+    && instance.request.selector === 'like-denominator-addition' && instance.request.operation === 'add' && instance.request.overlays.length === 0
+    && formMatches(instance.operands?.left?.initialForm, registeredPlan113Like.fixture.left) && formMatches(instance.operands?.right?.initialForm, registeredPlan113Like.fixture.right)
+    && instance.classification.denominator.relationship === 'same' && !instance.classification.transformations.canonicalRenaming.left && !instance.classification.transformations.canonicalRenaming.right && definition.includeReflection === false);
   if ((instance.request.selector !== definition.selector
       && !(isPlan35 && ['relatively-prime-addition', 'nested-denominator-addition', 'shared-factor-addition'].includes(instance.request.selector))
       && !(isPlan40 && ['relatively-prime-subtraction', 'nested-denominator-subtraction', 'shared-factor-subtraction'].includes(instance.request.selector)))

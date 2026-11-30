@@ -11,6 +11,7 @@ import { validateProblemInstance } from './validation.js';
 import { COMPACT_ADDITION_RECORDS } from './data/compact-addition-records.js';
 import { SHARED_FACTOR_ADDITION_RECORDS } from './data/shared-factor-addition-records.js';
 import { CROSSING_ADDITION_RECORDS } from './data/crossing-addition-records.js';
+import { PLAN113_LIKE_ADDITION_RECORDS } from './data/plan113-like-addition.js';
 import { PLAN20_LIKE_DENOMINATOR_ADDITION_RECORDS } from './data/plan20-like-denominator-addition-records.js';
 import {
   PLAN36_SUBTRACTION_AUTHORING_REVISION,
@@ -390,6 +391,26 @@ function materializePlan20LikeDenominatorAdditionRecords(records = PLAN20_LIKE_D
     });
   }));
 }
+
+// Separate approved Plan 113 batch; the original fixed Plan 20 materializer stays unchanged.
+export function materializePlan113LikeAdditionRecords(records = PLAN113_LIKE_ADDITION_RECORDS) {
+  requireValid(Array.isArray(records) && JSON.stringify(records) === JSON.stringify(PLAN113_LIKE_ADDITION_RECORDS), 'Plan 113 like addition requires its exact registered batch');
+  const ids = new Set(), fixtures = new Set();
+  return deepFreeze(records.map(record => {
+    exactKeys(record, ['itemId','fixtureId','authoringRevision','left','right'], 'Plan 113 like addition');
+    const d=Number(record.left.denominator), a=Number(record.left.numerator), b=Number(record.right.numerator);
+    requireValid(record.authoringRevision === 'plan113-like-add-v1' && /^[1-9][0-9]*$/.test(record.left.numerator) && /^[1-9][0-9]*$/.test(record.right.numerator) && ['3','4','5','6','7','8','10','12'].includes(record.left.denominator) && record.right.denominator === record.left.denominator && record.left.kind === 'fraction' && record.right.kind === 'fraction' && a<d && b<d && a+b<d, 'Plan 113 like addition operands outside approved range');
+    const key=`${record.fixtureId}@${record.authoringRevision}`;
+    requireValid(!ids.has(record.itemId) && !fixtures.has(key), 'Plan 113 like addition identities must be unique'); ids.add(record.itemId);fixtures.add(key);
+    const fixture=deepFreeze({id:record.fixtureId,authoringRevision:record.authoringRevision,profileId:'curated-review',selector:'like-denominator-addition',overlays:[],left:record.left,right:record.right});
+    const instance=buildCuratedProblem({fixture,selector:fixture.selector,overlays:fixture.overlays,profileId:fixture.profileId,candidate:{left:fixture.left,right:fixture.right,reviewedTransitions:[]}});
+    requireValid(validateProblemInstance(instance).valid && instance.classification.denominator.relationship === 'same' && !instance.classification.transformations.canonicalRenaming.left && !instance.classification.transformations.canonicalRenaming.right, 'Plan 113 fixture must be exact and have no renaming');
+    const eligibility=evaluateInstanceEligibility(instance);
+    requireValid(eligibility.paths.canonical?.rendering === 'eligible' && eligibility.paths.canonical.targetDenominator === record.left.denominator, 'Plan 113 shared unit must be eligible');
+    return deepFreeze({itemId:record.itemId,fixtureId:record.fixtureId,authoringRevision:record.authoringRevision,taskDataRevision:'plan113-like-add-v1',recipe:{id:'plan113-like-addition',revision:'1'},fixture,instance,premiseChecks:null,reflectionChoices:null});
+  }));
+}
+export const MATERIALIZED_PLAN113_LIKE_ADDITIONS = materializePlan113LikeAdditionRecords();
 
 export const MATERIALIZED_PLAN32_ADDITIONS = materializeCompactAdditionRecords();
 export const MATERIALIZED_PLAN19_ADDITIONS = materializeSharedFactorAdditionRecords();

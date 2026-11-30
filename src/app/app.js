@@ -241,6 +241,17 @@ function canonicalInstance(item, conditions = REGISTERED_CONDITIONS, practiceTyp
     }
     return instance;
   }
+  if (definition.id === PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION.id && definition.revision === '2') {
+    if (authoredContent.itemId !== item.id || authoredContent.authoringRevision !== 'plan113-like-add-v1'
+      || authoredContent.recipe?.id !== 'plan113-like-addition' || authoredContent.recipe.revision !== '1'
+      || instance.request.selector !== 'like-denominator-addition' || instance.request.operation !== 'add'
+      || instance.classification.denominator.relationship !== 'same'
+      || instance.classification.transformations.canonicalRenaming.left || instance.classification.transformations.canonicalRenaming.right
+      || evaluateInstanceEligibility(instance).paths.canonical.rendering !== 'eligible') {
+      throw new Error('Plan 113 like-addition item does not match its exact registered contract');
+    }
+    return instance;
+  }
   if (definition.id === PLAN34_EPISODE_DEFINITION_ID) {
     const taskContext = resolvePlan34TaskContext(instance, item.patternId, item.patternRevision, item.targetDenominator, { practiceSetRevision: practiceType?.setRevision ?? '5' });
     if (taskContext.itemId !== item.id
