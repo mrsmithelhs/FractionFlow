@@ -25,6 +25,10 @@
 .review-wave button { padding: .5rem 1rem; margin: .4rem .4rem .4rem 0; border: 1px solid var(--app-border); border-radius: .5rem; background: var(--app-accent-soft); color: var(--app-ink); }
 .review-wave button[data-focus="group"][aria-pressed="true"] { background: var(--app-accent); border-color: var(--app-accent); color: #fff; }
 .review-wave button.control-btn:hover { background: var(--app-accent); color: #fff; }
+.review-wave button.fraction-control.control-btn { background: var(--ff-btn-primary-bg); border-color: var(--ff-btn-primary-bg); color: var(--ff-btn-primary-text); }
+.review-wave button.fraction-control.control-btn:hover { background: var(--ff-btn-primary-hover); }
+.review-wave button.fraction-control.app-secondary-button { background: var(--app-surface); border-color: var(--app-border); color: var(--app-ink); }
+.review-wave button.fraction-control.app-secondary-button:hover { background: var(--app-accent-soft); border-color: var(--app-accent); }
 .review-wave button, .review-wave label, .review-wave h1 { max-width: 100%; overflow-wrap: anywhere; }
 .review-wave label { display: inline-flex; flex-direction: column; margin: .5rem .75rem .5rem 0; }
 .review-wave input { width: 7rem; max-width: 100%; padding: .5rem; }
@@ -713,6 +717,7 @@ body,
 .plan39-check-position {
   min-height: 44px;
 }
+.plan39-check-position:disabled { opacity: 0.55; cursor: not-allowed; }
 
 .plan39-controls {
   display: grid;

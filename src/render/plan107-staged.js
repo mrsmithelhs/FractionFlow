@@ -167,7 +167,7 @@ export function mount107Staged(
     root.append(group);
     const check = el('button', 'Check');
     check.type = 'button';
-    check.className = 'fraction-control';
+    check.className = 'fraction-control control-btn';
     check.onclick = () => dispatch({ type: 'check' }, 'feedback');
     root.append(check);
     for (const node of inputs) {

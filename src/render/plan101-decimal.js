@@ -32,13 +32,13 @@ export function mountPlan101(root, identity, onNext = () => {}, options = {}) {
     const fields=task.direction === 'fraction-to-decimal' ? [['decimal','Decimal']] : [['numerator','Numerator'],['denominator','Denominator']];
     const fieldHost=document.createElement('div'); if(task.direction==='decimal-to-fraction') fieldHost.className='p101-fraction-entry';
     for (const [field,label] of fields) { const wrapper=document.createElement('label'); wrapper.textContent=label; const input=document.createElement('input'); input.type='text'; input.maxLength=128; input.inputMode=field === 'decimal' ? 'decimal' : 'numeric'; input.value=state.draft[field]; input.addEventListener('input',()=>{ const intent={type:'edit',field,value:input.value};state=options.applyIntent?options.applyIntent(intent):applyPlan101(state,intent); const status=root.querySelector('[role=status]'); if(status) status.textContent=''; }); wrapper.append(input); fieldHost.append(wrapper); } form.append(fieldHost);
-    const check=document.createElement('button'); check.textContent='Check'; form.append(check); root.append(form);
+    const check=document.createElement('button');check.classList.add('fraction-control','control-btn'); check.textContent='Check'; form.append(check); root.append(form);
     const status=document.createElement('p'); status.setAttribute('role','status'); const result=state.result;
     if(result?.status === 'incomplete') status.textContent=task.direction==='fraction-to-decimal' && /^\.\d+$/.test(state.draft.decimal.trim()) ? 'Put a 0 before the decimal point.' : 'Finish entering your answer.';
     if(result?.status === 'malformed') status.textContent=task.direction === 'fraction-to-decimal' ? 'Enter a decimal with digits on both sides of the dot.' : 'Use whole numbers. The denominator must be greater than zero.';
     if(result?.status === 'unequal') status.textContent='Not quite. Try again.';
     root.append(status);
-    root.append(button(state.help?'Close help':'Help',()=>send({type:'help'})));
+    const help=button(state.help?'Close help':'Help',()=>send({type:'help'})); help.classList.add('fraction-control','app-secondary-button'); root.append(help);
     if (state.help) {
       const section=document.createElement('section'); section.setAttribute('aria-label','Help');
       const example=display.example; const unit=example.places===10?'tenths':'hundredths'; const place=example.places===10?'first':'second';

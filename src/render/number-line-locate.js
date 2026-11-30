@@ -862,6 +862,7 @@ export function createNumberLineLocateRenderer({
         className: 'plan39-check-position',
         disabled: !previewHandle,
       });
+      check.classList.add('fraction-control', 'control-btn');
       checkButton = check;
       activeControls.appendChild(check);
       check.addEventListener('click', () => {

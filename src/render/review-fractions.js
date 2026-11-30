@@ -14,5 +14,5 @@ export function stackFractions(root) {
     }
     fragment.append(node.data.slice(start)); node.replaceWith(fragment);
   }
-  root.querySelectorAll('button').forEach(button=>button.classList.add('control-btn'));
+  root.querySelectorAll('button:not(.app-secondary-button):not(.control-btn)').forEach(button=>button.classList.add('control-btn'));
 }

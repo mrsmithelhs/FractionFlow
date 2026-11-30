@@ -46,8 +46,8 @@ export function mountPlan109(root, identity, onNext=()=>{}) {
         input.oninput=()=>{state=applyPlan109(state,{type:'edit',field,value:input.value});const status=root.querySelector('[role=status]');if(status)status.textContent='';};
         wrapper.append(input);host.append(wrapper);
       }
-      form.append(host);const check=element('button','Check');check.type='submit';form.append(check);root.append(form);
-      const help=button(state.help?'Close help':'Help','help',()=>send({type:'help'},'help'));
+      form.append(host);const check=element('button','Check');check.classList.add('fraction-control','control-btn');check.type='submit';form.append(check);root.append(form);
+      const help=button(state.help?'Close help':'Help','help',()=>send({type:'help'},'help'));help.classList.add('fraction-control','app-secondary-button');
       help.setAttribute('aria-expanded',String(state.help));root.append(help);
       if(state.help) {
         const section=element('section');section.setAttribute('aria-label','Help');
