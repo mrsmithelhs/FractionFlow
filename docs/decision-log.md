@@ -1428,3 +1428,21 @@ The [Plan 90 subtraction repair](../reports/development/plan-90-goal-linked-mana
 applies the rule to unlike-denominator subtraction. Review the remaining
 success messages before changing them, so any useful mathematical explanation
 has a clear place in the result.
+
+### DECISION-055 - Adopt the three-tier representation policy for scaling beyond unit grids
+
+**Date:** 2026-12-06
+
+**Decision:** The owner adopts the **three-tier representation policy** as the design baseline for new problem families and visual-scaling work:
+
+1. **Tier 1 — Partitioned Unit-Accurate:** Draw exact `1/n` cells or ticks for small-number conceptual grounding within reviewed `360px` / `200%` text legibility and touch ceilings.
+2. **Tier 2 — O(1) Schematic Visuals:** Use structural diagrams whose visual complexity stays constant as denominators or divisors grow — open/generic area rectangles and partial-product boxes, unpartitioned labeled tape/bar schemas, sparse benchmark number lines (`0, 1/2, 1, 2`) and zoomed local-interval lines, and compact `2×2` or `2×3` ratio/equivalence tables — each with first-class linear text and ARIA parity.
+3. **Tier 3 — Faded-Step Symbolic:** Structured symbolic execution with backward-faded step scaffolds and honest recoverable boundaries (`DECISION-036`) when learner entries exceed authored visual capability.
+4. **No binary cliff:** Exceeding a unit-grid density ceiling transitions to an O(1) Tier 2 schematic or authorized continuation; never strip visual support straight to bare symbols merely because denominators or cell counts grow.
+5. **Three-control separation:** Deterministically separate `visualFitTier`, `problemStructure`, and `scaffoldLevel` in `src/math/` and `src/content/`, freezing the resulting beat schedule once at episode construction (`DECISION-034`). A large-denominator problem may remain high-support.
+6. **Stable runs and explicit bridge:** Keep each practice run within one stable representation tier rather than oscillating mid-run on accidental denominator draws. Introduce Tier 2 through an explicit **Bridge episode** requiring an active learner correspondence check.
+7. **Small-Number Parallel Worked Analogy as Level-2 Help:** On Tier 2/3 episodes, optional Help stacks a tiny 4–6 cell partitioned analogy vertically above the large target with one alignment cue rather than attempting dense hairline grids.
+
+**Evidence boundaries:** Specific numeric grid cutoffs (e.g., cell or tick ceilings) are engineering, accessibility, and legibility bounds rather than empirically fixed cognitive cutoffs. Stacking a small-number parallel analogy above a larger target in FractionFlow remains a design hypothesis to validate through rendered review and observation.
+
+**Related:** `DECISION-008`, `DECISION-011`, `DECISION-016`, `DECISION-034`, `DECISION-035`, `DECISION-036`; [three-tier-representation-policy-research.md](../reports/orchestration/three-tier-representation-policy-research.md); [representation-capacity-and-scaffold-fading-research.md](../reports/orchestration/representation-capacity-and-scaffold-fading-research.md); Plans 115–122.
