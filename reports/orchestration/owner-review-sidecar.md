@@ -90,3 +90,47 @@ Initialized 2026-12-06. **Owned by the Owner Review thread.**
 - **Owner decision (exact wording):** "Authorized complete"
 - **Scope, constraints & follow-ups:** Authorized orchestration to inspect each progress report for `plan-97`, `plan-104`, `plan-107`, `plan-108`, and `plan-111` and close (`complete`) or park (`parked`) them on `docs/development/README.md` with written resolutions. Strictly board bookkeeping — authorizes no ordinary admission or production deployment changes.
 - **Preview method & observations:** Housekeeping decision reviewed against `owner-review-queue.md` (`27893a620cda27ce5b3e470810fb80e2c9b17644`); no live preview required.
+
+---
+
+### `ORQ-08` — Plan 112: Ordinary Admission Spot-Check & Packet Closure
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `59c4b3c6ae9acbe9fe20b4aba84bcf63b4d5e460` (`59c4b3c6`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Accept, closure authorized."
+- **Scope, constraints & follow-ups:** Rendered acceptance of ordinary admission for all 10 ready Plan 112 banks (`397` items across `22` chooser entries in `5` groups) under `DECISION-056` Option A (6-problem max seeded category-coverage short-visit draw with normalized-value uniqueness for decimals), and authorized closing `plan-112-integrate-ready-problem-banks` from `in-progress` to `complete`. Separate gates remain open: production deployment, physical touchscreen ergonomics, OS zoom reflow outside root `rem` scaling, and live screen-reader speech output.
+- **Preview method & observations:** Recreated pinned preview from `git archive 59c4b3c6ae9acbe9fe20b4aba84bcf63b4d5e460` in `node_modules/.cache/ff-pin-59c4b3c6` and served via Vite on `http://127.0.0.1:5270/FractionFlow/` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-09` — Plan 114: Curated 20-Cell Measuring Bank (`division-measure-v4`)
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `59c4b3c6ae9acbe9fe20b4aba84bcf63b4d5e460` (Stage 1 report-local deliverable; `src/` untouched)
+- **Status:** `decided`
+- **Owner decision (exact wording):** "Approve 1." / "I accept your recommendations for 2 and 3."
+- **Scope, constraints & follow-ups:** (1) Approved the 31-item curated 20-cell measuring bank (`division-measure-v4`) for Stage 2 integration. (2) Measuring and Equal Sharing share Stage 2 ordinary chooser admission target, with each gated independently on its own rendered and house-style verification. (3) Chosen narrow-viewport (`360px / 200%`) layout for `13..20`-cell strips: **stacked multi-row meter strips** (preserving zero horizontal overflow). Separate gates remain open: Stage 2 implementation, rendered acceptance, named ordinary admission, and production deployment.
+- **Preview method & observations:** Scope/curation decision reviewed against `measuring-20cell-bank.md` and `measuring-20cell-output.json`; no `src/` edits or live preview required.
+
+---
+
+### `ORQ-10` — Plan 114: Equal Sharing 15-Context Starting-Setup Pool
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `59c4b3c6ae9acbe9fe20b4aba84bcf63b4d5e460` (Stage 1 report-local deliverable; `src/` untouched)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Approve"
+- **Scope, constraints & follow-ups:** Approved the 15 non-named, grade-appropriate linear sharing contexts (`wall-space`, `big-poster`, `long-table`, `ribbon`, `chalkboard-tray`, `garden-bed`, `bulletin-board`, `craft-string`, `sidewalk-chalk`, `reading-bench`, `painted-mural`, `paper-banner`, `wood-plank`, `yarn`, `bookshelf-space`), the starting-setup-only boundary (worked steps, visual meter strips, help copy, and symbolic quotients remain in `meters`), and ordinary chooser admission placement alongside `ORQ-09` for Stage 2 implementation into `src/`. Separate gates remain open: Stage 2 implementation, house-style migration, rendered acceptance, named ordinary admission, and production deployment.
+- **Preview method & observations:** Scope/copy decision reviewed against `sharing-contexts-proposal.md` and `sharing-contexts-validate.mjs` (`31/31` pass); no `src/` edits or live preview required.
+
+---
+
+### `ORQ-11` — Plan 114: 5 Line/Whole Fit-Probe Bounds & Plan 106 House Shell Scope
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `59c4b3c6ae9acbe9fe20b4aba84bcf63b4d5e460` (Stage 1 empirical probe synthesis; `src/` untouched)
+- **Status:** `decided`
+- **Owner decision (exact wording):** "I accept all your recommendations."
+- **Scope, constraints & follow-ups:** Confirmed Stage 2 per-family bounds: (1) One-whole placement (`0–1`): expand to **11–13 distinct items**; (2) Two-whole placement (`0–2`): **Option A — cap at fourths/sixths on `0–2`** (Tier 1, avoids `7.4375px` steps; eighths deferred); (3) Whole plus remainder (`0–2`): expand to **~9+ distinct amounts** using halves/thirds/fourths; (4) Mixed-to-improper recognition (`0–2`): **cap at halves/thirds/fourths on `0–2`** (avoids `10.4375px` marker occlusion); (5) Plan 106 line-to-notation: **approve house-shell integration** (normal `Check`, `Help`, feedback, navigation, `v28` replay) **+ cap dense eighths/tenths to `0–2`** (`13.29px`/`10.63px`), restricting `0–3` to halves/thirds/fourths/fifths. Separate gates remain open: Stage 2 implementation, rendered acceptance, named ordinary admission, and production deployment.
+- **Preview method & observations:** Scope/bounds decision reviewed against `line-whole-fit-probes.md` and `phase-3-follow-up-obligations.md`; no `src/` edits or live preview required.
