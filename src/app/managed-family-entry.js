@@ -87,7 +87,7 @@ export function prepareManagedFamilyEntry(entry, supportId, activeCondition = ge
   if (!entry || typeof entry !== 'object') fail('entry shape');
   const expected = PLAN90_FAMILY_ENTRIES[entry.itemId];
   if (!expected || !same(entry, expected)) fail('entry identity or revision');
-  const type = getPracticeType(expected.typeId);
+  const type = getPracticeType(expected.typeId, expected.setRevision);
   const item = type?.items.find(candidate => candidate.id === expected.itemId);
   if (!type || type.setId !== expected.setId || type.setRevision !== expected.setRevision || !item
     || item.fixtureId !== expected.fixtureId || item.authoringRevision !== expected.itemRevision

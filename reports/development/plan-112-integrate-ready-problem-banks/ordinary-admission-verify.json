@@ -1,0 +1,70 @@
+{
+  "baseUrl": "http://127.0.0.1:56080/FractionFlow/",
+  "chooserCount": 22,
+  "chooserGroupCount": 5,
+  "uniqueChooserIds": 22,
+  "layoutSweeps": [
+    {
+      "config": "desktop-1280x800",
+      "bankCount": 10,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "chromebook-1093x614",
+      "bankCount": 10,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "mobile-360x740",
+      "bankCount": 10,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "mobile-360x740-200pct",
+      "bankCount": 10,
+      "maxOverflowDelta": -15
+    }
+  ],
+  "benchmarkVisit": {
+    "completedItems": 6,
+    "uniqueItems": 6,
+    "firstRunSample": [
+      "1 over 5 plus 9 over 10",
+      "5 over 7 plus 3 over 6"
+    ],
+    "reentrySample": [
+      "2 over 3 plus 3 over 4",
+      "3 over 4 plus 1 over 4"
+    ]
+  },
+  "journeys": {
+    "product": {
+      "aria": "One length is 3 of 7 equal parts of one meter. There are 14 equal lengths.",
+      "solved": "6 0/7"
+    },
+    "set": {
+      "count": 12,
+      "frac": "5/6",
+      "solved": 10
+    },
+    "decimalForward": {
+      "source": "9/100",
+      "chosenDen": 100,
+      "hasChoiceStage": false,
+      "decimalStr": "0.09",
+      "viewToggleLabel": "Read the steps"
+    },
+    "decimalReverse": {
+      "source": "0.02",
+      "unitChoice": "hundredths",
+      "answer": "2/100"
+    },
+    "improper": {
+      "source": "1 and 2/7",
+      "numeratorAnswer": 9
+    }
+  },
+  "managedStartOk": true,
+  "localStorageKeysAfterAll": [],
+  "errors": []
+}

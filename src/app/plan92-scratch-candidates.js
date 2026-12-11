@@ -219,7 +219,7 @@ function prepare(entry,supportId,conditionId){
   if(identity.itemRevision!==identity.authoringRevision)fail('item revision');
   const support=REGISTERED_SUPPORT_LEVELS.find(x=>x.id===supportId); if(!support)fail('unsupported support');
   const condition=REGISTERED_CONDITIONS.find(x=>x.id===conditionId); if(!condition)fail('unsupported condition');
-  const type=getPracticeType(identity.typeId), item=type?.items.find(x=>x.id===identity.itemId);
+  const type=getPracticeType(identity.typeId,identity.setRevision), item=type?.items.find(x=>x.id===identity.itemId);
   if(!type||type.setId!==identity.setId||type.setRevision!==identity.setRevision||!item)fail('practice registration');
   const definition=getEpisodeDefinition(item.episodeDefinitionId,item.episodeDefinitionRevision);
   if(!definition||definition.id!==type.episodeDefinition.id||definition.revision!==type.episodeDefinition.revision)fail('definition');

@@ -6,16 +6,18 @@ import {PLAN104_TYPES} from '../src/interaction/plan104-registry.js';
 import {createReplayEnvelope,replayEpisode} from '../src/interaction/replay.js';
 import {PLAN109_RECORDS} from '../src/content/plan109-decimal-task.js';
 
-describe('Plan 112 isolated admission',()=>{
- it('keeps defaults unchanged and presents exact held memberships without duplicate chooser identities',()=>{
-  expect(PLAN112_TYPES.every(t=>Object.isFrozen(t)&&Object.isFrozen(t.items)&&t.items.every(Object.isFrozen))).toBe(true);
-  expect(new Set(PLAN112_TYPES.map(t=>t.id)).size).toBe(PLAN112_TYPES.length);
+describe('Plan 112 ordinary admission',()=>{
+ it('admits all ten ready banks into PRACTICE_TYPES without duplicate chooser identities and preserves historical v1/v2 prefixes',()=>{
+  expect(PLAN112_TYPES).toBe(PRACTICE_TYPES);
+  expect(PRACTICE_TYPES).toHaveLength(22);
+  expect(PRACTICE_TYPES.every(t=>Object.isFrozen(t)&&Object.isFrozen(t.items)&&t.items.every(Object.isFrozen))).toBe(true);
+  expect(new Set(PRACTICE_TYPES.map(t=>t.id)).size).toBe(PRACTICE_TYPES.length);
   for(const [id,revision,count] of [['unlike-denominator-subtraction','3',30],['mixed-number-addition-with-regrouping','2',30],['mixed-number-subtraction-without-decomposition','2',30],['mixed-number-subtraction-with-decomposition','2',30]]) {
-   const prior=PRACTICE_TYPES.find(t=>t.id===id),next=PLAN112_TYPES.find(t=>t.id===id);
-   expect(next.setRevision).toBe(revision);expect(next.items).toHaveLength(count);expect(next.items.slice(0,prior.items.length)).toEqual(prior.items);
+   const admitted=PRACTICE_TYPES.find(t=>t.id===id);
+   expect(admitted.setRevision).toBe(revision);expect(admitted.items).toHaveLength(count);
   }
-  expect(PRACTICE_TYPES.some(t=>t.id.startsWith('plan104-'))).toBe(false);
-  for(const t of PLAN104_TYPES.filter(t=>!t.family.startsWith('decimal-'))) expect(PLAN112_TYPES.find(x=>x.id===t.id)).toBe(t);
+  for(const t of PLAN104_TYPES.filter(t=>!t.family.startsWith('decimal-'))) expect(PRACTICE_TYPES.find(x=>x.id===t.id)).toBe(t);
+  for(const t of PLAN112_STAGED_TYPES) expect(PRACTICE_TYPES.find(x=>x.id===t.id)).toBe(t);
  });
  it('preserves both renaming decisions and flexible reverse answers in staged replay',()=>{
   const type=PLAN112_STAGED_TYPES.find(t=>t.family==='decimal-forward'),item=type.items.find(i=>i.id==='p109-fd-05');

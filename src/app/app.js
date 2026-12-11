@@ -106,6 +106,7 @@ import {
   REGISTERED_CONDITIONS,
 } from './conditions.js';
 import { PRACTICE_TYPES } from './practice-types.js';
+import { drawShortVisit, isShortVisitBank, nextRandomSeed, SHORT_VISIT_MAX_ITEMS } from './short-visit.js';
 import {plan104Identity,createPlan104,applyPlan104,completePlan104} from '../interaction/plan104-registry.js';
 import {mountPlan100} from '../render/plan100-products.js';
 import {mountPlan101} from '../render/plan101-decimal.js';
@@ -501,6 +502,8 @@ export function createFractionFlowApp({
   divisionReview = null,
   prototypeReview = null,
   measureR2Review = null,
+  shortVisitSelection = true,
+  shortVisitSeed = null,
   initialSupportLevelId = getDefaultSupportLevel().id,
 } = {}) {
   const sessionHooks = { ...practiceRecordHooks, ...sessionTestHooks };
@@ -522,6 +525,7 @@ export function createFractionFlowApp({
   let selectedSupportLevel = getRegisteredSupportLevel(initialSupportLevelId);
   let selectedPracticeType = null;
   let activePracticeItemIndex = null;
+  let activeShortVisitManifest = null;
   const fourMixedSequence = mixedAdditionReview ? resolveMixedAdditionPreview(practiceTypes) : null;
   const longSequences = longArithmeticReview ? {add:resolveLongArithmeticPreview(practiceTypes,'add'), subtract:resolveLongArithmeticPreview(practiceTypes,'subtract')} : null;
   let mixedSequence = null;
@@ -1452,7 +1456,7 @@ export function createFractionFlowApp({
     if (divisionReview && PLAN108_TYPES.includes(practiceType) && practiceType.id===`plan108-${divisionReview.mode}`) return {item,instance:null,state:createDivision({itemId:item.id,revision:item.revision})};
     if (missingReview?.staged && practiceType === PLAN107_STAGED_TYPE) return {item,instance:null,state:create107Staged({itemId:item.id,revision:item.revision})};
     if (missingReview && practiceType === PLAN107_TYPE) return {item,instance:null,state:createPlan107({itemId:item.id,revision:item.revision})};
-    if (plan112Review && PLAN112_STAGED_TYPES.includes(practiceType)) return {item,instance:null,state:createPlan112Staged(plan112StagedIdentity(practiceType,item))};
+    if (practiceType.adapter === 'plan112-staged') return {item,instance:null,state:createPlan112Staged(plan112StagedIdentity(practiceType,item))};
     if (stagedReview && PLAN109_STAGED_TYPES.includes(practiceType)) return {item,instance:null,state:createStaged({itemId:item.id,revision:item.revision})};
     if (practiceType.family && practiceType.id.startsWith('plan104-')) {const definition=getEpisodeDefinition(item.episodeDefinitionId,item.episodeDefinitionRevision);if(definition.adapter!=='plan104'||definition.family!==practiceType.family)throw new TypeError('Invalid Plan 104 definition');return {item,instance:null,state:createPlan104(plan104Identity(practiceType,item))};}
     const definition = getEpisodeDefinition(item.episodeDefinitionId, item.episodeDefinitionRevision);
@@ -1528,22 +1532,49 @@ export function createFractionFlowApp({
     if (navigationNotice?.isConnected && !navigationNotice.hasAttribute('hidden')) navigationNotice.focus();
   }
 
+  function resolveVisitPracticeType(practiceType) {
+    if (
+      suppliedInstance === null
+      && !plan112Review
+      && !plan113Review
+      && reviewStartIndex === 0
+      && shortVisitSelection
+      && isShortVisitBank(practiceType)
+      && practiceType.items.length > SHORT_VISIT_MAX_ITEMS
+    ) {
+      const seed = typeof shortVisitSeed === 'function'
+        ? shortVisitSeed(practiceType)
+        : Number.isInteger(shortVisitSeed)
+          ? shortVisitSeed
+          : nextRandomSeed();
+      const { visitType, manifest } = drawShortVisit({ practiceType, seed });
+      activeShortVisitManifest = manifest;
+      return visitType;
+    }
+    activeShortVisitManifest = null;
+    return practiceType;
+  }
+
   function launchEntryPractice(practiceType, options = {}) {
     if (!practiceType || !practiceTypes.includes(practiceType)) return;
     mixedCursor = null;
+    let activeType;
     let prepared;
     try {
       entryTestHooks.prepare?.(practiceType);
+      activeType = resolveVisitPracticeType(practiceType);
+      const startIndex = (plan112Review || activeType.family) ? Math.min(reviewStartIndex, activeType.items.length - 1) : 0;
       prepared = suppliedInstance !== null
-        ? { state: createInitialState(suppliedInstance, practiceType, selectedCondition, selectedSupportLevel), itemIndex: null }
-        : { ...registeredItemEpisode(practiceType, (plan112Review || practiceType.family) ? Math.min(reviewStartIndex, practiceType.items.length - 1) : 0), itemIndex: (plan112Review || practiceType.family) ? Math.min(reviewStartIndex, practiceType.items.length - 1) : 0 };
+        ? { state: createInitialState(suppliedInstance, activeType, selectedCondition, selectedSupportLevel), itemIndex: null }
+        : { ...registeredItemEpisode(activeType, startIndex), itemIndex: startIndex };
     } catch {
+      activeShortVisitManifest = null;
       sessionEntryNotice.textContent = 'This practice could not be opened. Please try again or choose another practice.';
       setHidden(sessionEntryNotice, false); sessionEntryNotice.focus(); return;
     }
     try {
       setHidden(sessionEntryNotice, true);
-      installFreshEpisode(practiceType, prepared.itemIndex, prepared.state, { ...options, entryLaunch: true });
+      installFreshEpisode(activeType, prepared.itemIndex, prepared.state, { ...options, entryLaunch: true });
     } catch {
       recoverEntryDisplayFailure();
     }
@@ -1590,11 +1621,12 @@ export function createFractionFlowApp({
   function startPractice(practiceType, { focusEpisode = false, updateFragment = false } = {}) {
     if (!practiceType || !practiceTypes.includes(practiceType)) return;
     mixedCursor = null;
+    const activeType = resolveVisitPracticeType(practiceType);
     const injected = suppliedInstance !== null;
     const prepared = injected
-      ? { state: createInitialState(suppliedInstance, practiceType, selectedCondition, selectedSupportLevel), itemIndex: null }
-      : { ...registeredItemEpisode(practiceType, 0), itemIndex: 0 };
-    installFreshEpisode(practiceType, prepared.itemIndex, prepared.state, { focusEpisode, updateFragment });
+      ? { state: createInitialState(suppliedInstance, activeType, selectedCondition, selectedSupportLevel), itemIndex: null }
+      : { ...registeredItemEpisode(activeType, 0), itemIndex: 0 };
+    installFreshEpisode(activeType, prepared.itemIndex, prepared.state, { focusEpisode, updateFragment });
   }
 
   function retryCurrentItem() {
@@ -1853,6 +1885,7 @@ export function createFractionFlowApp({
 
   function returnToEntry() {
     mixedCursor = null;
+    activeShortVisitManifest = null;
     appRoot.querySelectorAll('.plan109-staged, .plan108-division').forEach(node=>node.remove());
     recordController?.retire();
     visualPlan59Renderer?.destroy(); linearPlan59Renderer?.destroy();
@@ -3077,7 +3110,7 @@ export function createFractionFlowApp({
       currentScene = null;
       pendingHashDestination = null; exitFocus = null;
       navigationRefusal = false; isTransitioning = false;
-      state = null; selectedPracticeType = null; activePracticeItemIndex = null;
+      state = null; selectedPracticeType = null; activePracticeItemIndex = null; activeShortVisitManifest = null;
       visualPlan59Renderer?.destroy(); linearPlan59Renderer?.destroy();
       visualPlan59Renderer = null; linearPlan59Renderer = null;
       visualCollectionRenderer?.destroy(); linearCollectionRenderer?.destroy();
@@ -3112,6 +3145,9 @@ export function createFractionFlowApp({
     },
     getState() {
       return state;
+    },
+    getActiveShortVisitManifest() {
+      return activeShortVisitManifest;
     },
     getManagedSessionWitness() {
       return managedSessionWitness ? structuredClone(managedSessionWitness) : null;

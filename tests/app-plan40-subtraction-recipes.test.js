@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import {
   PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE,
+  PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3,
   PLAN40_PRACTICE_TYPES_V9,
   PRACTICE_TYPES,
 } from '../src/app/practice-types.js';
@@ -8,6 +9,7 @@ import { createFractionFlowApp } from '../src/app/app.js';
 import {
   PLAN40_RECIPE_IDS,
   PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2,
+  PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3,
   PLAN40_DATA_ONLY_HOLDOUT_SET,
 } from '../src/content/data/plan40-reusable-subtraction-recipes-records.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
@@ -18,7 +20,7 @@ describe('Plan 40 app shell subtraction recipes integration', () => {
   });
 
   describe('Practice type registration and invariants', () => {
-    it('registers PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE in PRACTICE_TYPES with all 17 vetted items', () => {
+    it('preserves PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE v2 in PLAN40_PRACTICE_TYPES_V9 and registers v3 in PRACTICE_TYPES', () => {
       expect(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE.id).toBe('unlike-denominator-subtraction');
       expect(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE.label).toBe('Subtract fractions with different denominators');
       expect(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE.setId).toBe('unlike-subtraction-vetted-set');
@@ -30,12 +32,14 @@ describe('Plan 40 app shell subtraction recipes integration', () => {
 
       // Verify holdouts are excluded
       expect(
-        PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE.items.some((it) => PLAN40_DATA_ONLY_HOLDOUT_SET.itemIds.includes(it.id)),
+        PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3.items.some((it) => PLAN40_DATA_ONLY_HOLDOUT_SET.itemIds.includes(it.id)),
       ).toBe(false);
 
-      // Verify registration in PRACTICE_TYPES and PLAN40_PRACTICE_TYPES_V9
+      // Verify historical v2 registration in PLAN40_PRACTICE_TYPES_V9 and admitted v3 registration in PRACTICE_TYPES
       const registered = PRACTICE_TYPES.find((pt) => pt.id === 'unlike-denominator-subtraction');
-      expect(registered).toBe(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE);
+      expect(registered).toBe(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3);
+      expect(registered.setRevision).toBe('3');
+      expect(registered.items.map((it) => it.id)).toEqual(PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3.itemIds);
       expect(PLAN40_PRACTICE_TYPES_V9).toContain(PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE);
     });
 

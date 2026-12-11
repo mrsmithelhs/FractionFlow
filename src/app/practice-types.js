@@ -1,10 +1,10 @@
-import { PLAN82_RECORDS } from '../content/plan82-mixed-subtraction-task.js';
+import { PLAN82_RECORDS, PLAN82_RECORDS_V2 } from '../content/plan82-mixed-subtraction-task.js';
 import { PLAN84_RECORDS, PLAN84_IDENTITY } from '../content/plan84-mixed-improper-task.js';
 import { PLAN84_BRIDGE_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN82_SUBTRACTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN78_RECORDS } from '../content/plan78-mixed-subtraction-task.js';
+import { PLAN78_RECORDS, PLAN78_RECORDS_V2 } from '../content/plan78-mixed-subtraction-task.js';
 import { PLAN78_SUBTRACTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN74_RECORDS } from '../content/plan74-mixed-addition-task.js';
+import { PLAN74_RECORDS, PLAN74_RECORDS_V2 } from '../content/plan74-mixed-addition-task.js';
 import { PLAN74_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN72_RECORDS } from '../content/plan72-mixed-addition-task.js';
 import { PLAN72_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
@@ -37,12 +37,15 @@ import {
 } from '../content/data/plan36-like-denominator-subtraction-records.js';
 import {
   PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2,
+  PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3,
   PLAN40_SUBTRACTION_RECIPE_RECORDS,
 } from '../content/data/plan40-reusable-subtraction-recipes-records.js';
 import { deepFreeze } from '../content/schema.js';
 import { PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET, PLAN37_BAR_TO_LINE_BRIDGE_RECORDS } from '../content/data/plan37-bar-to-line-bridge-records.js';
 import { PLAN45_COMPARISON_PRACTICE_SET } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
 import { PLAN49_COMPARISON_EPISODE_DEFINITION as PLAN45_SYMBOLIC_FRACTION_COMPARISON_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
+import { PLAN104_TYPES } from '../interaction/plan104-registry.js';
+import { PLAN112_STAGED_TYPES } from '../interaction/plan112-staged.js';
 
 /**
  * Learner-reachable practice types. A type is registered only when the app can
@@ -289,12 +292,40 @@ const plan40LiveItems = PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2.itemIds.map((i
   };
 });
 
+const plan40LiveItemsV3 = PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3.itemIds.map((itemId) => {
+  const record = plan40RecordByItemId.get(itemId);
+  if (!record) {
+    throw new TypeError(`Plan 40 v3 practice item has no exact task record: ${itemId}`);
+  }
+  return {
+    id: record.itemId,
+    fixtureId: record.fixtureId,
+    authoringRevision: record.authoringRevision,
+    episodeDefinitionId: record.definitionId,
+    episodeDefinitionRevision: record.definitionRevision,
+    patternId: record.recipeId,
+    patternRevision: record.patternRevision,
+    targetDenominator: record.targetDenominator,
+    taskDataId: record.taskDataId,
+    taskDataRevision: record.taskDataRevision,
+  };
+});
+
 export const PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE = deepFreeze({
   id: 'unlike-denominator-subtraction',
   label: 'Subtract fractions with different denominators',
   setId: PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2.id,
   setRevision: PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2.revision,
   items: plan40LiveItems,
+  episodeDefinition: PLAN40_REUSABLE_SUBTRACTION_RECIPES_EPISODE_DEFINITION,
+});
+
+export const PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3 = deepFreeze({
+  id: 'unlike-denominator-subtraction',
+  label: 'Subtract fractions with different denominators',
+  setId: PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3.id,
+  setRevision: PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V3.revision,
+  items: plan40LiveItemsV3,
   episodeDefinition: PLAN40_REUSABLE_SUBTRACTION_RECIPES_EPISODE_DEFINITION,
 });
 
@@ -367,12 +398,16 @@ export const PLAN59_ENDPOINT_PRACTICE_TYPE = deepFreeze({
 
 export const PLAN72_ADDITION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-addition-without-regrouping', label:'Add mixed numbers', setId:'mixed-number-addition-without-regrouping', setRevision:'1', items:PLAN72_RECORDS.map(record => ({id:record.itemId, episodeDefinitionId:PLAN72_ADDITION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN72_ADDITION_EPISODE_DEFINITION });
 export const PLAN74_ADDITION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-addition-with-regrouping', label:'Add mixed numbers: make a whole', setId:'mixed-number-addition-with-regrouping', setRevision:'1', items:PLAN74_RECORDS.map(record => ({id:record.itemId, episodeDefinitionId:PLAN74_ADDITION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN74_ADDITION_EPISODE_DEFINITION });
+export const PLAN74_ADDITION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number-addition-with-regrouping', label:'Add mixed numbers: make a whole', setId:'mixed-number-addition-with-regrouping', setRevision:'2', items:PLAN74_RECORDS_V2.map(record => ({id:record.itemId, episodeDefinitionId:PLAN74_ADDITION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN74_ADDITION_EPISODE_DEFINITION });
 export const PLAN78_SUBTRACTION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-subtraction-without-decomposition', label:'Subtract mixed numbers', setId:'mixed-number-subtraction-without-decomposition', setRevision:'1', items:PLAN78_RECORDS.map(record => ({id:record.itemId, episodeDefinitionId:PLAN78_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN78_SUBTRACTION_EPISODE_DEFINITION });
+export const PLAN78_SUBTRACTION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number-subtraction-without-decomposition', label:'Subtract mixed numbers', setId:'mixed-number-subtraction-without-decomposition', setRevision:'2', items:PLAN78_RECORDS_V2.map(record => ({id:record.itemId, episodeDefinitionId:PLAN78_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN78_SUBTRACTION_EPISODE_DEFINITION });
 export const PLAN82_SUBTRACTION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-subtraction-with-decomposition', label:'Subtract mixed numbers: rename a whole', setId:'mixed-number-subtraction-with-decomposition', setRevision:'1', items:PLAN82_RECORDS.map(record => ({id:record.itemId, episodeDefinitionId:PLAN82_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN82_SUBTRACTION_EPISODE_DEFINITION });
+export const PLAN82_SUBTRACTION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number-subtraction-with-decomposition', label:'Subtract mixed numbers: rename a whole', setId:'mixed-number-subtraction-with-decomposition', setRevision:'2', items:PLAN82_RECORDS_V2.map(record => ({id:record.itemId, episodeDefinitionId:PLAN82_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN82_SUBTRACTION_EPISODE_DEFINITION });
 export const PLAN84_BRIDGE_PRACTICE_TYPE = deepFreeze({id:'mixed-to-improper-bridge',label:'Name mixed numbers as fractions',setId:PLAN84_IDENTITY.setId,setRevision:PLAN84_IDENTITY.setRevision,items:PLAN84_RECORDS.map(record=>({id:record.itemId,episodeDefinitionId:PLAN84_BRIDGE_EPISODE_DEFINITION.id,episodeDefinitionRevision:'1'})),episodeDefinition:PLAN84_BRIDGE_EPISODE_DEFINITION});
 
 export const PRACTICE_TYPES = deepFreeze([
-  ...PLAN40_PRACTICE_TYPES_V9,
+  ...PLAN38_PRACTICE_TYPES_V8,
+  PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3,
   PLAN39_BAR_TO_LINE_PRACTICE_TYPE,
   PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE,
   PLAN50_COLLECTION_PRACTICE_TYPE,
@@ -381,12 +416,26 @@ export const PRACTICE_TYPES = deepFreeze([
   PLAN58_CONSTRUCTION_PRACTICE_TYPE,
   PLAN59_ENDPOINT_PRACTICE_TYPE,
   PLAN72_ADDITION_PRACTICE_TYPE,
+  PLAN74_ADDITION_PRACTICE_TYPE_V2,
+  PLAN78_SUBTRACTION_PRACTICE_TYPE_V2,
+  PLAN82_SUBTRACTION_PRACTICE_TYPE_V2,
+  PLAN84_BRIDGE_PRACTICE_TYPE,
+  ...PLAN104_TYPES.filter((type) => !type.family.startsWith('decimal-')),
+  ...PLAN112_STAGED_TYPES,
+]);
+
+const HISTORICAL_PRACTICE_TYPES = [
+  ...PLAN40_PRACTICE_TYPES_V9,
   PLAN74_ADDITION_PRACTICE_TYPE,
   PLAN78_SUBTRACTION_PRACTICE_TYPE,
   PLAN82_SUBTRACTION_PRACTICE_TYPE,
-  PLAN84_BRIDGE_PRACTICE_TYPE,
-]);
+];
 
-export function getPracticeType(id) {
-  return PRACTICE_TYPES.find((practiceType) => practiceType.id === id) ?? null;
+export function getPracticeType(id, setRevision = null) {
+  const live = PRACTICE_TYPES.find((practiceType) => practiceType.id === id) ?? null;
+  if (setRevision === null) return live;
+  if (live && String(live.setRevision) === String(setRevision)) return live;
+  return HISTORICAL_PRACTICE_TYPES.find(
+    (practiceType) => practiceType.id === id && String(practiceType.setRevision) === String(setRevision),
+  ) ?? null;
 }

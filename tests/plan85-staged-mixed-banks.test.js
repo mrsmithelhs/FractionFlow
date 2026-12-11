@@ -18,14 +18,16 @@ const key = (record, commutative) => {
 };
 
 describe('Plan 85 staged mixed-number banks', () => {
-  it.each(cases)('$name: validates every record, rejects duplicates and leaves the live set unchanged', ({data,set,live,validate,resolve,type,count,commutative}) => {
+  it.each(cases)('$name: validates every record, rejects duplicates and preserves v1 prefix in live v2', ({data,set,live,validate,resolve,type,count,commutative}) => {
     expect(data).toHaveLength(30);
     expect(validate(data,set)).toEqual([]);
     expect(new Set(data.map(r=>key(r,commutative))).size).toBe(30);
     const expected=set.items.map(item=>item.itemId);
     expect(expected).toEqual(Array.from({length:count},(_,i)=>`${data[0].itemId.slice(0,-2)}${String(i+1).padStart(2,'0')}`));
     expect(live.map(item=>item.itemId)).toEqual(expected);
-    expect(PRACTICE_TYPES.find(item=>item.id===type).items.map(item=>item.id)).toEqual(expected);
+    const admitted = PRACTICE_TYPES.find(item=>item.id===type);
+    expect(admitted.items.slice(0,count).map(item=>item.id)).toEqual(expected);
+    expect(admitted.items).toHaveLength(30);
     for (const record of data.slice(count)) expect(()=>resolve(record.itemId)).toThrow();
     expect(validate([...data,structuredClone(data[0])],set).length).toBeGreaterThan(0);
     const malformed=structuredClone(data); malformed.at(-1).operands[0][2]='7';

@@ -28,9 +28,9 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const likeSubtraction = PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-subtraction');
       expect(likeSubtraction.items).toHaveLength(8);
 
-      // 4. unlike-denominator-subtraction: 9 items (Plan 40)
+      // 4. unlike-denominator-subtraction: 30 items (Plan 40 v3 via Plan 112 admission)
       const unlikeSubtraction = PRACTICE_TYPES.find((pt) => pt.id === 'unlike-denominator-subtraction');
-      expect(unlikeSubtraction.items).toHaveLength(17);
+      expect(unlikeSubtraction.items).toHaveLength(30);
 
       // 5. bar-to-line-same-amount: 8 items (Plan 37/39)
       const barToLine = PRACTICE_TYPES.find((pt) => pt.id === 'bar-to-line-same-amount');
@@ -41,12 +41,18 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       expect(twoWhole.items).toHaveLength(8);
       const totalItems = PRACTICE_TYPES.reduce((acc, pt) => acc + pt.items.length, 0);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'directed-number-line-endpoint').items).toHaveLength(6);
-      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-addition-with-regrouping').items).toHaveLength(2);
-      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-without-decomposition').items).toHaveLength(4);
-      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-with-decomposition').items).toHaveLength(4);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-addition-with-regrouping').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-without-decomposition').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-with-decomposition').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-to-improper-bridge').items).toHaveLength(4);
-      expect(totalItems).toBe(113);
-      expect(PRACTICE_TYPES).toHaveLength(16);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-product').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-set').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-decimal-forward').items).toHaveLength(36);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-decimal-reverse').items).toHaveLength(35);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-improper').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-benchmark').items).toHaveLength(30);
+      expect(totalItems).toBe(397);
+      expect(PRACTICE_TYPES).toHaveLength(22);
     });
 
     it('derives exact completion intents for all families without synthetic response attribution', () => {
