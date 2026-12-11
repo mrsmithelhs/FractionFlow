@@ -193,10 +193,46 @@ export class MockElement {
     return false;
   }
 
+  get nextSibling() {
+    if (!this.parentNode) return null;
+    const index = this.parentNode.children.indexOf(this);
+    return index >= 0 && index + 1 < this.parentNode.children.length
+      ? this.parentNode.children[index + 1]
+      : null;
+  }
+
   appendChild(child) {
     if (!child) return child;
+    if (child.parentNode && child.parentNode !== this) {
+      const idx = child.parentNode.children.indexOf(child);
+      if (idx >= 0) child.parentNode.children.splice(idx, 1);
+    } else if (child.parentNode === this) {
+      const idx = this.children.indexOf(child);
+      if (idx >= 0) this.children.splice(idx, 1);
+    }
     child.parentNode = this;
     this.children.push(child);
+    return child;
+  }
+
+  insertBefore(child, referenceNode) {
+    if (!child) return child;
+    if (child === referenceNode) return child;
+    if (child.parentNode) {
+      const prevIdx = child.parentNode.children.indexOf(child);
+      if (prevIdx >= 0) child.parentNode.children.splice(prevIdx, 1);
+    }
+    child.parentNode = this;
+    if (!referenceNode) {
+      this.children.push(child);
+      return child;
+    }
+    const refIdx = this.children.indexOf(referenceNode);
+    if (refIdx < 0) {
+      this.children.push(child);
+    } else {
+      this.children.splice(refIdx, 0, child);
+    }
     return child;
   }
 

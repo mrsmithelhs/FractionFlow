@@ -251,7 +251,7 @@ export function createPlan59Renderer({ container, view, dispatch, progression, h
         select.addEventListener('change', () => { if (valid(select) && select.value) place(Number(select.value.slice(5))); });
         label.append(select); controls.append(label);
       }
-      const help = button(helpOpen() ? 'Close help' : 'Help', toggleHelp, 'help'); help.setAttribute('aria-expanded', String(helpOpen()));
+      const help = button(helpOpen() ? 'Close help' : 'Need help?', toggleHelp, 'help'); help.setAttribute('aria-expanded', String(helpOpen()));
       controls.append(help, button('Check', () => dispatch(intent('check-directed-endpoint', { revision: model.placementRevision })), 'check', true));
       section.append(controls);
       if (helpOpen()) section.append(element('p', 'plan53-help', model.operation === 'add' ? 'From the start, count equal parts to the right.' : 'From the start, count equal parts to the left.'));

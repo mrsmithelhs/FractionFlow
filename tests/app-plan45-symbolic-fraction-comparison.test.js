@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { createFractionFlowApp } from '../src/app/app.js';
-import { PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE, PRACTICE_TYPES } from '../src/app/practice-types.js';
-import { PLAN45_COMPARISON_RECORDS } from '../src/content/data/plan45-symbolic-fraction-comparison-records.js';
+import { PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE, PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2, PRACTICE_TYPES } from '../src/app/practice-types.js';
+import { PLAN45_COMPARISON_RECORDS, PLAN45_COMPARISON_RECORDS_V2 } from '../src/content/data/plan45-symbolic-fraction-comparison-records.js';
 import { compareFractions, createFraction } from '../src/math/index.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 
@@ -16,7 +16,7 @@ function mount() {
   const document = setupMockDOM();
   const root = document.createElement('div');
   document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, practiceTypes: [PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE], shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="symbolic-fraction-comparison"]').click();
   return { root, app };
 }
@@ -47,7 +47,8 @@ describe('Plan 45 comparison app integration', () => {
 
   it('registers one compare goal and withholds models and correctness before acceptance', () => {
     const { root, app } = mount();
-    expect(PRACTICE_TYPES).toContain(PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE);
+    expect(PRACTICE_TYPES).toContain(PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2);
+    expect(PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2.items).toHaveLength(34);
     expect(PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE.label).toBe('Compare fractions');
     expect(app.getState().taskContext.itemId).toBe(PLAN45_COMPARISON_RECORDS[0].itemId);
     expect(app.getState().activeCondition.id).toBe('plan45-static-comparison');

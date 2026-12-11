@@ -19,7 +19,7 @@ import {
 import { resolveRenderableScene } from '../src/render/contract.js';
 
 const practiceType = PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one');
-const item = practiceType.items[10];
+const item = practiceType.items.find((entry) => entry.id === 'two-thirds-plus-three-fourths');
 
 function buildInstance(itemOverride = item) {
   const fixture = resolveCuratedFixture(itemOverride.fixtureId, itemOverride.authoringRevision);

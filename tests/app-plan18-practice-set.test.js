@@ -19,8 +19,8 @@ describe('Plan 18 set@6 app registry', () => {
       { id: 'nested-one-half-plus-three-eighths', fixtureId: 'curated-nested-addition-one-half-three-eighths', episodeDefinitionId: 'phase-3-nested-renaming-addition', episodeDefinitionRevision: '1', targetDenominator: '8' },
       { id: 'nested-three-eighths-plus-one-half', fixtureId: 'curated-nested-addition-three-eighths-one-half', episodeDefinitionId: 'phase-3-nested-renaming-addition', episodeDefinitionRevision: '1', targetDenominator: '8' },
     ]);
-    expect(PRACTICE_TYPES[0].setRevision).toBe('7');
-    expect(PRACTICE_TYPES[0].items).toHaveLength(21);
+    expect(PRACTICE_TYPES[0].setRevision).toBe('8');
+    expect(PRACTICE_TYPES[0].items).toHaveLength(36);
   });
 
   it('mounts either exact nested record through the selected v6 set association', () => {

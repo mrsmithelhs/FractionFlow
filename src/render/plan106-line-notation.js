@@ -31,15 +31,15 @@ export function mountPlan106(root,identity,onNext=()=>{},options={}) {
       const input=element('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;
       input.oninput=()=>{state=options.applyIntent?options.applyIntent({type:'edit',value:input.value}):applyPlan106(state,{type:'edit',value:input.value});const feedback=root.querySelector('[data-focus="feedback"]');feedback.textContent='';};
       const denominator=element('span',String(scene.denominator));denominator.className='p106-denominator';denominator.setAttribute('aria-hidden','true');label.append(caption,input,denominator);form.append(label);
+      const help=button(state.help?'Close help':'Need help?','help',()=>send({type:'help'},'help'));help.classList.add('fraction-control','app-secondary-button');help.setAttribute('aria-expanded',String(state.help));form.append(help);
+      if(state.help)form.append(element('p',`Each whole has ${scene.denominator} equal parts. Count the parts from 0 to the point.`));
       const check=element('button','Check');check.classList.add('fraction-control','control-btn');check.type='submit';form.append(check);root.append(form);
-      const help=button(state.help?'Close help':'Help','help',()=>send({type:'help'},'help'));help.classList.add('fraction-control','app-secondary-button');help.setAttribute('aria-expanded',String(state.help));root.append(help);
-      if(state.help)root.append(element('p',`Each whole has ${scene.denominator} equal parts. Count the parts from 0 to the point.`));
     }
     const feedback=element('p',({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:`Check how many ${scene.unit} reach the point. Try again.`,correct:"That's right."})[state.result?.status] || '');
     feedback.setAttribute('role','status');feedback.tabIndex=-1;feedback.dataset.focus='feedback';root.append(feedback);
     if(done) {
       const answer=element('p','The point is ');answer.append(createSymbolicFraction(scene.answer.numerator,scene.answer.denominator,{variant:'compact'}));answer.append('.');root.append(answer,element('p',scene.explanation));
-      root.append(button('Next problem','next',onNext));
+      const next=button('Next problem','next',onNext);next.classList.add('fraction-control','control-btn');root.append(next);
     }
   }
   render();return {getState:()=>state};

@@ -31,9 +31,9 @@ describe('DECISION-056 production short-visit selection and replay', () => {
     teardownMockDOM();
   });
 
-  it('draws 6 unique items with category coverage across all 10 admitted banks and avoids duplicate normalized decimal pairs', () => {
+  it('draws 6 unique items with category coverage across all 19 admitted banks and avoids duplicate normalized decimal pairs', () => {
     expect(SHORT_VISIT_MAX_ITEMS).toBe(6);
-    expect(SHORT_VISIT_BANK_IDS).toHaveLength(10);
+    expect(SHORT_VISIT_BANK_IDS).toHaveLength(19);
 
     for (const bankId of SHORT_VISIT_BANK_IDS) {
       const practiceType = PRACTICE_TYPES.find((pt) => pt.id === bankId);

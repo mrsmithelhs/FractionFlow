@@ -25,7 +25,7 @@ export function createPlan78Renderer({container,view,dispatch,progression,helpOp
       if(field==='pieces'){const row=el('span','plan74-piece-entry');const suffix=el('span','plan74-denominator','/ 8');suffix.setAttribute('aria-hidden','true');row.append(input,suffix);label.append(row);}else label.append(input);
       controls.append(label);inputs[field]=input;
     }
-    const actions=el('div','plan58-actions'),help=el('button','app-secondary-button','Help'),check=el('button','control-btn','Check');help.type=check.type='button';
+    const actions=el('div','plan58-actions'),help=el('button','app-secondary-button','Need help?'),check=el('button','control-btn','Check');help.type=check.type='button';
     help.addEventListener('click',()=>{if(valid(help)&&flushComposition())toggleHelp();});check.addEventListener('click',()=>{if(valid(check)&&flushComposition())dispatch(intent('check-mixed-subtraction',{revision:model.draftRevision}));});actions.append(help,check);
     for(const input of Object.values(inputs)) bindNumericEnterCheck(input,check,{valid,composing:()=>composing.size>0});
     root.append(el('h2','plan78-prompt','Subtract these amounts.'),operands,feedback,controls,actions,el('div','plan78-help'),el('div','plan78-result'));container.append(root);update(scene);
@@ -40,7 +40,7 @@ export function createPlan78Renderer({container,view,dispatch,progression,helpOp
     if(model.evaluation.status==='input'){const messages=[];for(const field of ['whole','pieces']){const s=model.evaluation.fields[field].status,label=field==='whole'?'whole units':'eighth pieces';if(s==='missing')messages.push(`Enter ${label}.`);if(s==='malformed')messages.push(`Use whole-number digits for ${label}.`);if(s==='out-of-range')messages.push(`Enter ${label} from 0 to ${field==='whole'?3:8}.`);}feedback.textContent=messages.join(' ');feedback.classList.add('house-attention');}
     if(!live){feedback.textContent="That's right.";feedback.classList.add('plan50-success');}
     const controls=root.querySelector('.plan58-controls'),actions=root.querySelector('.plan58-actions');
-    if(live){for(const field of ['whole','pieces'])if(!composing.has(field)&&inputs[field].value!==model.draft[field])inputs[field].value=model.draft[field];const help=actions.querySelector('button');help.textContent=helpOpen()?'Close help':'Help';help.setAttribute('aria-expanded',String(helpOpen()));}
+    if(live){for(const field of ['whole','pieces'])if(!composing.has(field)&&inputs[field].value!==model.draft[field])inputs[field].value=model.draft[field];const help=actions.querySelector('button');help.textContent=helpOpen()?'Close help':'Need help?';help.setAttribute('aria-expanded',String(helpOpen()));}
     else {controls?.remove();actions?.remove();}
     const helpRegion=root.querySelector('.plan78-help');helpRegion.replaceChildren();if(live&&helpOpen())helpRegion.append(el('p','','Think about the whole units and eighth pieces in each number. Which amount is taken away?'));
     const result=root.querySelector('.plan78-result');result.replaceChildren();if(!live){

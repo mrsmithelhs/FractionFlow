@@ -1,11 +1,11 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { PRACTICE_TYPES, PLAN18_PRACTICE_TYPES_V6 } from '../src/app/practice-types.js';
+import { PLAN35_PRACTICE_TYPES_V7, PLAN18_PRACTICE_TYPES_V6, PRACTICE_TYPES } from '../src/app/practice-types.js';
 import { createFractionFlowApp } from '../src/app/app.js';
 import { addAtCommonDenominator, convertToDenominator, equalFractions } from '../src/math/index.js';
 import { PLAN35_RECIPE_IDS, PLAN35_RECIPE_DEFINITION_ID, PLAN35_ADDITION_RECIPE_PRACTICE_SET, PLAN35_DATA_ONLY_HOLDOUT_SET } from '../src/content/data/plan35-addition-recipe-records.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 
-const type = PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one');
+const type = PLAN35_PRACTICE_TYPES_V7.find((entry) => entry.id === 'sum-under-one');
 const mathematical = (form) => ({ kind: 'fraction', numerator: BigInt(form.numerator), denominator: BigInt(form.denominator) });
 const wire = (form) => ({ kind: 'fraction', numerator: form.numerator.toString(), denominator: form.denominator.toString() });
 
@@ -82,6 +82,8 @@ describe('Plan 35 mounted reusable recipes', () => {
     expect(type.items.map((item) => item.id)).toEqual(PLAN35_ADDITION_RECIPE_PRACTICE_SET.itemIds);
     expect(type.items.some((item) => PLAN35_DATA_ONLY_HOLDOUT_SET.itemIds.includes(item.id))).toBe(false);
     expect(type.items.filter((item) => item.episodeDefinitionId === PLAN35_RECIPE_DEFINITION_ID)).toHaveLength(13);
+    expect(PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one').setRevision).toBe('8');
+    expect(PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one').items).toHaveLength(36);
   });
 
   it.each([

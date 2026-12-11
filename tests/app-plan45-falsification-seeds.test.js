@@ -18,7 +18,7 @@ function mount() {
   const document = setupMockDOM();
   const root = document.createElement('div');
   document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="symbolic-fraction-comparison"]').click();
   return { root, app, document };
 }

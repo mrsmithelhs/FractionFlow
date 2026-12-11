@@ -8,7 +8,7 @@ import { addAtCommonDenominator, convertToDenominator } from '../src/math/index.
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 
 const registeredType = PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one');
-const crossingItem = registeredType.items[10];
+const crossingItem = registeredType.items.find((entry) => entry.id === 'two-thirds-plus-three-fourths');
 
 describe('Plan 17 mounted learner route', () => {
   let document;

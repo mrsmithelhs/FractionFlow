@@ -6,21 +6,22 @@ import { PLAN78_RECORDS, PLAN78_RECORDS_V2 } from '../content/plan78-mixed-subtr
 import { PLAN78_SUBTRACTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN74_RECORDS, PLAN74_RECORDS_V2 } from '../content/plan74-mixed-addition-task.js';
 import { PLAN74_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN72_RECORDS } from '../content/plan72-mixed-addition-task.js';
-import { PLAN72_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN59_RECORDS } from '../content/data/plan59-directed-endpoint-records.js';
+import { PLAN59_RECORDS, PLAN59_REVISION_2_RECORDS } from '../content/data/plan59-directed-endpoint-records.js';
 import { PLAN59_ENDPOINT_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN58_RECORDS } from '../content/data/plan58-whole-plus-fraction-records.js';
 import { PLAN58_CONSTRUCTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN53_RECORDS } from '../content/data/plan53-two-whole-location-records.js';
 import { PLAN53_LOCATION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN51_DISTANCE_RECORDS } from '../content/data/plan51-distance-records.js';
+import { PLAN51_DISTANCE_RECORDS, PLAN51_REVISION_2_RECORDS } from '../content/data/plan51-distance-records.js';
 import { PLAN51_DISTANCE_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN50_RECORDS } from '../content/data/plan50-number-line-collection-records.js';
+import { PLAN50_RECORDS, PLAN50_REVISION_2_RECORDS } from '../content/data/plan50-number-line-collection-records.js';
 import { PLAN50_COLLECTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
+import { PLAN72_RECORDS, PLAN72_REVISION_2_RECORDS } from '../content/plan72-mixed-addition-task.js';
+import { PLAN72_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import {
   PHASE2_REFLECTION_EPISODE_DEFINITION,
   PLAN20_LIKE_DENOMINATOR_EPISODE_DEFINITION,
+  PLAN113_LIKE_ADDITION_EPISODE_DEFINITION,
   PLAN34_FULL_ADDITION_EPISODE_DEFINITION,
   PLAN18_NESTED_ADDITION_EPISODE_DEFINITION,
   PLAN35_REUSABLE_ADDITION_RECIPES_EPISODE_DEFINITION,
@@ -29,11 +30,14 @@ import {
   PLAN37_BAR_TO_LINE_BRIDGE_EPISODE_DEFINITION,
   PLAN37_BAR_TO_LINE_BRIDGE_REPAIR_EPISODE_DEFINITION,
 } from '../interaction/episode-definition.js';
-import { PLAN35_ADDITION_RECIPE_PRACTICE_SET, PLAN35_ADDITION_RECIPE_RECORDS } from '../content/data/plan35-addition-recipe-records.js';
+import { PLAN113_LIKE_ADDITION_RECORDS, PLAN113_LIKE_ADDITION_SET } from '../content/data/plan113-like-addition.js';
+import { PLAN35_ADDITION_RECIPE_PRACTICE_SET, PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PLAN113_RECORDS, PLAN35_PLAN113_SET } from '../content/data/plan35-addition-recipe-records.js';
 import {
   PLAN36_SUBTRACTION_PRACTICE_SET_ID,
   PLAN36_SUBTRACTION_PRACTICE_SET_REVISION,
   PLAN36_SUBTRACTION_RECORDS,
+  PLAN36_PLAN113_RECORDS,
+  PLAN36_PLAN113_SET,
 } from '../content/data/plan36-like-denominator-subtraction-records.js';
 import {
   PLAN40_SUBTRACTION_RECIPE_PRACTICE_SET_V2,
@@ -42,10 +46,11 @@ import {
 } from '../content/data/plan40-reusable-subtraction-recipes-records.js';
 import { deepFreeze } from '../content/schema.js';
 import { PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET, PLAN37_BAR_TO_LINE_BRIDGE_RECORDS } from '../content/data/plan37-bar-to-line-bridge-records.js';
-import { PLAN45_COMPARISON_PRACTICE_SET } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
+import { PLAN45_COMPARISON_PRACTICE_SET, PLAN45_COMPARISON_PRACTICE_SET_V2 } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
 import { PLAN49_COMPARISON_EPISODE_DEFINITION as PLAN45_SYMBOLIC_FRACTION_COMPARISON_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN104_TYPES } from '../interaction/plan104-registry.js';
 import { PLAN112_STAGED_TYPES } from '../interaction/plan112-staged.js';
+import { PLAN113_MISSING_TYPE } from '../interaction/plan113-missing-bank.js';
 
 /**
  * Learner-reachable practice types. A type is registered only when the app can
@@ -405,27 +410,158 @@ export const PLAN82_SUBTRACTION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-su
 export const PLAN82_SUBTRACTION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number-subtraction-with-decomposition', label:'Subtract mixed numbers: rename a whole', setId:'mixed-number-subtraction-with-decomposition', setRevision:'2', items:PLAN82_RECORDS_V2.map(record => ({id:record.itemId, episodeDefinitionId:PLAN82_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN82_SUBTRACTION_EPISODE_DEFINITION });
 export const PLAN84_BRIDGE_PRACTICE_TYPE = deepFreeze({id:'mixed-to-improper-bridge',label:'Name mixed numbers as fractions',setId:PLAN84_IDENTITY.setId,setRevision:PLAN84_IDENTITY.setRevision,items:PLAN84_RECORDS.map(record=>({id:record.itemId,episodeDefinitionId:PLAN84_BRIDGE_EPISODE_DEFINITION.id,episodeDefinitionRevision:'1'})),episodeDefinition:PLAN84_BRIDGE_EPISODE_DEFINITION});
 
+const plan113BaseLikeAddition = PLAN38_PRACTICE_TYPES_V8.find((t) => t.id === 'like-denominator-addition');
+export const PLAN113_LIKE_ADDITION_PRACTICE_TYPE = deepFreeze({
+  ...plan113BaseLikeAddition,
+  setId: PLAN113_LIKE_ADDITION_SET.id,
+  setRevision: PLAN113_LIKE_ADDITION_SET.revision,
+  episodeDefinition: PLAN113_LIKE_ADDITION_EPISODE_DEFINITION,
+  items: PLAN113_LIKE_ADDITION_RECORDS.map((r) => ({
+    id: r.itemId,
+    fixtureId: r.fixtureId,
+    authoringRevision: r.authoringRevision,
+    episodeDefinitionId: PLAN113_LIKE_ADDITION_EPISODE_DEFINITION.id,
+    episodeDefinitionRevision: '2',
+  })),
+});
+
+const plan113BaseSumUnderOne = PLAN38_PRACTICE_TYPES_V8.find((t) => t.id === 'sum-under-one');
+const plan113SumUnderOnePrior = new Map(plan113BaseSumUnderOne.items.map((item) => [item.id, item]));
+const plan113SumUnderOneCandidates = new Map(PLAN35_PLAN113_RECORDS.map((record) => [record.itemId, record]));
+export const PLAN35_PLAN113_PRACTICE_TYPE = deepFreeze({
+  ...plan113BaseSumUnderOne,
+  setRevision: '8',
+  items: PLAN35_PLAN113_SET.itemIds.map((id) => {
+    if (plan113SumUnderOnePrior.has(id)) return plan113SumUnderOnePrior.get(id);
+    const r = plan113SumUnderOneCandidates.get(id);
+    if (!r) throw new TypeError(`Missing Plan 35 item: ${id}`);
+    return {
+      id: r.itemId,
+      fixtureId: r.fixtureId,
+      authoringRevision: r.authoringRevision,
+      episodeDefinitionId: r.definitionId,
+      episodeDefinitionRevision: r.definitionRevision,
+      patternId: r.recipeId,
+      patternRevision: r.patternRevision,
+      targetDenominator: r.targetDenominator,
+      taskDataId: r.taskDataId,
+      taskDataRevision: r.taskDataRevision,
+    };
+  }),
+});
+
+const plan113LikeSubPrior = new Map(PLAN36_SUBTRACTION_PRACTICE_TYPE.items.map((item) => [item.id, item]));
+const plan113LikeSubCandidates = new Map(PLAN36_PLAN113_RECORDS.map((record) => [record.itemId, record]));
+export const PLAN36_PLAN113_PRACTICE_TYPE = deepFreeze({
+  ...PLAN36_SUBTRACTION_PRACTICE_TYPE,
+  setRevision: '2',
+  items: PLAN36_PLAN113_SET.itemIds.map((id) => {
+    if (plan113LikeSubPrior.has(id)) return plan113LikeSubPrior.get(id);
+    const r = plan113LikeSubCandidates.get(id);
+    if (!r) throw new TypeError(`Missing Plan 36 item: ${id}`);
+    return {
+      id: r.itemId,
+      fixtureId: r.fixtureId,
+      authoringRevision: r.authoringRevision,
+      episodeDefinitionId: PLAN36_SUBTRACTION_PRACTICE_TYPE.episodeDefinition.id,
+      episodeDefinitionRevision: PLAN36_SUBTRACTION_PRACTICE_TYPE.episodeDefinition.revision,
+      recipe: r.recipe,
+      taskData: r.taskData,
+      taskDataRevision: r.taskData.revision,
+      leftNumerator: r.leftNumerator,
+      rightNumerator: r.rightNumerator,
+      denominator: r.denominator,
+    };
+  }),
+});
+
+export const PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2 = deepFreeze({
+  ...PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE,
+  setId: PLAN45_COMPARISON_PRACTICE_SET_V2.id,
+  setRevision: '2',
+  items: PLAN45_COMPARISON_PRACTICE_SET_V2.itemIds.map((id) => ({
+    id,
+    episodeDefinitionId: PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE.episodeDefinition.id,
+    episodeDefinitionRevision: PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE.episodeDefinition.revision,
+  })),
+});
+
+export const PLAN50_COLLECTION_PRACTICE_TYPE_V2 = deepFreeze({
+  ...PLAN50_COLLECTION_PRACTICE_TYPE,
+  setRevision: '2',
+  items: PLAN50_REVISION_2_RECORDS.map((r) => ({
+    id: r.itemId,
+    episodeDefinitionId: PLAN50_COLLECTION_EPISODE_DEFINITION.id,
+    episodeDefinitionRevision: '1',
+  })),
+});
+
+export const PLAN51_DISTANCE_PRACTICE_TYPE_V2 = deepFreeze({
+  ...PLAN51_DISTANCE_PRACTICE_TYPE,
+  setRevision: '2',
+  items: PLAN51_REVISION_2_RECORDS.map((r) => ({
+    id: r.itemId,
+    episodeDefinitionId: PLAN51_DISTANCE_EPISODE_DEFINITION.id,
+    episodeDefinitionRevision: '1',
+  })),
+});
+
+export const PLAN59_ENDPOINT_PRACTICE_TYPE_V2 = deepFreeze({
+  ...PLAN59_ENDPOINT_PRACTICE_TYPE,
+  setRevision: '2',
+  items: PLAN59_REVISION_2_RECORDS.map((r) => ({
+    id: r.itemId,
+    episodeDefinitionId: PLAN59_ENDPOINT_EPISODE_DEFINITION.id,
+    episodeDefinitionRevision: '1',
+  })),
+});
+
+export const PLAN72_ADDITION_PRACTICE_TYPE_V2 = deepFreeze({
+  ...PLAN72_ADDITION_PRACTICE_TYPE,
+  setRevision: '2',
+  items: PLAN72_REVISION_2_RECORDS.map((r) => ({
+    id: r.itemId,
+    episodeDefinitionId: PLAN72_ADDITION_EPISODE_DEFINITION.id,
+    episodeDefinitionRevision: '1',
+  })),
+});
+
+export const PLAN113_MISSING_PRACTICE_TYPE = deepFreeze({
+  ...PLAN113_MISSING_TYPE,
+  label: 'Find the missing fraction',
+  family: 'missing-fraction',
+});
+
 export const PRACTICE_TYPES = deepFreeze([
-  ...PLAN38_PRACTICE_TYPES_V8,
+  PLAN35_PLAN113_PRACTICE_TYPE,
+  PLAN113_LIKE_ADDITION_PRACTICE_TYPE,
+  PLAN36_PLAN113_PRACTICE_TYPE,
   PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3,
   PLAN39_BAR_TO_LINE_PRACTICE_TYPE,
-  PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE,
-  PLAN50_COLLECTION_PRACTICE_TYPE,
-  PLAN51_DISTANCE_PRACTICE_TYPE,
+  PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2,
+  PLAN50_COLLECTION_PRACTICE_TYPE_V2,
+  PLAN51_DISTANCE_PRACTICE_TYPE_V2,
   PLAN53_LOCATION_PRACTICE_TYPE,
   PLAN58_CONSTRUCTION_PRACTICE_TYPE,
-  PLAN59_ENDPOINT_PRACTICE_TYPE,
-  PLAN72_ADDITION_PRACTICE_TYPE,
+  PLAN59_ENDPOINT_PRACTICE_TYPE_V2,
+  PLAN72_ADDITION_PRACTICE_TYPE_V2,
   PLAN74_ADDITION_PRACTICE_TYPE_V2,
   PLAN78_SUBTRACTION_PRACTICE_TYPE_V2,
   PLAN82_SUBTRACTION_PRACTICE_TYPE_V2,
   PLAN84_BRIDGE_PRACTICE_TYPE,
   ...PLAN104_TYPES.filter((type) => !type.family.startsWith('decimal-')),
   ...PLAN112_STAGED_TYPES,
+  PLAN113_MISSING_PRACTICE_TYPE,
 ]);
 
 const HISTORICAL_PRACTICE_TYPES = [
   ...PLAN40_PRACTICE_TYPES_V9,
+  PLAN39_BAR_TO_LINE_V1_HISTORICAL_PRACTICE_TYPE,
+  PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE,
+  PLAN50_COLLECTION_PRACTICE_TYPE,
+  PLAN51_DISTANCE_PRACTICE_TYPE,
+  PLAN59_ENDPOINT_PRACTICE_TYPE,
+  PLAN72_ADDITION_PRACTICE_TYPE,
   PLAN74_ADDITION_PRACTICE_TYPE,
   PLAN78_SUBTRACTION_PRACTICE_TYPE,
   PLAN82_SUBTRACTION_PRACTICE_TYPE,

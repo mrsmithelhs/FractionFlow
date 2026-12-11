@@ -24,7 +24,7 @@ describe('compact entry capabilities', () => {
   it('keeps the sampled document day across a date change, return and remount', () => {
     const doc = setupMockDOM(), root = doc.createElement('div'); doc.body.appendChild(root);
     const clock = vi.spyOn(Date, 'now').mockReturnValue(0);
-    const app = createFractionFlowApp({ root, presentationMode: 'instant-test', entryTestHooks: { rotationDay: 0 } }).mount();
+    const app = createFractionFlowApp({ root, shortVisitSelection: false, presentationMode: 'instant-test', entryTestHooks: { rotationDay: 0 } }).mount();
     const first = root.querySelector('.app-practice-button').getAttribute('data-practice-type');
     clock.mockReturnValue(86_400_000 * 99);
     root.querySelector('.app-practice-button').click(); expect(app.getState().taskContext.itemId).toBe('two-thirds-plus-one-fourth'); root.querySelector('.app-return-button').click();
@@ -45,7 +45,7 @@ describe('compact entry capabilities', () => {
   it('offers the session first when no eligible featured capability exists', () => {
     const doc = setupMockDOM(), root = doc.createElement('div'); doc.body.appendChild(root);
     const distance = PRACTICE_TYPES.find(t => t.id === 'fraction-distance');
-    const app = createFractionFlowApp({ root, practiceTypes: [distance], entryTestHooks: { rotationDay: 0 } }).mount();
+    const app = createFractionFlowApp({ root, practiceTypes: [distance], shortVisitSelection: false, entryTestHooks: { rotationDay: 0 } }).mount();
     expect(root.querySelector('.app-practice-button')).toBeNull();
     expect(root.querySelector('.app-featured-label')).toBeNull();
     expect(root.querySelector('.app-entry-page button')).toBe(root.querySelector('[data-session-entry="comparison"]'));

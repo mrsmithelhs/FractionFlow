@@ -5,7 +5,7 @@ import { setupMockDOM,teardownMockDOM } from './fixtures/mock-dom.js';
 describe('comparison same-app remount',()=>{
  it('renders a fresh response after remount and ignores a detached old response control',()=>{
   const document=setupMockDOM();const root=document.createElement('div');document.body.appendChild(root);
-  const app=createFractionFlowApp({root,presentationMode:'instant-test'}).mount();
+  const app=createFractionFlowApp({root,shortVisitSelection:false,presentationMode:'instant-test'}).mount();
   openChooser(root); root.querySelector('[data-practice-type="symbolic-fraction-comparison"]').click();
   const oldCheck=root.querySelector('.app-visual-view [data-plan45-focus-key="check"]');expect(oldCheck).toBeTruthy();
   app.destroy();app.mount();openChooser(root); root.querySelector('[data-practice-type="symbolic-fraction-comparison"]').click();

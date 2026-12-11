@@ -46,9 +46,9 @@ export function mountPlan109(root, identity, onNext=()=>{}) {
         input.oninput=()=>{state=applyPlan109(state,{type:'edit',field,value:input.value});const status=root.querySelector('[role=status]');if(status)status.textContent='';};
         wrapper.append(input);host.append(wrapper);
       }
-      form.append(host);const check=element('button','Check');check.classList.add('fraction-control','control-btn');check.type='submit';form.append(check);root.append(form);
-      const help=button(state.help?'Close help':'Help','help',()=>send({type:'help'},'help'));help.classList.add('fraction-control','app-secondary-button');
-      help.setAttribute('aria-expanded',String(state.help));root.append(help);
+      form.append(host);
+      const help=button(state.help?'Close help':'Need help?','help',()=>send({type:'help'},'help'));help.classList.add('fraction-control','app-secondary-button');
+      help.setAttribute('aria-expanded',String(state.help));form.append(help);
       if(state.help) {
         const section=element('section');section.setAttribute('aria-label','Help');
         const source=fraction(example.numerator,example.denominator);
@@ -60,8 +60,9 @@ export function mountPlan109(root, identity, onNext=()=>{}) {
         section.append(element('h2','A different example'),equation(...relation),
           element('p',example.bridge ? `Multiply the top and bottom by ${example.multiplier} to make ${unit}.` : `The ${place} place after the decimal counts ${unit}.`),
           model(example.numerator,example.denominator));
-        root.append(section);
+        form.append(section);
       }
+      const check=element('button','Check');check.classList.add('fraction-control','control-btn');check.type='submit';form.append(check);root.append(form);
     }
     const messages={incomplete:'Finish entering your answer.',malformed:forward?'Enter a decimal with digits on both sides of the dot.':'Use whole numbers. The denominator must be greater than zero.',unequal:'Not quite. Try again.',correct:"That's right."};
     const message=state.result?.status==='incomplete' && forward && /^\.\d+$/.test(state.draft.decimal.trim()) ? 'Put a 0 before the decimal point.' : messages[state.result?.status]||'';
@@ -78,7 +79,7 @@ export function mountPlan109(root, identity, onNext=()=>{}) {
         if(success.alternate)pieces.push(' = ',fraction(success.alternate.numerator,success.alternate.denominator));
         root.append(equation(...pieces));
       }
-      root.append(button('Next problem','next',onNext));root.querySelector('[data-focus=next]')?.focus();
+      const next=button('Next problem','next',onNext);next.classList.add('fraction-control','control-btn');root.append(next);root.querySelector('[data-focus=next]')?.focus();
     }
   }
   render();return {getState:()=>state};

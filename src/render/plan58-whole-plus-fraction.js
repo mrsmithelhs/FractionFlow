@@ -56,7 +56,7 @@ export function createPlan58Renderer({ container, view, dispatch, progression, h
     const draft = element('div', 'plan58-draft');
     const feedback = element('p', 'plan58-feedback'); feedback.id = `plan58-guidance-${view}`; feedback.tabIndex = -1;
     const actions = element('div', 'plan58-actions');
-    const help = element('button', 'app-secondary-button', 'Help'); help.type = 'button';
+    const help = element('button', 'app-secondary-button', 'Need help?'); help.type = 'button';
     help.addEventListener('click', () => { if (valid(help) && flushComposition()) toggleHelp(); });
     const check = element('button', 'control-btn', 'Check'); check.type = 'button';
     check.addEventListener('click', () => { if (valid(check) && flushComposition()) dispatch(intent('check-whole-plus-fraction', { revision: model.draftRevision })); });
@@ -117,7 +117,7 @@ export function createPlan58Renderer({ container, view, dispatch, progression, h
     }
     if (!live) { feedback.textContent = "That's right."; feedback.classList.add('plan50-success'); }
     root.querySelector('.plan58-actions').hidden = !live;
-    const help = root.querySelector('.plan58-actions button'); help.textContent = helpOpen() ? 'Close help' : 'Help'; help.setAttribute('aria-expanded', String(helpOpen()));
+    const help = root.querySelector('.plan58-actions button'); help.textContent = helpOpen() ? 'Close help' : 'Need help?'; help.setAttribute('aria-expanded', String(helpOpen()));
     const helpRegion = root.querySelector('.plan58-help'); helpRegion.replaceChildren();
     if (live && helpOpen()) {
       helpRegion.append(element('p', '', `How many ${unit} make one whole?`));

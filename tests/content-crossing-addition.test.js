@@ -23,7 +23,7 @@ import { PLAN17_CROSSING_EPISODE_DEFINITION } from '../src/interaction/episode-d
 import { evaluateTaskPathClosure } from '../src/interaction/path-closure.js';
 
 const practiceType = PRACTICE_TYPES.find((entry) => entry.id === 'sum-under-one');
-const item = practiceType.items[10];
+const item = practiceType.items.find((entry) => entry.id === 'two-thirds-plus-three-fourths');
 
 function buildInstance(fixtureOverride = null) {
   const fixture = fixtureOverride ?? resolveCuratedFixture(item.fixtureId, item.authoringRevision);

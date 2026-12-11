@@ -165,18 +165,7 @@ export function mount107Staged(
       group.append(stack);
     }
     root.append(group);
-    const check = el('button', 'Check');
-    check.type = 'button';
-    check.className = 'fraction-control control-btn';
-    check.onclick = () => dispatch({ type: 'check' }, 'feedback');
-    root.append(check);
-    for (const node of inputs) {
-      bindNumericEnterCheck(node, check, {
-        valid: (x) => x.isConnected && root.contains(x),
-        composing: () => composing.size > 0,
-      });
-    }
-    const help = el('button', state.help ? 'Close help' : 'Help');
+    const help = el('button', state.help ? 'Close help' : 'Need help?');
     help.type = 'button';
     help.className = 'fraction-control app-secondary-button';
     help.dataset.focus = 'help';
@@ -215,6 +204,17 @@ export function mount107Staged(
       }
       root.append(section);
     }
+    const check = el('button', 'Check');
+    check.type = 'button';
+    check.className = 'fraction-control control-btn';
+    check.onclick = () => dispatch({ type: 'check' }, 'feedback');
+    root.append(check);
+    for (const node of inputs) {
+      bindNumericEnterCheck(node, check, {
+        valid: (x) => x.isConnected && root.contains(x),
+        composing: () => composing.size > 0,
+      });
+    }
   }
   const messages = {
     correct: done ? "That's right." : '',
@@ -246,7 +246,7 @@ export function mount107Staged(
   if (done) {
     const next = el('button', nextLabel);
     next.type = 'button';
-    next.className = 'fraction-control';
+    next.className = 'fraction-control control-btn';
     next.onclick = onNext;
     root.append(next);
   }

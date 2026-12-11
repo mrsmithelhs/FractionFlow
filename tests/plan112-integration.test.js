@@ -9,7 +9,7 @@ import {PLAN109_RECORDS} from '../src/content/plan109-decimal-task.js';
 describe('Plan 112 ordinary admission',()=>{
  it('admits all ten ready banks into PRACTICE_TYPES without duplicate chooser identities and preserves historical v1/v2 prefixes',()=>{
   expect(PLAN112_TYPES).toBe(PRACTICE_TYPES);
-  expect(PRACTICE_TYPES).toHaveLength(22);
+  expect(PRACTICE_TYPES).toHaveLength(23);
   expect(PRACTICE_TYPES.every(t=>Object.isFrozen(t)&&Object.isFrozen(t.items)&&t.items.every(Object.isFrozen))).toBe(true);
   expect(new Set(PRACTICE_TYPES.map(t=>t.id)).size).toBe(PRACTICE_TYPES.length);
   for(const [id,revision,count] of [['unlike-denominator-subtraction','3',30],['mixed-number-addition-with-regrouping','2',30],['mixed-number-subtraction-without-decomposition','2',30],['mixed-number-subtraction-with-decomposition','2',30]]) {

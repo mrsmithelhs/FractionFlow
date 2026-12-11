@@ -37,8 +37,10 @@ describe('Plan 38 rendered like-denominator subtraction batch', () => {
       ];
       expect(PLAN36_SUBTRACTION_PRACTICE_TYPE.items.map((it) => it.id)).toEqual(expectedItemIds);
 
-      const subtractionType = PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-subtraction');
+      const subtractionType = PLAN38_PRACTICE_TYPES_V8.find((pt) => pt.id === 'like-denominator-subtraction');
       expect(subtractionType).toBe(PLAN36_SUBTRACTION_PRACTICE_TYPE);
+      expect(PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-subtraction').setRevision).toBe('2');
+      expect(PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-subtraction').items).toHaveLength(34);
       expect(PLAN38_PRACTICE_TYPES_V8).toContain(PLAN36_SUBTRACTION_PRACTICE_TYPE);
     });
 
@@ -49,9 +51,10 @@ describe('Plan 38 rendered like-denominator subtraction batch', () => {
 
       const app = createFractionFlowApp({
         root,
-        practiceTypes: PRACTICE_TYPES,
+        practiceTypes: PLAN38_PRACTICE_TYPES_V8,
         presentationMode: 'instant-test',
         navigationMode: 'legacy-acknowledged',
+        shortVisitSelection: false,
       });
       app.mount();
 
@@ -286,7 +289,7 @@ describe('Plan 38 rendered like-denominator subtraction batch', () => {
 
           expect(app.getState().beat).toBe('resolve');
           const prompt = host.querySelector('.active-beat-prompt');
-          expect(prompt.textContent).toBe(`${diffNum}/${den} is left.`);
+          expect(prompt.textContent).toBe("That's right.");
 
           if (view === 'linear') {
             expect(host.querySelector('.linear-takeaway-unit-context')).toBeNull();
@@ -432,9 +435,10 @@ describe('Plan 38 rendered like-denominator subtraction batch', () => {
 
       const app = createFractionFlowApp({
         root,
-        practiceTypes: PRACTICE_TYPES,
+        practiceTypes: PLAN38_PRACTICE_TYPES_V8,
         presentationMode: 'instant-test',
         navigationMode: 'legacy-acknowledged',
+        shortVisitSelection: false,
       });
       app.mount();
 
@@ -486,9 +490,10 @@ describe('Plan 38 rendered like-denominator subtraction batch', () => {
 
       const app = createFractionFlowApp({
         root,
-        practiceTypes: PRACTICE_TYPES,
+        practiceTypes: PLAN38_PRACTICE_TYPES_V8,
         presentationMode: 'instant-test',
         navigationMode: 'legacy-acknowledged',
+        shortVisitSelection: false,
       });
       app.mount();
 

@@ -886,13 +886,17 @@ export function createNumberLineLocateRenderer({
           noticeEl.textContent = progression.notice;
           activeControls.appendChild(noticeEl);
         }
-        activeControls.appendChild(createButton({
+        const finishBtn = createButton({
           label: progression.label,
           className: 'plan39-finish',
           onClick: () => progression.onAction?.(),
-        }));
+        });
+        finishBtn.classList.add('fraction-control', 'control-btn');
+        activeControls.appendChild(finishBtn);
       } else {
-        activeControls.appendChild(createButton({ label: strings.plan39.finish, className: 'plan39-finish', onClick: () => dispatchAction({ type: 'finish-compact-episode' }) }));
+        const finishBtn = createButton({ label: strings.plan39.finish, className: 'plan39-finish', onClick: () => dispatchAction({ type: 'finish-compact-episode' }) });
+        finishBtn.classList.add('fraction-control', 'control-btn');
+        activeControls.appendChild(finishBtn);
       }
     } else {
       activeControls = document.createElement('div');

@@ -1,4 +1,12 @@
+import { PLAN113_LIKE_ADDITION_RECORDS } from '../content/data/plan113-like-addition.js';
+import { PLAN35_ADDITION_RECIPE_RECORDS, PLAN35_PLAN113_RECORDS } from '../content/data/plan35-addition-recipe-records.js';
+import { PLAN36_SUBTRACTION_RECORDS, PLAN36_PLAN113_RECORDS } from '../content/data/plan36-like-denominator-subtraction-records.js';
 import { PLAN40_SUBTRACTION_RECIPE_RECORDS } from '../content/data/plan40-reusable-subtraction-recipes-records.js';
+import { PLAN45_COMPARISON_RECORDS_V2 } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
+import { PLAN50_REVISION_2_RECORDS } from '../content/data/plan50-number-line-collection-records.js';
+import { PLAN51_REVISION_2_RECORDS } from '../content/data/plan51-distance-records.js';
+import { PLAN59_REVISION_2_RECORDS } from '../content/data/plan59-directed-endpoint-records.js';
+import { PLAN72_REVISION_2_RECORDS } from '../content/plan72-mixed-addition-task.js';
 import { PLAN74_RECORDS_V2 } from '../content/plan74-mixed-addition-task.js';
 import { PLAN78_RECORDS_V2 } from '../content/plan78-mixed-subtraction-task.js';
 import { PLAN82_RECORDS_V2 } from '../content/plan82-mixed-subtraction-task.js';
@@ -8,6 +16,7 @@ import {
   PLAN104_PRODUCTS,
   PLAN104_SETS,
 } from '../content/plan104-banks.js';
+import { PLAN107_RECORDS, PLAN107_CANDIDATE_RECORDS } from '../content/plan107-missing-fraction-task.js';
 import { PLAN109_RECORDS } from '../content/plan109-decimal-task.js';
 import { deepFreeze } from '../content/schema.js';
 import { relationPlan103 } from '../math/plan103-benchmark.js';
@@ -16,7 +25,15 @@ export const SHORT_VISIT_MAX_ITEMS = 6;
 export const SHORT_VISIT_SCHEMA_VERSION = 'fractionflow.short-visit/v1';
 export const SHORT_VISIT_POLICY_ID = 'decision-056-short-visit@1';
 export const SHORT_VISIT_BANK_IDS = Object.freeze([
+  'like-denominator-addition',
+  'sum-under-one',
+  'like-denominator-subtraction',
   'unlike-denominator-subtraction',
+  'symbolic-fraction-comparison',
+  'number-line-collection',
+  'fraction-distance',
+  'directed-number-line-endpoint',
+  'mixed-number-addition-without-regrouping',
   'mixed-number-addition-with-regrouping',
   'mixed-number-subtraction-without-decomposition',
   'mixed-number-subtraction-with-decomposition',
@@ -26,6 +43,7 @@ export const SHORT_VISIT_BANK_IDS = Object.freeze([
   'plan104-decimal-reverse',
   'plan104-improper',
   'plan104-benchmark',
+  'plan113-missing-fraction',
 ]);
 
 const SHORT_VISIT_BANK_SET = new Set(SHORT_VISIT_BANK_IDS);
@@ -47,7 +65,15 @@ function reducedDecimalKey(decimalText) {
   return reducedFractionKey(numer, scale);
 }
 
+const plan113LikeAddById = new Map(PLAN113_LIKE_ADDITION_RECORDS.map((r) => [r.itemId, r]));
+const plan35ById = new Map([...PLAN35_ADDITION_RECIPE_RECORDS, ...PLAN35_PLAN113_RECORDS].map((r) => [r.itemId, r]));
+const plan36ById = new Map([...PLAN36_SUBTRACTION_RECORDS, ...PLAN36_PLAN113_RECORDS].map((r) => [r.itemId, r]));
 const plan40ById = new Map(PLAN40_SUBTRACTION_RECIPE_RECORDS.map((r) => [r.itemId, r]));
+const plan45ById = new Map(PLAN45_COMPARISON_RECORDS_V2.map((r) => [r.itemId, r]));
+const plan50ById = new Map(PLAN50_REVISION_2_RECORDS.map((r) => [r.itemId, r]));
+const plan51ById = new Map(PLAN51_REVISION_2_RECORDS.map((r) => [r.itemId, r]));
+const plan59ById = new Map(PLAN59_REVISION_2_RECORDS.map((r) => [r.itemId, r]));
+const plan72ById = new Map(PLAN72_REVISION_2_RECORDS.map((r) => [r.itemId, r]));
 const plan74ById = new Map(PLAN74_RECORDS_V2.map((r) => [r.itemId, r]));
 const plan78ById = new Map(PLAN78_RECORDS_V2.map((r) => [r.itemId, r]));
 const plan82ById = new Map(PLAN82_RECORDS_V2.map((r) => [r.itemId, r]));
@@ -55,6 +81,7 @@ const plan104ProductById = new Map(PLAN104_PRODUCTS.map((r) => [r.itemId, r]));
 const plan104SetById = new Map(PLAN104_SETS.map((r) => [r.itemId, r]));
 const plan104ImproperById = new Map(PLAN104_IMPROPER.map((r) => [r.itemId, r]));
 const plan104BenchmarkById = new Map(PLAN104_BENCHMARK.map((r) => [r.id, r]));
+const plan107ById = new Map([...PLAN107_RECORDS, ...PLAN107_CANDIDATE_RECORDS].map((r) => [r.itemId, r]));
 const plan109ById = new Map(PLAN109_RECORDS.map((r) => [r.itemId, r]));
 
 function makeRandom(seed) {
@@ -85,6 +112,70 @@ function compareCodePoints(left, right) {
 
 function describeBankItem(bankId, item) {
   switch (bankId) {
+    case 'like-denominator-addition': {
+      const rec = plan113LikeAddById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const d = Number(rec.left.denominator);
+      const sum = Number(rec.left.numerator) + Number(rec.right.numerator);
+      const outcome = sum === d ? 'exact-whole' : sum < d ? 'under-whole' : 'crossing';
+      const denBand = d <= 5 ? 'small-den' : d <= 8 ? 'mid-den' : 'large-den';
+      return { category: `${outcome}-${denBand}`, normalizedKey: item.id };
+    }
+    case 'sum-under-one': {
+      const rec = plan35ById.get(item.id);
+      const pattern = item.patternId || rec?.recipeId || '';
+      const category = pattern.includes('identify')
+        ? 'identify'
+        : pattern.includes('construct')
+          ? 'construct'
+          : pattern.includes('inspect')
+            ? 'inspect'
+            : 'guided';
+      return { category, normalizedKey: item.id };
+    }
+    case 'like-denominator-subtraction': {
+      const rec = plan36ById.get(item.id);
+      const den = Number(item.denominator ?? rec?.denominator ?? 0);
+      const left = Number(item.leftNumerator ?? rec?.leftNumerator ?? 0);
+      const right = Number(item.rightNumerator ?? rec?.rightNumerator ?? 0);
+      const rem = left - right;
+      const category = rem === 0 ? 'zero-left' : den <= 5 ? 'small-den' : den <= 8 ? 'mid-den' : 'large-den';
+      return { category, normalizedKey: item.id };
+    }
+    case 'symbolic-fraction-comparison': {
+      const rec = plan45ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const { first, second } = rec.sourceForms;
+      const lhs = BigInt(first.numerator) * BigInt(second.denominator);
+      const rhs = BigInt(second.numerator) * BigInt(first.denominator);
+      const category = lhs < rhs ? 'less' : lhs === rhs ? 'equal' : 'greater';
+      return { category, normalizedKey: item.id };
+    }
+    case 'number-line-collection': {
+      const rec = plan50ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const category = `${rec.purpose === 'distinct-ordering' ? 'distinct' : 'equiv'}-L${rec.lattice}`;
+      return { category, normalizedKey: item.id };
+    }
+    case 'fraction-distance': {
+      const rec = plan51ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const first = Number(rec.sourceForms.first.numerator);
+      const second = Number(rec.sourceForms.second.numerator);
+      const dir = first < second ? 'asc' : 'desc';
+      return { category: `${dir}-d${rec.sourceForms.first.denominator}`, normalizedKey: item.id };
+    }
+    case 'directed-number-line-endpoint': {
+      const rec = plan59ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      return { category: `${rec.operation}-d${rec.start.denominator}`, normalizedKey: item.id };
+    }
+    case 'mixed-number-addition-without-regrouping': {
+      const rec = plan72ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const d = Number(rec.operands[0].denominator);
+      return { category: d <= 4 ? 'small-den' : d <= 6 ? 'mid-den' : 'eighths-twelfths', normalizedKey: item.id };
+    }
     case 'unlike-denominator-subtraction': {
       const rec = plan40ById.get(item.id);
       const pattern = item.patternId || rec?.recipeId || '';
@@ -184,13 +275,43 @@ function describeBankItem(bankId, item) {
       if (!rec) return { category: 'default', normalizedKey: item.id };
       return { category: relationPlan103(rec), normalizedKey: item.id };
     }
+    case 'plan113-missing-fraction': {
+      const rec = plan107ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const unitMode = rec.first.denominator === rec.second.denominator ? 'same' : 'unlike';
+      return { category: `${rec.relation}-${rec.unknown}-${unitMode}`, normalizedKey: item.id };
+    }
     default:
       return { category: 'default', normalizedKey: item.id };
   }
 }
 
+export const SHORT_VISIT_BANK_REVISIONS = Object.freeze({
+  'like-denominator-addition': '2',
+  'sum-under-one': '8',
+  'like-denominator-subtraction': '2',
+  'unlike-denominator-subtraction': '3',
+  'symbolic-fraction-comparison': '2',
+  'number-line-collection': '2',
+  'fraction-distance': '2',
+  'directed-number-line-endpoint': '2',
+  'mixed-number-addition-without-regrouping': '2',
+  'mixed-number-addition-with-regrouping': '2',
+  'mixed-number-subtraction-without-decomposition': '2',
+  'mixed-number-subtraction-with-decomposition': '2',
+  'plan104-product': '2',
+  'plan104-set': '2',
+  'plan104-decimal-forward': '3',
+  'plan104-decimal-reverse': '3',
+  'plan104-improper': '2',
+  'plan104-benchmark': '2',
+  'plan113-missing-fraction': '1',
+});
+
 export function isShortVisitBank(practiceType) {
-  return Boolean(practiceType && SHORT_VISIT_BANK_SET.has(practiceType.id));
+  if (!practiceType || !SHORT_VISIT_BANK_SET.has(practiceType.id)) return false;
+  const expectedRevision = SHORT_VISIT_BANK_REVISIONS[practiceType.id];
+  return expectedRevision === undefined || String(practiceType.setRevision) === String(expectedRevision);
 }
 
 export function nextRandomSeed() {
@@ -291,8 +412,12 @@ export function drawShortVisit({
       setId: practiceType.setId,
       setRevision: String(practiceType.setRevision),
       itemId: item.id,
-      episodeDefinitionId: item.episodeDefinitionId,
-      episodeDefinitionRevision: String(item.episodeDefinitionRevision),
+      episodeDefinitionId: String(
+        item.episodeDefinitionId ?? practiceType.episodeDefinition?.id ?? practiceType.definitionId ?? 'staged',
+      ),
+      episodeDefinitionRevision: String(
+        item.episodeDefinitionRevision ?? practiceType.episodeDefinition?.revision ?? practiceType.definitionRevision ?? item.revision ?? '1',
+      ),
     })),
   };
 
@@ -378,11 +503,19 @@ export function restoreShortVisit(manifest, catalog) {
     }
     seenItemIds.add(entry.itemId);
     const registered = bank.items.find(
-      (candidate) => (
-        candidate.id === entry.itemId
-        && candidate.episodeDefinitionId === entry.episodeDefinitionId
-        && String(candidate.episodeDefinitionRevision) === String(entry.episodeDefinitionRevision)
-      ),
+      (candidate) => {
+        const candDefId = String(
+          candidate.episodeDefinitionId ?? bank.episodeDefinition?.id ?? bank.definitionId ?? 'staged',
+        );
+        const candDefRev = String(
+          candidate.episodeDefinitionRevision ?? bank.episodeDefinition?.revision ?? bank.definitionRevision ?? candidate.revision ?? '1',
+        );
+        return (
+          candidate.id === entry.itemId
+          && candDefId === entry.episodeDefinitionId
+          && candDefRev === String(entry.episodeDefinitionRevision)
+        );
+      },
     );
     if (!registered) {
       throw new TypeError(`Unknown or mismatched short-visit item identity: ${entry.itemId}`);

@@ -80,7 +80,7 @@ async function auditOtherRoutes() {
       return view(page, spec.view);
     };
     const exercise = async (area2, label, wrong, correct) => {
-      const help2 = area2.getByRole("button", { name: "Help", exact: true });
+      const help2 = area2.getByRole("button", { name: "Need help?", exact: true });
       const check3 = area2.getByRole("button", { name: "Check", exact: true });
       const helpBeforeCheck = await help2.evaluate((e, other) => Boolean(e.compareDocumentPosition(other) & Node.DOCUMENT_POSITION_FOLLOWING), await check3.elementHandle());
       if (label !== "equal-sharing") assert.equal(helpBeforeCheck, true, `${label}: Help must precede Check`);
@@ -116,14 +116,14 @@ async function auditOtherRoutes() {
       await next.click();
       if (previousId) assert.notEqual(await episode.getAttribute("data-current-item-id"), previousId, `${label}: Next did not advance`);
     };
-    let area = await open("mixed-number-addition-without-regrouping");
+    let area = await open("mixed-number-addition-without-regrouping", "?review-plan113=1&sample=1");
     const mixed = async (w, p) => {
       await area.locator("[data-field=whole]").fill(String(w));
       await area.locator("[data-field=pieces]").fill(String(p));
       await area.getByRole("button", { name: "Check", exact: true }).click();
     };
     await exercise(area, "mixed-addition", () => mixed(2, 1), () => mixed(2, 2));
-    area = await open("number-line-collection");
+    area = await open("number-line-collection", "?review-plan113=1&sample=1");
     const place = async (id, n) => {
       await area.locator(`button.plan50-member[data-member-id=${id}]`).click();
       if (spec.view === "linear") await area.locator("select").selectOption(`step-${n}`);

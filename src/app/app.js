@@ -527,7 +527,17 @@ export function createFractionFlowApp({
   let activePracticeItemIndex = null;
   let activeShortVisitManifest = null;
   const fourMixedSequence = mixedAdditionReview ? resolveMixedAdditionPreview(practiceTypes) : null;
-  const longSequences = longArithmeticReview ? {add:resolveLongArithmeticPreview(practiceTypes,'add'), subtract:resolveLongArithmeticPreview(practiceTypes,'subtract')} : null;
+  let longSequences = null;
+  if (!mixedAdditionReview && navigationMode === 'direct' && entryMode === 'compact' && suppliedInstance === null) {
+    try {
+      longSequences = {
+        add: resolveLongArithmeticPreview(practiceTypes, 'add'),
+        subtract: resolveLongArithmeticPreview(practiceTypes, 'subtract'),
+      };
+    } catch {
+      longSequences = null;
+    }
+  }
   let mixedSequence = null;
   let mixedCursor = null;
   let state = null;
@@ -1099,8 +1109,8 @@ export function createFractionFlowApp({
             if (!mixedAdded) { list.appendChild(makeMixedButton('browse')); mixedAdded = true; }
           } else if (capability.kind === 'practice') {
             list.appendChild(makePracticeButton(capability.type, 'browse'));
-            if (longArithmeticReview && capability.type.id === 'like-denominator-addition') list.appendChild(makeLongButton('add'));
-            if (longArithmeticReview && capability.type.id === 'unlike-denominator-subtraction') list.appendChild(makeLongButton('subtract'));
+            if (longSequences && capability.type.id === 'like-denominator-addition') list.appendChild(makeLongButton('add'));
+            if (longSequences && capability.type.id === 'unlike-denominator-subtraction') list.appendChild(makeLongButton('subtract'));
           }
           else {
             sessionEntryButton = createButton({ label: 'Compare fractions, then find a distance', className: 'app-practice-choice', onClick: () => { if (shellActive()) startMagnitudeSession(); } });
@@ -1450,7 +1460,7 @@ export function createFractionFlowApp({
   function registeredItemEpisode(practiceType, index) {
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
-    if (plan113Review && practiceType.id === PLAN113_MISSING_TYPE.id) return {item,instance:null,state:createPlan113Missing(plan113MissingIdentity(item.id))};
+    if (practiceType.id === PLAN113_MISSING_TYPE.id) return {item,instance:null,state:createPlan113Missing(plan113MissingIdentity(item.id))};
     if (prototypeReview && practiceType === PLAN114_PREVIEW_TYPES[prototypeReview.mode]) return {item,instance:null,state:prototypeReview.mode==='share'?createSharingPrototype({itemId:item.id,revision:item.revision}):createMeasurePrototype({itemId:item.id,revision:item.revision})};
     if (measureR2Review && practiceType === PLAN108_MEASURE_R2_TYPE) return {item,instance:null,state:createMeasureR2({itemId:item.id,revision:item.revision})};
     if (divisionReview && PLAN108_TYPES.includes(practiceType) && practiceType.id===`plan108-${divisionReview.mode}`) return {item,instance:null,state:createDivision({itemId:item.id,revision:item.revision})};
@@ -2248,11 +2258,7 @@ export function createFractionFlowApp({
       const host = visualView ? visualHost : linearHost;
       const controls = host.querySelector('.active-beat-controls');
       if (!controls) return;
-      if (!houseMigrationReview && helpButton.parentNode !== controls && helpButton.parentNode) {
-        helpButton.parentNode.removeChild(helpButton);
-      }
-      if (houseMigrationReview) placeMigrationHelp(controls, subtractionHelpOpen ? controls.querySelector(`#${visualView ? 'visual' : 'linear'}-subtraction-task-help`) : null);
-      else controls.appendChild(helpButton);
+      placeMigrationHelp(controls, subtractionHelpOpen ? controls.querySelector(`#${visualView ? 'visual' : 'linear'}-subtraction-task-help`) : null);
       helpButton.hidden = false;
       helpButton.textContent = subtractionHelpOpen ? STRINGS.app.closeHelpButton : STRINGS.app.helpButton;
       helpButton.setAttribute('aria-expanded', String(subtractionHelpOpen));
@@ -2268,10 +2274,6 @@ export function createFractionFlowApp({
       const host = visualView ? visualHost : linearHost;
       const controls = host.querySelector('.active-beat-controls');
       if (!controls) return;
-      if (!houseMigrationReview && helpButton.parentNode !== controls && helpButton.parentNode) {
-        helpButton.parentNode.removeChild(helpButton);
-      }
-      if (!houseMigrationReview) controls.appendChild(helpButton);
       const isOpen = activityNotice === STRINGS.operate.likeAdditionHelp;
       helpButton.hidden = false;
       helpButton.textContent = isOpen ? STRINGS.app.closeHelpButton : STRINGS.app.helpButton;
@@ -2279,13 +2281,12 @@ export function createFractionFlowApp({
       if (isOpen) {
         helpButton.setAttribute('aria-controls', helpCue.id);
         helpCue.textContent = STRINGS.operate.likeAdditionHelp;
-        if (houseMigrationReview) placeMigrationHelp(controls, helpCue);
-        else if (helpCue.parentNode !== controls) controls.appendChild(helpCue);
+        placeMigrationHelp(controls, helpCue);
       } else {
         helpButton.removeAttribute('aria-controls');
         helpCue.textContent = '';
         if (helpCue.parentNode) helpCue.parentNode.removeChild(helpCue);
-        if (houseMigrationReview) placeMigrationHelp(controls);
+        placeMigrationHelp(controls);
       }
       return;
     }
@@ -2328,7 +2329,7 @@ export function createFractionFlowApp({
       return;
     }
     helpButton.hidden = false;
-    const pairedWork = (housePairReview && selectedPracticeType?.id === 'sum-under-one') || (houseMigrationReview && selectedPracticeType?.id === 'unlike-denominator-subtraction');
+    const pairedWork = ['sum-under-one', 'unlike-denominator-subtraction'].includes(selectedPracticeType?.id);
     const pairedTransform = pairedWork && state.beat === 'transform';
     const check = pairedWork ? controls.querySelector('.control-submit-btn') : null;
     if (!check && helpButton.parentNode !== controls && helpButton.parentNode) {
@@ -2690,7 +2691,7 @@ export function createFractionFlowApp({
       for (const [host, view] of [[visualHost, 'visual'], [linearHost, 'linear']]) {
         renderPlan51Distance(host, scene, {
           view, draft: distanceDraft, refusal: distanceRefusal, helpOpen: distanceHelpOpen,
-          houseMigration: houseMigrationReview,
+          houseMigration: true,
           setDraft: (key, value) => { if (active()) distanceDraft[key] = value; },
           setFocus: key => { if (active()) distanceFocus = key; },
           setHelpOpen: value => { if (active()) distanceHelpOpen = value; },
@@ -2709,7 +2710,7 @@ export function createFractionFlowApp({
       visualRenderer=null;linearRenderer=null;visualNumberLineRenderer=null;linearNumberLineRenderer=null;visualComparisonRenderer=null;linearComparisonRenderer=null;
       const generation=currentEpisodeGeneration;
       const onAction=(action,defer=false)=>{ if(generation!==currentEpisodeGeneration || !isCollection(state)) return; if(action) {try {state=applyIntent(state,action);} catch {render();return;}} if(!defer) {render(); if(action?.type==='check-collection') (visualView?visualCollectionRenderer:linearCollectionRenderer)?.focusFeedback();} };
-      const options=view=>({container:view==='visual'?visualHost:linearHost,view,houseMigration:houseMigrationReview,dispatch:onAction,progression:()=>computeProgressionDescriptor(),helpOpen:()=>collectionHelpOpen,toggleHelp:()=>{collectionHelpOpen=!collectionHelpOpen;if(collectionHelpOpen) onAction({type:'request-collection-help',context:{setId:state.taskContext.setId,setRevision:state.taskContext.setRevision,itemId:state.taskContext.itemId,itemRevision:state.taskContext.itemRevision,definitionId:state.taskContext.definitionId,definitionRevision:state.taskContext.definitionRevision},helpKind:'placement'});else render();}});
+      const options=view=>({container:view==='visual'?visualHost:linearHost,view,houseMigration:true,dispatch:onAction,progression:()=>computeProgressionDescriptor(),helpOpen:()=>collectionHelpOpen,toggleHelp:()=>{collectionHelpOpen=!collectionHelpOpen;if(collectionHelpOpen) onAction({type:'request-collection-help',context:{setId:state.taskContext.setId,setRevision:state.taskContext.setRevision,itemId:state.taskContext.itemId,itemRevision:state.taskContext.itemRevision,definitionId:state.taskContext.definitionId,definitionRevision:state.taskContext.definitionRevision},helpKind:'placement'});else render();}});
       if(!visualCollectionRenderer){visualCollectionRenderer=createNumberLineCollectionRenderer(options('visual'));visualCollectionRenderer.mount(scene);}else visualCollectionRenderer.update(scene);
       if(!linearCollectionRenderer){linearCollectionRenderer=createNumberLineCollectionRenderer(options('linear'));linearCollectionRenderer.mount(scene);}else linearCollectionRenderer.update(scene);
       updateConditionMetadata();updateSupportMetadata();updateSupportControls();updateNavigation();updateViewVisibility();updateHelpPlacement(scene);return;
@@ -2735,7 +2736,7 @@ export function createFractionFlowApp({
         getHelpOpen: () => responseHandle?.readHelpOpen() ?? false,
         setHelpOpen: (open) => responseHandle?.writeHelpOpen(open) ?? false,
         getProgression: () => computeProgressionDescriptor(),
-        housePairPreview: housePairReview && selectedPracticeType?.id === 'symbolic-fraction-comparison',
+        housePairPreview: true,
       });
       if (!visualComparisonRenderer) {
         visualComparisonRenderer = createPlan45ComparisonRenderer({ container: visualHost, view: 'visual' });
@@ -2812,7 +2813,7 @@ export function createFractionFlowApp({
         dispatchAction: action => { if (rendererGeneration === entryRendererLifetime) dispatchAction(action); },
         strings: APP_RENDER_STRINGS,
         isTaskHelpOpen: () => transformHelpOpen || subtractionHelpOpen,
-        isHouseMigration: () => houseMigrationReview && selectedPracticeType?.id === 'like-denominator-subtraction',
+        isHouseMigration: () => true,
         isInspectChangeOpen: () => inspectChangeOpen,
         onInspectChangeOpen: () => {
           if (rendererGeneration !== entryRendererLifetime) return;
@@ -2834,7 +2835,7 @@ export function createFractionFlowApp({
         dispatchAction: action => { if (rendererGeneration === entryRendererLifetime) dispatchAction(action); },
         strings: APP_RENDER_STRINGS,
         isTaskHelpOpen: () => transformHelpOpen || subtractionHelpOpen,
-        isHouseMigration: () => houseMigrationReview && selectedPracticeType?.id === 'like-denominator-subtraction',
+        isHouseMigration: () => true,
         isInspectChangeOpen: () => inspectChangeOpen,
         onInspectChangeOpen: () => {
           if (rendererGeneration !== entryRendererLifetime) return;
@@ -2849,7 +2850,7 @@ export function createFractionFlowApp({
       linearRenderer.update(scene);
     }
 
-    if (((housePairReview && selectedPracticeType?.id === 'sum-under-one') || (houseMigrationReview && ['like-denominator-addition','like-denominator-subtraction','unlike-denominator-subtraction'].includes(selectedPracticeType?.id))) && ['decide', 'transform', 'operate'].includes(state.beat)
+    if (['sum-under-one', 'like-denominator-addition', 'like-denominator-subtraction', 'unlike-denominator-subtraction'].includes(selectedPracticeType?.id) && ['decide', 'transform', 'operate'].includes(state.beat)
       && scene.meaning.currentTask?.inputKind !== 'inspect-candidate') {
       for (const host of [visualHost, linearHost]) for (const button of host.querySelectorAll('.control-submit-btn')) button.textContent = STRINGS.controls.check;
     }

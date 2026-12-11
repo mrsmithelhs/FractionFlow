@@ -14,9 +14,10 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
   const fraction=document.createElement('label');fraction.className='p102-fraction'; const label=document.createElement('span');label.className='sr-only';label.textContent=`Numerator of a fraction in ${scene.unit}`;
   const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=128;input.value=state.draft;input.disabled=state.result?.status==='correct';input.oninput=()=>{const intent={type:'edit',value:input.value};state=options.applyIntent?options.applyIntent(intent):applyPlan102(state,intent);root.querySelector('[role=status]').textContent='';};
   const denominator=document.createElement('span');denominator.className='p102-denominator';denominator.setAttribute('aria-hidden','true');denominator.textContent=d;fraction.append(label,input,denominator);form.append(fraction);
+  const help=button(state.help?'Close help':'Need help?',()=>send({type:'help'}));help.classList.add('fraction-control','app-secondary-button');help.setAttribute('aria-expanded',String(state.help));help.dataset.help='';form.append(help);
+  if(state.help){const p=document.createElement('p');p.textContent=`One whole has ${d} equal ${scene.unit}.`;form.append(p);}
   const check=document.createElement('button');check.classList.add('fraction-control','control-btn');check.textContent='Check';check.disabled=state.result?.status==='correct';form.append(check);content.append(form);
-  content.append(status); const help=button(state.help?'Close help':'Help',()=>send({type:'help'}));help.classList.add('fraction-control','app-secondary-button');help.setAttribute('aria-expanded',String(state.help));help.dataset.help='';content.append(help);
-  if(state.help){const p=document.createElement('p');p.textContent=`One whole has ${d} equal ${scene.unit}.`;content.append(p);}}
+  content.append(status);}
   status.textContent=({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:'Not quite. Try again.',correct:"That's right."})[state.result?.status]||'';
   status.classList.toggle('plan50-success',state.result?.status==='correct');
   if(state.result?.status==='correct'){
@@ -32,7 +33,7 @@ export function mountPlan102(root,identity,onNext=()=>{}, options={}){
     el('circle',{cx:15+total*100/d,cy:32,r:5,fill:'#b05116'});wrap.append(svg);section.append(wrap);
    }else{const visual=document.createElement('div');visual.className='p102-groups';visual.setAttribute('role','img');visual.setAttribute('aria-label',`${groups.join(' plus ')}. Each whole is divided into ${d} equal pieces.`);
     for(let g=0;g<pieceGroups.length;g++){const bar=document.createElement('div');bar.className='p102-bar';for(let i=0;i<d;i++){const cell=document.createElement('span');if(i<pieceGroups[g])cell.className='filled';bar.append(cell);}visual.append(bar);}section.append(visual);}}
-   post.append(section);post.append(button(options.nextLabel ?? 'Next problem',onNext));
+   const next=button(options.nextLabel ?? 'Next problem',onNext);next.classList.add('fraction-control','control-btn');post.append(section);post.append(next);
   }
  }
  render();stackFractions(root);return {getState:()=>state};

@@ -8,7 +8,7 @@ afterEach(() => teardownMockDOM());
 it('mounts the two stages, preserves a wrong draft, and progresses after acceptance', () => {
   const document = setupMockDOM();
   const root = document.createElement('div'); document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, practiceTypes: [PLAN51_DISTANCE_PRACTICE_TYPE], shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="fraction-distance"]').click();
   const input = [...root.querySelectorAll('.app-visual-view .plan45-relation-option input')].find(node => node.value === '<');
   expect(input.getAttribute('aria-label')).toBe('First amount is less than second amount');
@@ -48,7 +48,7 @@ it('mounts the two stages, preserves a wrong draft, and progresses after accepta
 it('records explicit assistance, refuses malformed input, and retains draft through the linear view', () => {
   const document = setupMockDOM();
   const root = document.createElement('div'); document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, practiceTypes: [PLAN51_DISTANCE_PRACTICE_TYPE], shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="fraction-distance"]').click();
   root.querySelector('.app-gear-button').click();
   root.querySelector('[data-support-id="medium-support"]').click();
@@ -85,7 +85,7 @@ it('records explicit assistance, refuses malformed input, and retains draft thro
 it('progresses through all four ordered records and finishes directly', () => {
   const document = setupMockDOM();
   const root = document.createElement('div'); document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, practiceTypes: [PLAN51_DISTANCE_PRACTICE_TYPE], shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="fraction-distance"]').click();
   const answers = [['<', '4', '8'], ['>', '4', '8'], ['>', '1', '3'], ['>', '1', '2']];
   for (let index = 0; index < answers.length; index += 1) {
@@ -134,7 +134,7 @@ it('retains accepted work when a mounted next item cannot be prepared', () => {
 it('keeps the unanswered comparison and help before the response in both stages', () => {
   const document = setupMockDOM();
   const root = document.createElement('div'); document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test' }).mount();
+  const app = createFractionFlowApp({ root, practiceTypes: [PLAN51_DISTANCE_PRACTICE_TYPE], shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
   openChooser(root); root.querySelector('[data-practice-type="fraction-distance"]').click();
   const host = () => root.querySelector('.app-visual-view .plan51-distance');
   const ordered = () => {

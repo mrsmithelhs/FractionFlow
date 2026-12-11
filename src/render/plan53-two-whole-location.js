@@ -166,7 +166,7 @@ export function createPlan53Renderer({ container, view, dispatch, progression, h
         select.addEventListener('change', () => { if (valid(select) && select.value) dispatch(intent('place-two-whole', { candidateId: select.value })); });
         label.append(select); controls.append(label);
       }
-      const help = button(helpOpen() ? 'Close help' : 'Help', toggleHelp, 'help'); help.setAttribute('aria-expanded', String(helpOpen())); controls.append(help);
+      const help = button(helpOpen() ? 'Close help' : 'Need help?', toggleHelp, 'help'); help.setAttribute('aria-expanded', String(helpOpen())); controls.append(help);
       controls.append(button('Check', () => dispatch(intent('check-two-whole', { revision: model.placementRevision })), 'check', true));
       section.append(controls);
       if (helpOpen()) section.append(element('p', 'plan53-help', 'Each whole is divided into equal parts. Find the two whole intervals.'));

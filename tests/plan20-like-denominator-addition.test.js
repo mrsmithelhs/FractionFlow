@@ -15,7 +15,7 @@ import {
   projectScene,
   replayEpisode,
 } from '../src/interaction/index.js';
-import { PRACTICE_TYPES } from '../src/app/practice-types.js';
+import { PLAN38_PRACTICE_TYPES_V8, PRACTICE_TYPES } from '../src/app/practice-types.js';
 import { createFractionFlowApp } from '../src/app/app.js';
 import { createFractionResponseInput } from '../src/render/controls.js';
 import { STRINGS } from '../src/render/strings.js';
@@ -109,7 +109,8 @@ describe('Plan 20 like-denominator addition', () => {
 
   it('registers only the exact authored item and a definition bound to its original forms', () => {
     const authored = resolveAuthoredContent(fixtureId, authoringRevision);
-    const practice = PRACTICE_TYPES.find((entry) => entry.id === 'like-denominator-addition');
+    const practice = PLAN38_PRACTICE_TYPES_V8.find((entry) => entry.id === 'like-denominator-addition');
+    expect(PRACTICE_TYPES.find((entry) => entry.id === 'like-denominator-addition')?.setRevision).toBe('2');
 
     expect(authored).toMatchObject({
       itemId,

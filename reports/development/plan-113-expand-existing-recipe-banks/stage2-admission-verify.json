@@ -1,0 +1,90 @@
+{
+  "baseUrl": "http://127.0.0.1:61955/FractionFlow/",
+  "chooserButtonCount": 25,
+  "uniqueChooserIds": 25,
+  "chooserGroupCount": 5,
+  "hasMagnitudeSessionEntry": true,
+  "layoutSweeps": [
+    {
+      "config": "desktop-1280x800",
+      "bankCount": 11,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "chromebook-1093x614",
+      "bankCount": 11,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "mobile-360x740",
+      "bankCount": 11,
+      "maxOverflowDelta": -15
+    },
+    {
+      "config": "mobile-360x740-200pct",
+      "bankCount": 11,
+      "maxOverflowDelta": -15
+    }
+  ],
+  "orq02CombinedSubtraction": {
+    "successText": "That's right.",
+    "subHelpCheckOrder": {
+      "helpText": "Need help?",
+      "checkText": "Check",
+      "helpBeforeCheck": true
+    },
+    "visualOverflow": {
+      "scrollWidth": 345,
+      "clientWidth": 360
+    },
+    "linearOverflow": {
+      "scrollWidth": 345,
+      "clientWidth": 360
+    }
+  },
+  "combinedAddition360": {
+    "addSuccess": "That's right.",
+    "visualOverflow": {
+      "scrollWidth": 345,
+      "clientWidth": 360
+    },
+    "linearOverflow": {
+      "scrollWidth": 345,
+      "clientWidth": 360
+    }
+  },
+  "missingFractionJourney": {
+    "eqLabel": "Equation: blank minus 1 over 4 equals 1 over 2",
+    "helpCheckMissing": {
+      "helpText": "Need help?",
+      "checkText": "Check",
+      "helpBeforeCheck": true
+    },
+    "wrongMissing": "Check the equation with your fraction. Try again.",
+    "nextColor": "rgb(2, 132, 199)",
+    "ovMissingActive": {
+      "scrollWidth": 345,
+      "clientWidth": 360
+    }
+  },
+  "plan111Narrow360": {
+    "product": {
+      "overflow": {
+        "scrollWidth": 345,
+        "clientWidth": 360
+      },
+      "structuredWidth": 279
+    },
+    "decimalReverse": {
+      "overflow": {
+        "scrollWidth": 345,
+        "clientWidth": 360
+      },
+      "entryWidth": 279
+    }
+  },
+  "managedStartOk": true,
+  "magnitudeSessionOk": true,
+  "localStorageKeysAfterAll": [],
+  "errors": []
+}

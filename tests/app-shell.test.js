@@ -103,13 +103,15 @@ describe('Plan 09 app shell and upstream display switcher', () => {
     input.value = '8';
     input.focus();
     const help = root.querySelector('.app-visual-view .active-beat-controls .app-secondary-button');
-    expect(help.parentNode.classList.contains('active-beat-controls')).toBe(true);
+    expect(help.parentNode.classList.contains('control-input-group')).toBe(true);
+    expect(help.parentNode.parentNode.parentNode.classList.contains('active-beat-controls')).toBe(true);
     expect(help.getAttribute('aria-expanded')).toBe('false');
     help.click();
     expect(document.activeElement).toBe(help);
     expect(app.getState().supportHistory.at(-1).type).toBe('task-help-request');
     expect(app.getState().supportHistory.at(-1).beat).toBe('decide');
-    expect(help.parentNode.classList.contains('active-beat-controls')).toBe(true);
+    expect(help.parentNode.classList.contains('control-input-group')).toBe(true);
+    expect(help.parentNode.parentNode.parentNode.classList.contains('active-beat-controls')).toBe(true);
     expect(root.querySelector('.active-denominator-help-cue').textContent)
       .toBe('Try multiplying 3 by 4 to find one common denominator.');
     expect(help.getAttribute('aria-expanded')).toBe('true');
@@ -135,7 +137,9 @@ describe('Plan 09 app shell and upstream display switcher', () => {
     input = root.querySelector('.app-linear-view #linear-decide-common-denominator-input');
     expect(input.value).toBe('8');
     expect(input._isFocused).toBe(true);
-    expect(help.parentNode.classList.contains('active-beat-controls')).toBe(true);
+    const linearHelp = root.querySelector('.app-linear-view .active-beat-controls .app-secondary-button');
+    expect(linearHelp.parentNode.classList.contains('control-input-group')).toBe(true);
+    expect(linearHelp.parentNode.parentNode.parentNode.classList.contains('active-beat-controls')).toBe(true);
 
     app.dispatch({ type: 'propose-common-denominator', proposed: whole(8) });
     expect(root.querySelector('.app-linear-view .recovery-feedback').textContent)

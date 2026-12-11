@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { createFractionFlowApp, getCompletionIntentFor, prepareProgressionTransaction } from '../src/app/app.js';
-import { PRACTICE_TYPES } from '../src/app/practice-types.js';
+import { PLAN38_PRACTICE_TYPES_V8, PRACTICE_TYPES } from '../src/app/practice-types.js';
 import { STRINGS } from '../src/render/strings.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 import { createReplayEnvelope, replayEpisode } from '../src/interaction/replay.js';
@@ -16,17 +16,17 @@ function fraction(numerator, denominator) {
 describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
   describe('Requirement 1 & 2: Inventory, Phases, and Pure Continuation Adapters', () => {
     it('verifies the live registered content inventory', () => {
-      // 1. sum-under-one: 21 items (13 Plan 35 recipes, 8 reflection/nested)
+      // 1. sum-under-one: 36 items (Plan 35 + Plan 113 v8)
       const sumUnderOne = PRACTICE_TYPES.find((pt) => pt.id === 'sum-under-one');
-      expect(sumUnderOne.items).toHaveLength(21);
+      expect(sumUnderOne.items).toHaveLength(36);
 
-      // 2. like-denominator-addition: 1 item (Plan 20)
+      // 2. like-denominator-addition: 30 items (Plan 113 rev 2)
       const likeAddition = PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-addition');
-      expect(likeAddition.items).toHaveLength(1);
+      expect(likeAddition.items).toHaveLength(30);
 
-      // 3. like-denominator-subtraction: 8 items (Plan 36/38)
+      // 3. like-denominator-subtraction: 34 items (Plan 113 rev 2)
       const likeSubtraction = PRACTICE_TYPES.find((pt) => pt.id === 'like-denominator-subtraction');
-      expect(likeSubtraction.items).toHaveLength(8);
+      expect(likeSubtraction.items).toHaveLength(34);
 
       // 4. unlike-denominator-subtraction: 30 items (Plan 40 v3 via Plan 112 admission)
       const unlikeSubtraction = PRACTICE_TYPES.find((pt) => pt.id === 'unlike-denominator-subtraction');
@@ -40,7 +40,11 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const twoWhole = PRACTICE_TYPES.find((pt) => pt.id === 'two-whole-location');
       expect(twoWhole.items).toHaveLength(8);
       const totalItems = PRACTICE_TYPES.reduce((acc, pt) => acc + pt.items.length, 0);
-      expect(PRACTICE_TYPES.find(pt => pt.id === 'directed-number-line-endpoint').items).toHaveLength(6);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'symbolic-fraction-comparison').items).toHaveLength(34);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'number-line-collection').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'fraction-distance').items).toHaveLength(32);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'directed-number-line-endpoint').items).toHaveLength(30);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-addition-without-regrouping').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-addition-with-regrouping').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-without-decomposition').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-with-decomposition').items).toHaveLength(30);
@@ -51,8 +55,9 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-decimal-reverse').items).toHaveLength(35);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-improper').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-benchmark').items).toHaveLength(30);
-      expect(totalItems).toBe(397);
-      expect(PRACTICE_TYPES).toHaveLength(22);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan113-missing-fraction').items).toHaveLength(30);
+      expect(totalItems).toBe(623);
+      expect(PRACTICE_TYPES).toHaveLength(23);
     });
 
     it('derives exact completion intents for all families without synthetic response attribution', () => {
@@ -133,7 +138,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       root.querySelector('.app-practice-button').click(); // sum-under-one
 
       // Problem 1: 2/3 + 1/4 (construct)
@@ -180,7 +185,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       openChooser(root); root.querySelector('[data-practice-type="like-denominator-subtraction"]').click();
 
       // Item 1: takeaway 2 from 5/8 (3/8 left)
@@ -213,7 +218,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       openChooser(root); root.querySelector('[data-practice-type="bar-to-line-same-amount"]').click();
 
       // Item 1: place 1/2 on number line
@@ -305,7 +310,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, practiceTypes: PLAN38_PRACTICE_TYPES_V8, presentationMode: 'instant-test' }).mount();
       openChooser(root); root.querySelector('[data-practice-type="like-denominator-addition"]').click();
 
       expect(app.getState().beat).toBe('encounter');
@@ -342,8 +347,8 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       document.body.appendChild(root);
 
       const singleItemType = Object.freeze({
-        ...PRACTICE_TYPES[2], // like-denominator-subtraction
-        items: Object.freeze([PRACTICE_TYPES[2].items[7]]), // item 8 (last item: takeaway-8-7-minus-1: 7/8 - 1/8 = 6/8)
+        ...PLAN38_PRACTICE_TYPES_V8[2], // like-denominator-subtraction
+        items: Object.freeze([PLAN38_PRACTICE_TYPES_V8[2].items[7]]), // item 8 (last item: takeaway-8-7-minus-1: 7/8 - 1/8 = 6/8)
       });
 
       const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 },
@@ -382,7 +387,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       root.querySelector('.app-practice-button').click(); // sum-under-one
 
       // Solve item 0 to reach resolve
@@ -463,7 +468,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
 
       let defectActive = true;
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       root.querySelector('.app-practice-button').click();
 
       // Solve item 0
@@ -621,7 +626,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       root.querySelector('.app-practice-button').click();
 
       // Solve item 0 to resolve
@@ -662,7 +667,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, practiceTypes: PLAN38_PRACTICE_TYPES_V8, presentationMode: 'instant-test' }).mount();
       openChooser(root); root.querySelector('[data-practice-type="like-denominator-addition"]').click();
 
       app.dispatch({ type: 'acknowledge-encounter' });
@@ -745,7 +750,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const root = document.createElement('div');
       document.body.appendChild(root);
 
-      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, presentationMode: 'instant-test' }).mount();
+      const app = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 }, root, shortVisitSelection: false, presentationMode: 'instant-test' }).mount();
       root.querySelector('.app-practice-button').click();
 
       // Solve item 0 to resolve
@@ -786,6 +791,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const legacyApp = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 },
         root,
         navigationMode: 'legacy-acknowledged',
+        shortVisitSelection: false,
         presentationMode: 'instant-test',
       }).mount();
 
@@ -821,6 +827,7 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const directApp = createFractionFlowApp({ entryTestHooks: { rotationDay: 0 },
         root,
         navigationMode: 'direct',
+        shortVisitSelection: false,
         presentationMode: 'instant-test',
       }).mount();
 

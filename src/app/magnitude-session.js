@@ -153,7 +153,7 @@ export function prepareMagnitudeEntry(entry, supportId, activeCondition = getDef
   if (entry?.role) return preparePlan92ScratchCandidate(entry, supportId, entry.role === 'C' ? 'phase2-bundle-1' : activeCondition.id);
   if (['bar-to-line-same-amount','sum-under-one','unlike-denominator-subtraction'].includes(entry?.typeId)) return prepareManagedFamilyEntry(entry,supportId,activeCondition);
   if (!['symbolic-fraction-comparison','fraction-distance'].includes(entry?.typeId)) fail('unsupported family');
-  const type = getPracticeType(entry.typeId);
+  const type = getPracticeType(entry.typeId, entry.setRevision);
   const item = type?.items.find(candidate => candidate.id === entry.itemId);
   if (!type || type.setId !== entry.setId || type.setRevision !== entry.setRevision || !item
     || item.episodeDefinitionId !== entry.definitionId || item.episodeDefinitionRevision !== entry.definitionRevision) fail('practice association');

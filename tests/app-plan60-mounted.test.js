@@ -3,7 +3,7 @@ import { createFractionFlowApp } from '../src/app/app.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 const submit = f => f.dispatchEvent({ type: 'submit', preventDefault() {} });
 const button = (root, text) => [...root.querySelectorAll('button')].find(x => x.textContent === text && !x.hasAttribute('hidden'));
-const mount = hooks => { const doc = setupMockDOM(), root = doc.createElement('div'); doc.body.appendChild(root); const app = createFractionFlowApp({ root, presentationMode: 'instant-test', sessionTestHooks: hooks }).mount(); openChooser(root); root.querySelector('[data-session-entry="magnitude"]').click(); return { doc, root, app }; };
+const mount = hooks => { const doc = setupMockDOM(), root = doc.createElement('div'); doc.body.appendChild(root); const app = createFractionFlowApp({ root, shortVisitSelection: false, presentationMode: 'instant-test', sessionTestHooks: hooks }).mount(); openChooser(root); root.querySelector('[data-session-entry="magnitude"]').click(); return { doc, root, app }; };
 const compare = (root, relation) => { const input = [...root.querySelectorAll('.app-visual-view .plan45-relation-option input')].find(x => x.value === relation); input.checked = true; input.dispatchEvent({ type: 'change' }); submit(root.querySelector('.app-visual-view .plan45-response-region')); };
 const advance = root => root.querySelector('.app-visual-view .plan45-progression-button').click();
 afterEach(() => teardownMockDOM());
