@@ -1,8 +1,7 @@
 import {bindNumericEnterCheck} from './numeric-enter-check.js';
-import {resolvePlan107} from '../content/plan107-missing-fraction-task.js';
 import {createSymbolicFraction} from './symbolic.js';
 export function mountPlan107(root,state,apply,onNext,nextLabel='Next problem'){
- const el=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x;},frac=(f)=>createSymbolicFraction(f.numerator,f.denominator,{variant:'compact'}),task=resolvePlan107(state.identity),done=state.status==='resolved';
+ const el=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x;},frac=(f)=>createSymbolicFraction(f.numerator,f.denominator,{variant:'compact'}),task=state.task,done=state.status==='resolved';
  const dispatch=(intent,focus)=>{state=apply(intent);mountPlan107(root,state,apply,onNext,nextLabel);root.querySelector(`[data-focus="${focus}"]`)?.focus();};
  root.replaceChildren();const h=el('h1','What fraction makes this true?');h.tabIndex=-1;root.append(h);
  const equation=el('p');equation.className='p107-equation';const spokenBlank=done?(state.submitted.denominator===null?'zero':`${state.submitted.numerator} over ${state.submitted.denominator}`):'blank';equation.setAttribute('role','img');equation.setAttribute('aria-label',`Equation: ${task.unknown==='left'?spokenBlank:`${task.first.numerator} over ${task.first.denominator}`} ${task.relation==='add'?'plus':'minus'} ${task.unknown==='left'?`${task.first.numerator} over ${task.first.denominator}`:spokenBlank} equals ${task.second.numerator} over ${task.second.denominator}`);

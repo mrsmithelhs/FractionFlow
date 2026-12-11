@@ -1,7 +1,8 @@
 ---
 id: plan-107
 title: Missing-Fraction Implementation
-status: delivered
+status: complete
+resolution: "Staged missing-fraction activity and house-style repair accepted at be74c34; bank expansion and ordinary admission carry into Plan 113."
 depends_on: [plan-98]
 gate: "Stop at Requirement 0 for orchestration approval before source changes. Rendered acceptance, default exposure and production release remain separate owner decisions."
 summary: Let learners enter a missing fraction in an additive equation and check it.

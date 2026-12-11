@@ -1,7 +1,8 @@
 ---
 id: plan-111
 title: Fraction Entry Separator Prototype
-status: delivered
+status: complete
+resolution: "Wider 1.44x fraction-entry separator prototype and narrow fallback delivered and accepted in preview; wider CSS rollout remains separately gated."
 depends_on: [plan-110]
 gate: "Approve Requirement 0 before source work. Pinned comparison and wider adoption are separate from exposure and release."
 summary: Prototype the owner-approved wider separator on representative editable stacked fraction controls.

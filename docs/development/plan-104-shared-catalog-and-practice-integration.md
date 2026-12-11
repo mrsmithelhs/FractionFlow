@@ -1,7 +1,8 @@
 ---
 id: plan-104
 title: Shared Catalog and Practice Integration
-status: delivered
+status: complete
+resolution: "Local review integration of six 30-item banks verified at 8b1d5d5 and b75e594 (history menu, set order, benchmark accepted); ordinary admission carries into Plan 112."
 depends_on: [plan-100, plan-101, plan-102, plan-103]
 gate: "Approve Requirement 0 before source work. Owner separately approves any default exposure and production release."
 summary: >-

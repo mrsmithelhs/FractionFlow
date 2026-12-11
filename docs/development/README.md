@@ -103,21 +103,21 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-94` | Fraction and Finite Decimal Conversion Design | complete | Design bidirectional conversion between fractions and exact finite decimals, starting with tenths and hundredths, using place value and shared magnitude. |
 | `plan-95` | Mixed and Improper Form Construction Design | complete | Compare existing grouping and recognition tasks with independent symbolic construction in both directions between mixed numbers and improper fractions. |
 | `plan-96` | Fraction Estimation and Reasonableness Design | complete | Design a short benchmark or reasonableness decision for existing fraction operations. |
-| `plan-97` | Strategic Fraction Simplification Design | delivered | Design a learner choice between simplifying a supplied operand and retaining a useful common unit. |
+| `plan-97` | Strategic Fraction Simplification Design | complete | Design a learner choice between simplifying a supplied operand and retaining a useful common unit. |
 | `plan-98` | Fraction Missing Quantities Design | complete | Design missing-part and missing-start problems across additive fraction relationships. |
 | `plan-99` | Introductory Fraction Division Design | complete | Design a first division slice that distinguishes equal sharing from counting how many groups fit. |
 | `plan-100` | Fraction Products and Fractions of Sets | complete | Implement direct fraction-by-whole-number products and fraction-of-a-set tasks as separate episode types with shared exact arithmetic. |
 | `plan-101` | Finite Decimal Conversion | complete | Implement one translation and one Check in both directions between direct tenths or hundredths and finite decimals. |
 | `plan-102` | Construct Improper Fractions | complete | Add a learner-constructed numerator variation to mixed-to-improper practice, including multiple wholes and exact-whole amounts. |
 | `plan-103` | Fraction Benchmark Prediction | complete | Implement a standalone symbolic prediction of whether a fraction sum is less than, equal to, or greater than one, with optional text Help. |
-| `plan-104` | Shared Catalog and Practice Integration | delivered | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
+| `plan-104` | Shared Catalog and Practice Integration | complete | Expand the accepted activities into versioned problem banks and integrate them through the ordinary practice app for local review, with exposure and release gated. |
 | `plan-105` | Construct Fraction Notation from a Number Line | complete | Investigate a task where learners use a marked point above one to construct improper-fraction or mixed-number notation. |
 | `plan-106` | Number-Line-to-Notation Implementation | complete | Let learners construct an improper fraction from a marked point on a partitioned number line. |
-| `plan-107` | Missing-Fraction Implementation | delivered | Let learners enter a missing fraction in an additive equation and check it. |
-| `plan-108` | Introductory Fraction Division Implementation | delivered | Introduce equal sharing and counting groups separately within one family. |
+| `plan-107` | Missing-Fraction Implementation | complete | Let learners enter a missing fraction in an additive equation and check it. |
+| `plan-108` | Introductory Fraction Division Implementation | complete | Introduce equal sharing and counting groups separately within one family. |
 | `plan-109` | Decimal Renaming and Mixed Progression | complete | Extend finite conversion with optional equivalent-fraction support and mix the ordered practice across useful denominator contrasts. |
 | `plan-110` | Numeric Enter to Check | complete | Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions. |
-| `plan-111` | Fraction Entry Separator Prototype | delivered | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
+| `plan-111` | Fraction Entry Separator Prototype | complete | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
 | `plan-112` | Integrate Ready Problem Banks | in-progress | Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit. |
 | `plan-113` | Expand Existing Recipe Banks | in-progress | Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions. |
 | `plan-114` | Expand Fit-Limited Problem Banks | in-progress | Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app. |

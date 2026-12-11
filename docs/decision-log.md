@@ -1446,3 +1446,16 @@ has a clear place in the result.
 **Evidence boundaries:** Specific numeric grid cutoffs (e.g., cell or tick ceilings) are engineering, accessibility, and legibility bounds rather than empirically fixed cognitive cutoffs. Stacking a small-number parallel analogy above a larger target in FractionFlow remains a design hypothesis to validate through rendered review and observation.
 
 **Related:** `DECISION-008`, `DECISION-011`, `DECISION-016`, `DECISION-034`, `DECISION-035`, `DECISION-036`; [three-tier-representation-policy-research.md](../reports/orchestration/three-tier-representation-policy-research.md); [representation-capacity-and-scaffold-fading-research.md](../reports/orchestration/representation-capacity-and-scaffold-fading-research.md); Plans 115–122.
+
+### DECISION-056 - Adopt seeded 6-problem short-visit selection and normalized-value uniqueness
+
+**Date:** 2026-12-08 (recorded 2026-12-11)
+
+**Decision:** From `ORQ-04` (`reports/orchestration/owner-review-sidecar.md`, pin `cd51582`), adopt Option A for ordinary standalone selection across expanded problem banks:
+
+1. **Seeded category-coverage short-visit draw (6-problem maximum):** Select up to **6 distinct problems** per visit (parameterized from the 4-item `drawPracticeItems` prototype cap), using an immutable visit manifest for historical replay, graceful shorter visits when fewer than 6 fitted tasks are available, and no cross-visit memory when optional local history is off.
+2. **At most one per normalized mathematical value per visit:** For paired equivalent-value contrasts (e.g., `2/5` vs `40/100` for `0.4`, `1/20` vs `5/100` for `0.05`, `0.4` vs `0.40`), admit at most one representative per normalized value per visit, preserving both records in the bank and reserving the counterpart for optional future post-success comparison.
+
+Full per-bank fit certification, the general historical visit-replay schema, named ordinary bank admission, and production deployment remain separate gates.
+
+**Related:** `DECISION-040`, `DECISION-041`; [owner-review-sidecar.md](../reports/orchestration/owner-review-sidecar.md); [short-visit-investigation.md](../reports/development/plan-112-integrate-ready-problem-banks/short-visit-investigation.md); [short-visit-prototype.md](../reports/development/plan-112-integrate-ready-problem-banks/short-visit-prototype.md); Plans 112–114, 117, 119, 121–122.
