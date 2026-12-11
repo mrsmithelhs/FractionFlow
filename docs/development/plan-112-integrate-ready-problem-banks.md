@@ -1,7 +1,8 @@
 ---
 id: plan-112
 title: Integrate Ready Problem Banks
-status: in-progress
+status: complete
+resolution: "Admitted all 10 ready Plan 112 banks into production PRACTICE_TYPES (22 chooser entries across 5 groups) under DECISION-056 6-problem seeded short-visit selection (59c4b3c6); owner rendered acceptance and closure authorized in ORQ-08."
 depends_on: [plan-87, plan-89, plan-109]
 gate: "Requirement 0 before source. Pinned rendered review and explicit ordinary admission before enabling defaults. Deployment is separate."
 summary: Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit.

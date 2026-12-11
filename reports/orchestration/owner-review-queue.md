@@ -16,31 +16,7 @@ Updated 2026-12-11. Maintained by the orchestrator. Earlier wave history lives i
 
 ## Active Queue
 
-Checkpoint 1 items from Stage 1 execution are ready for owner review (walk one item at a time into [owner-review-sidecar.md](owner-review-sidecar.md)):
-
-### `ORQ-08` — Plan 112 Ordinary Admission Spot-Check & Packet Closure (Pin: `59c4b3c6`)
-
-- **What changed:** All 10 ready Plan 112 banks (`397` total items across `22` chooser entries) are now admitted into production `PRACTICE_TYPES`, wrapped in `DECISION-056` Option A (6-problem max seeded category-coverage short-visit draw with normalized-value uniqueness for decimals). Historical `v1`/`v2`/`v4` definitions remain intact for Plan 90/92 Start & replay.
-- **How to review:** Build or preview from commit `59c4b3c6` in an ordinary URL (no `?review-*` flags) using a fresh disposable browser profile. Spot-check the 22-item chooser across all 5 groups, open any admitted Plan 112 banks (`unlike-denominator-subtraction`, `mixed-*`, `plan104-product`, `plan104-set`, `plan104-decimal-forward`, `plan104-decimal-reverse`, `plan104-improper`, `plan104-benchmark`), exercise `Help`, `Check`, `Retry`, `Next problem`, and `Back to start` after 6 items, and verify [ordinary-admission-verification.md](../development/plan-112-integrate-ready-problem-banks/ordinary-admission-verification.md).
-- **Decision requested:** Accept the rendered ordinary admission behavior and authorize closing `plan-112-integrate-ready-problem-banks` from `in-progress` to `complete`.
-
-### `ORQ-09` — Plan 114 Curated 20-Cell Measuring Bank (`division-measure-v4`)
-
-- **Artifact:** [measuring-20cell-bank.md](../development/plan-114-expand-fit-limited-problem-banks/measuring-20cell-bank.md) · [measuring-20cell-output.json](../development/plan-114-expand-fit-limited-problem-banks/measuring-20cell-output.json)
-- **Summary:** 31 distinct reduced `(total, divisor)` problems validated across `<= 20` cells (`9` preserved `v34-accepted`, `10` additional `narrow-14` (`<= 12` cells), `12` `wide-20` (`13..20` cells); `18` unit and `13` non-unit divisors; `8` with meter crossings). No `src/` edits yet.
-- **Decision requested:** Approve the 31-item measuring bank for Stage 2 integration, confirm whether Measuring and Equal Sharing share ordinary chooser admission in Stage 2, and choose narrow-viewport `360px / 200%` layout for `13..20`-cell strips (stacked multi-row meter strips vs scrollable single row).
-
-### `ORQ-10` — Plan 114 Equal Sharing 15-Context Starting-Setup Pool
-
-- **Artifact:** [sharing-contexts-proposal.md](../development/plan-114-expand-fit-limited-problem-banks/sharing-contexts-proposal.md) · [sharing-contexts-validate.mjs](../development/plan-114-expand-fit-limited-problem-banks/sharing-contexts-validate.mjs)
-- **Summary:** 15 concrete, non-named, grade-appropriate linear sharing contexts (`wall-space`, `big-poster`, `long-table`, `ribbon`, `chalkboard-tray`, `garden-bed`, `bulletin-board`, `craft-string`, `sidewalk-chalk`, `reading-bench`, `painted-mural`, `paper-banner`, `wood-plank`, `yarn`, `bookshelf-space`) rotating deterministically across all 31 `SHARING_PROTOTYPE` quotients, restricted strictly to the starting prompt setup (`meters`). No `src/` edits yet.
-- **Decision requested:** Approve the 15 contexts, starting-setup-only boundary, and ordinary chooser admission placement alongside `ORQ-09` for Stage 2.
-
-### `ORQ-11` — Plan 114 5 Line/Whole Fit-Probe Bounds & Plan 106 House Shell Scope
-
-- **Artifact:** [line-whole-fit-probes.md](../development/plan-114-expand-fit-limited-problem-banks/line-whole-fit-probes.md)
-- **Summary:** Synthesizes `360px / 200%` measurements and `DECISION-055` Tier 1/Tier 2 bounds for all 5 line/whole families plus the [phase-3-follow-up-obligations.md](../../docs/development/phase-3-follow-up-obligations.md#L190-L222) checklist for Plan 106 ordinary house-shell integration (normal `Check`, feedback, navigation, `Help`, `v28` replay preservation, eighth-scale narrow/200% check).
-- **Decision requested:** Confirm per-family Stage 2 bounds: (1) one-whole placement (`11–13` items on `0–1`), (2) two-whole placement (cap `0–2` at fourths/sixths vs zoom/keep eighths), (3) whole plus remainder (`~9+` amounts in `0–2` halves/thirds/fourths), (4) mixed-to-improper recognition (cap at fourths on `0–2` vs marker refinement for fifths/sixths), and (5) Plan 106 house-shell migration + cap dense eighths/tenths to `0–2` (`13.29px`/`10.63px`) rather than `0–3` (`8.86px`/`7.09px` vs `9.60px` marker).
+*No open review items.* Checkpoint 1 (`ORQ-08` through `ORQ-11`) was processed in [owner-review-sidecar.md](owner-review-sidecar.md) and reconciled on 2026-12-11 (`plan-112` closed as `complete`). Checkpoint 2 items (`ORQ-12`–`ORQ-14`) will follow Stage 2 verification.
 
 ## Reconciled Pass (2026-12-06 to 2026-12-11)
 
@@ -53,3 +29,7 @@ Checkpoint 1 items from Stage 1 execution are ready for owner review (walk one i
 | `ORQ-05` | Plan 114 | Measuring bank bounds: 20-cell curation only (no separate 14-case interim tier) | `3ad13ed` | `decided` | [Integration gates](plans-112-114-integration-gates.md#reconciled-owner-review-decisions-2026-12-06-to-2026-12-11) |
 | `ORQ-06` | Plan 114 | Sharing bounds (31 quotients + rotatable non-named starting-setup contexts) & 5 line/whole fit probes | `3ad13ed` | `decided` | [Integration gates](plans-112-114-integration-gates.md#reconciled-owner-review-decisions-2026-12-06-to-2026-12-11) |
 | `ORQ-07` | Board Hygiene | Closed `plan-97`, `plan-104`, `plan-107`, `plan-108`, and `plan-111` as `complete` | `27893a62` | `decided` | [Packet board](../../docs/development/README.md) |
+| `ORQ-08` | Plan 112 | Ordinary admission spot-check & closure (`plan-112` -> `complete`) | `59c4b3c6` | `accepted` | [Integration gates](plans-112-114-integration-gates.md#reconciled-checkpoint-1-decisions-2026-12-11) · [Packet board](../../docs/development/README.md) |
+| `ORQ-09` | Plan 114 | Curated 31-item 20-cell measuring bank + stacked multi-row strips (`360px / 200%`) | `59c4b3c6` | `decided` | [Integration gates](plans-112-114-integration-gates.md#reconciled-checkpoint-1-decisions-2026-12-11) |
+| `ORQ-10` | Plan 114 | Equal sharing 15-context non-named starting-setup pool | `59c4b3c6` | `accepted` | [Integration gates](plans-112-114-integration-gates.md#reconciled-checkpoint-1-decisions-2026-12-11) |
+| `ORQ-11` | Plan 114 + Plan 106 | Approved bounds for 5 line/whole families + Plan 106 house-shell integration (`0–2` eighths/tenths cap) | `59c4b3c6` | `decided` | [Integration gates](plans-112-114-integration-gates.md#reconciled-checkpoint-1-decisions-2026-12-11) |
