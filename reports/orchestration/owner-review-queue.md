@@ -16,7 +16,26 @@ Updated 2026-12-11. Maintained by the orchestrator. Earlier wave history lives i
 
 ## Active Queue
 
-*No open review items.* Checkpoint 1 (`ORQ-08` through `ORQ-11`) was processed in [owner-review-sidecar.md](owner-review-sidecar.md) and reconciled on 2026-12-11 (`plan-112` closed as `complete`). Checkpoint 2 items (`ORQ-12`–`ORQ-14`) will follow Stage 2 verification.
+Checkpoint 2 items from Stage 2 execution are ready for owner review (walk one item at a time into [owner-review-sidecar.md](owner-review-sidecar.md)):
+
+### `ORQ-12` — Plan 113 Combined Subtraction (`ORQ-02` `"That's right."` Fix) & Combined Addition Ordinary Chooser Placement (Pin: `3f79790d`)
+
+- **What changed:** Admitted both 12-problem combined arithmetic choices (**Add fractions with same and different denominators** and **Subtract fractions with same and different denominators**) into ordinary `'Add and subtract'` chooser entries, with full house-style migration enabled so exact takeaway subtraction leads with `"That's right."` (`ORQ-02` fix) while keeping equivalent subtraction amounts informative.
+- **How to review:** Build or preview from commit `3f79790d` in an ordinary URL (no `?review-*` flags) using a fresh disposable profile. Open **Subtract fractions with same and different denominators**, verify `"Take away"`, `"Need help?"` before `"Check"`, and confirm `5/8 - 2/8 = 3/8` displays `"That's right."`. Spot-check **Add fractions with same and different denominators** chooser placement and progression.
+- **Decision requested:** Accept the `ORQ-02` combined subtraction confirmation fix and ordinary admission of both combined arithmetic choices.
+
+### `ORQ-13` — Complete House-Style Migration (`FF_HOUSE_STYLE_STRICT=1` Green), Plan 111 `1.44×` Separators & Enlarged-Text Equation Wrapping (Pin: `3f79790d`)
+
+- **What changed:** Enabled accepted house-style layout, button hierarchy (`Need help?` / `Close help` before primary `Check` and primary blue `Next problem`), `"That's right."` confirmations, Plan 111's `1.44×` fraction-entry separator widths (`p100-structured`, `p101-fraction-entry`, `p106-fraction`, `p107-answer-stack`, `p108-fraction`), and ordinary `@media (max-width: 480px)` `.symbolic-expression` wrapping across all activities (clearing [phase-3-follow-up-obligations.md](../../docs/development/phase-3-follow-up-obligations.md#L193-L219)). Strict `FF_HOUSE_STYLE_STRICT=1` passes with zero migration debt (`equal-sharing` included via `?review-plan108=1&mode=share` ahead of Stage 3 admission).
+- **How to review:** At desktop and narrow `360px` / `200%` text, verify **Multiply a fraction by a whole number**, **Write a decimal as a fraction**, **Find the missing fraction**, and accepted arithmetic equations wrap cleanly with zero horizontal overflow and consistent `Need help?` -> `Check` -> primary `Next problem` order (and inspect `?review-plan108=1&mode=share` in dev if desired).
+- **Decision requested:** Accept the complete house-style migration and Plan 111 `1.44×` separator rollout across ordinary activities.
+
+### `ORQ-14` — Plan 113 9 Expanded Banks Ordinary Admission & Packet Closure (Pin: `3f79790d`)
+
+- **Artifact:** [stage2-admission-verification.md](../development/plan-113-expand-existing-recipe-banks/stage2-admission-verification.md)
+- **What changed:** Promoted all 9 Plan 113 expanded banks (`like-denominator-addition` v2, `sum-under-one` v8, `like-denominator-subtraction` v2, `symbolic-fraction-comparison` v2, `number-line-collection` v2, `fraction-distance` v2, `directed-number-line-endpoint` v2, `mixed-number-addition-without-regrouping` v2, `plan113-missing-fraction` v1) into `PRACTICE_TYPES` (`23` total types, `623` items; `25` chooser buttons across `5` groups + magnitude session), extended [short-visit.js](../../src/app/short-visit.js) (`DECISION-056`) to all `19` expanded banks while keeping pre-Plan-113 historical revisions intact via `HISTORICAL_PRACTICE_TYPES`.
+- **How to review:** Spot-check **Find the missing fraction** and representative expanded Plan 113 activities (6-item `DECISION-056` draws, Help/Check/Next/Back to start) in the ordinary chooser at `3f79790d`.
+- **Decision requested:** Accept ordinary admission for all 9 Plan 113 expanded banks and authorize closing `plan-113-expand-existing-recipe-banks` from `in-progress` to `complete` before starting Stage 3 (`plan-114` division + Plan 106 house shell + fit-limited line/whole banks).
 
 ## Reconciled Pass (2026-12-06 to 2026-12-11)
 
