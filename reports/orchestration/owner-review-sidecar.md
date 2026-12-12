@@ -167,3 +167,36 @@ Initialized 2026-12-06. **Owned by the Owner Review thread.**
 - **Owner decision (exact wording):** "Accept"
 - **Scope, constraints & follow-ups:** Accepted ordinary admission for all 9 Plan 113 expanded banks (`like-denominator-addition` v2, `sum-under-one` v8, `like-denominator-subtraction` v2, `symbolic-fraction-comparison` v2, `number-line-collection` v2, `fraction-distance` v2, `directed-number-line-endpoint` v2, `mixed-number-addition-without-regrouping` v2, `plan113-missing-fraction` v1; `23` total types, `623` items, `25` chooser buttons across `5` groups + magnitude session, `DECISION-056` 6-item draws across `19` expanded banks while preserving `HISTORICAL_PRACTICE_TYPES`) and authorized closing `plan-113-expand-existing-recipe-banks` from `in-progress` to `complete` before starting Stage 3 (`plan-114` division + Plan 106 house shell + fit-limited line/whole banks). Separate gates remain open: Stage 3 implementation/admission, production deployment, physical touch, and real assistive-technology speech.
 - **Preview method & observations:** Same verified Vite dev server on `http://127.0.0.1:5271/FractionFlow/` serving `3f79790d65f852f194616caef587a6d2ad4134c9` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-15` — Plan 114 Division Ordinary Admission: Curated 31-Item 20-Cell Measuring (`division-measure`) & 31-Quotient Equal Sharing (`division-share`)
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `f9000e388e2a28cb59d725983988e5efe5ac4325` (`f9000e38`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "By the way I accept the ORQ-15 items.  Though, one more thing with \"Share equally\": I think some harder problems should be mixed into that set that ask for sharing a mixed number equally, or an improper fraction equally."
+- **Scope, constraints & follow-ups:** Accepted ordinary admission and rendered narrow/desktop behavior for both **Count equal lengths** (`division-measure`, `31` curated items up to `20` cells, stacked per-meter strips at `<= 480px` / `360px / 200%`) and **Share equally** (`division-share`, `31` quotients rotating `15` non-named starting-setup contexts) at `f9000e38`. **Follow-up request for orchestration:** consider mixing harder problems into "Share equally" that ask for sharing a **mixed number** or **improper fraction** equally (e.g., as a Release 2 / follow-on enhancement). Separate gates remain open: production deployment, physical touch, and real assistive-technology speech.
+- **Preview method & observations:** Recreated pinned preview from `git archive f9000e388e2a28cb59d725983988e5efe5ac4325` in `node_modules/.cache/ff-pin-f9000e38` and served via Vite on `http://127.0.0.1:5272/FractionFlow/` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-16` — Plan 106 House App Shell (`plan106-line-notation`) & 4 Expanded Line/Whole Fitted Banks
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `f9000e388e2a28cb59d725983988e5efe5ac4325` (`f9000e38`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Accept."
+- **Scope, constraints & follow-ups:** Accepted Plan 106 house-shell integration (`plan106-line-notation`, `16` items, dense eighths/tenths capped to `0–2`, `0–3` restricted to halves/thirds/fourths/fifths, preserving `v28` replay) and ordinary admission of all 4 remaining expanded line/whole `v2` banks (`bar-to-line-same-amount`: `12` items / `11` distinct; `two-whole-location`: `14` items capped at fourths/sixths; `whole-plus-fraction-construction`: `12` items with thirds; `mixed-to-improper-bridge`: `6` items capped at halves/thirds/fourths) under `DECISION-056` (`PRACTICE_TYPES`: `26` types, `719` items; historical `v1` sets & Plan 90/92 managed Start preserved). Separate gates remain open: `ORQ-17` packet closure, production deployment, physical touch, and real assistive-technology speech.
+- **Preview method & observations:** Same verified Vite dev server on `http://127.0.0.1:5272/FractionFlow/` serving `f9000e388e2a28cb59d725983988e5efe5ac4325` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-17` — Authorize Closing `plan-114-expand-fit-limited-problem-banks` & Proceeding to Stage 4 Clean-Board Audit
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `f9000e388e2a28cb59d725983988e5efe5ac4325` (`f9000e38`)
+- **Status:** `decided`
+- **Owner decision (exact wording):** "Authorize."
+- **Scope, constraints & follow-ups:** Authorized flipping `plan-114-expand-fit-limited-problem-banks` from `in-progress` to `complete` (leaving `plan-115`–`plan-122` in `draft` for Release 2) so orchestration can reconcile Checkpoint 3 and run Stage 4 final clean-board audit before owner push to GitHub Pages. Production push/deployment remains a separate owner action.
+- **Preview method & observations:** Closure and Stage 4 audit authorization reviewed against `stage3-admission-verification.md` (`f9000e388e2a28cb59d725983988e5efe5ac4325`).
