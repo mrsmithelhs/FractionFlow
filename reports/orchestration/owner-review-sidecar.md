@@ -134,3 +134,36 @@ Initialized 2026-12-06. **Owned by the Owner Review thread.**
 - **Owner decision (exact wording):** "I accept all your recommendations."
 - **Scope, constraints & follow-ups:** Confirmed Stage 2 per-family bounds: (1) One-whole placement (`0–1`): expand to **11–13 distinct items**; (2) Two-whole placement (`0–2`): **Option A — cap at fourths/sixths on `0–2`** (Tier 1, avoids `7.4375px` steps; eighths deferred); (3) Whole plus remainder (`0–2`): expand to **~9+ distinct amounts** using halves/thirds/fourths; (4) Mixed-to-improper recognition (`0–2`): **cap at halves/thirds/fourths on `0–2`** (avoids `10.4375px` marker occlusion); (5) Plan 106 line-to-notation: **approve house-shell integration** (normal `Check`, `Help`, feedback, navigation, `v28` replay) **+ cap dense eighths/tenths to `0–2`** (`13.29px`/`10.63px`), restricting `0–3` to halves/thirds/fourths/fifths. Separate gates remain open: Stage 2 implementation, rendered acceptance, named ordinary admission, and production deployment.
 - **Preview method & observations:** Scope/bounds decision reviewed against `line-whole-fit-probes.md` and `phase-3-follow-up-obligations.md`; no `src/` edits or live preview required.
+
+---
+
+### `ORQ-12` — Plan 113: Combined Subtraction (`ORQ-02` `"That's right."` Fix) & Combined Addition Ordinary Chooser Placement
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `3f79790d65f852f194616caef587a6d2ad4134c9` (`3f79790d`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Accept."
+- **Scope, constraints & follow-ups:** Accepted the `ORQ-02` combined subtraction confirmation fix (`"That's right."` on exact takeaway subtraction) and ordinary admission of both 12-problem combined arithmetic choices (**Add fractions with same and different denominators** and **Subtract fractions with same and different denominators**) into `'Add and subtract'`. Separate gates remain open: production deployment, physical touch, and real assistive-technology speech.
+- **Preview method & observations:** Recreated pinned preview from `git archive 3f79790d65f852f194616caef587a6d2ad4134c9` in `node_modules/.cache/ff-pin-3f79790d` and served via Vite on `http://127.0.0.1:5271/FractionFlow/` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-13` — Complete House-Style Migration (`FF_HOUSE_STYLE_STRICT=1` Green), Plan 111 `1.44×` Separators & Enlarged-Text Equation Wrapping
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `3f79790d65f852f194616caef587a6d2ad4134c9` (`3f79790d`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Accept"
+- **Scope, constraints & follow-ups:** Accepted complete house-style migration (`Need help?` / `Close help` before primary `Check` and primary blue `Next problem`, `"That's right."` confirmations), Plan 111 `1.44×` fraction-entry separator widths, and ordinary `@media (max-width: 480px)` `.symbolic-expression` wrapping across ordinary activities (including `equal-sharing` via `?review-plan108=1&mode=share` ahead of Stage 3 admission). Separate gates remain open: Stage 3 ordinary admission of `equal-sharing`, production deployment, physical touch, and real assistive-technology speech.
+- **Preview method & observations:** Same verified Vite dev server on `http://127.0.0.1:5271/FractionFlow/` serving `3f79790d65f852f194616caef587a6d2ad4134c9` (HTTP 200); owner inspected the live preview.
+
+---
+
+### `ORQ-14` — Plan 113: 9 Expanded Banks Ordinary Admission & Packet Closure
+
+- **Date:** 2026-12-11
+- **Reviewed pin:** `3f79790d65f852f194616caef587a6d2ad4134c9` (`3f79790d`)
+- **Status:** `accepted`
+- **Owner decision (exact wording):** "Accept"
+- **Scope, constraints & follow-ups:** Accepted ordinary admission for all 9 Plan 113 expanded banks (`like-denominator-addition` v2, `sum-under-one` v8, `like-denominator-subtraction` v2, `symbolic-fraction-comparison` v2, `number-line-collection` v2, `fraction-distance` v2, `directed-number-line-endpoint` v2, `mixed-number-addition-without-regrouping` v2, `plan113-missing-fraction` v1; `23` total types, `623` items, `25` chooser buttons across `5` groups + magnitude session, `DECISION-056` 6-item draws across `19` expanded banks while preserving `HISTORICAL_PRACTICE_TYPES`) and authorized closing `plan-113-expand-existing-recipe-banks` from `in-progress` to `complete` before starting Stage 3 (`plan-114` division + Plan 106 house shell + fit-limited line/whole banks). Separate gates remain open: Stage 3 implementation/admission, production deployment, physical touch, and real assistive-technology speech.
+- **Preview method & observations:** Same verified Vite dev server on `http://127.0.0.1:5271/FractionFlow/` serving `3f79790d65f852f194616caef587a6d2ad4134c9` (HTTP 200); owner inspected the live preview.
