@@ -2,8 +2,8 @@ import { deepFreeze } from '../content/schema.js';
 import { resolvePlan106,identityPlan106 } from '../content/plan106-line-notation-task.js';
 import { gradePlan106,describePlan106 } from '../math/plan106-line-notation.js';
 
-const units={2:'halves',4:'fourths',8:'eighths'};
-const ordinals=['','first','second','third','fourth','fifth','sixth','seventh'];
+const units={2:'halves',3:'thirds',4:'fourths',5:'fifths',8:'eighths',10:'tenths'};
+const ordinals=['','first','second','third','fourth','fifth','sixth','seventh','eighth','ninth'];
 const keys=value=>value && typeof value==='object' && !Array.isArray(value) ? Object.keys(value).sort().join(',') : '';
 export function createPlan106(identity) {
   const task=resolvePlan106(identity);

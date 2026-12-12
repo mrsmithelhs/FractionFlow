@@ -1,0 +1,229 @@
+{
+  "baseUrl": "http://127.0.0.1:49956/FractionFlow/",
+  "viewports": [
+    {
+      "name": "1280x800",
+      "entry": {
+        "clientWidth": 1280,
+        "scrollWidth": 1265
+      }
+    },
+    {
+      "name": "1093x614",
+      "entry": {
+        "clientWidth": 1093,
+        "scrollWidth": 1078
+      }
+    },
+    {
+      "name": "360x740",
+      "entry": {
+        "clientWidth": 360,
+        "scrollWidth": 345
+      }
+    },
+    {
+      "name": "360x740-200pct",
+      "entry": {
+        "clientWidth": 360,
+        "scrollWidth": 345
+      }
+    }
+  ],
+  "chooserCounts": {
+    "practiceButtons": 26,
+    "longArithmeticButtons": 2,
+    "sessionButtons": 1,
+    "groupCount": 5,
+    "numberLinesCount": 5,
+    "morePracticeCount": 9,
+    "localStorageKeys": 0
+  },
+  "measuringChecks": [
+    {
+      "viewport": "1280x800",
+      "itemId": "division-measure-v4-24",
+      "cells": 16,
+      "contDisplay": "flex",
+      "stackedDisplay": "none",
+      "rowCount": 4,
+      "altCells": 16,
+      "groupEnds": 14
+    },
+    {
+      "viewport": "1093x614",
+      "itemId": "division-measure-v4-28",
+      "cells": 20,
+      "contDisplay": "flex",
+      "stackedDisplay": "none",
+      "rowCount": 4,
+      "altCells": 16,
+      "groupEnds": 8
+    },
+    {
+      "viewport": "360x740",
+      "itemId": "division-measure-v4-24",
+      "cells": 16,
+      "contDisplay": "none",
+      "stackedDisplay": "block",
+      "rowCount": 4,
+      "altCells": 16,
+      "groupEnds": 14
+    },
+    {
+      "viewport": "360x740-200pct",
+      "itemId": "division-measure-v4-28",
+      "cells": 20,
+      "contDisplay": "none",
+      "stackedDisplay": "block",
+      "rowCount": 4,
+      "altCells": 16,
+      "groupEnds": 8
+    }
+  ],
+  "sharingChecks": [
+    {
+      "viewport": "1280x800",
+      "itemId": "division-share-probe-3-20",
+      "contextId": "chalkboard-tray"
+    },
+    {
+      "viewport": "1093x614",
+      "itemId": "division-share-probe-3-28",
+      "contextId": "wood-plank"
+    },
+    {
+      "viewport": "360x740",
+      "itemId": "division-share-probe-3-10",
+      "contextId": "reading-bench"
+    },
+    {
+      "viewport": "360x740-200pct",
+      "itemId": "division-share-probe-3-09",
+      "contextId": "sidewalk-chalk"
+    }
+  ],
+  "plan106Checks": [
+    {
+      "viewport": "1280x800",
+      "itemId": "line-v2-09",
+      "endpoint": 2,
+      "denominator": 8,
+      "svgWidth": 512
+    },
+    {
+      "viewport": "1093x614",
+      "itemId": "line-v2-10",
+      "endpoint": 2,
+      "denominator": 8,
+      "svgWidth": 512
+    },
+    {
+      "viewport": "360x740",
+      "itemId": "line-v2-09",
+      "endpoint": 2,
+      "denominator": 8,
+      "svgWidth": 303
+    },
+    {
+      "viewport": "360x740-200pct",
+      "itemId": "line-v2-11",
+      "endpoint": 2,
+      "denominator": 10,
+      "svgWidth": 279
+    }
+  ],
+  "lineWholeChecks": [
+    {
+      "viewport": "1280x800",
+      "bank": "bar-to-line-same-amount",
+      "itemId": "bridge-04-two-thirds-3",
+      "targetPartId": "partition-2-of-3",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "1280x800",
+      "bank": "two-whole-location",
+      "itemId": "four-fourths",
+      "denominator": "4",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "1280x800",
+      "bank": "whole-plus-fraction-construction",
+      "itemId": "five-fourths",
+      "denominator": "4",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "1280x800",
+      "bank": "mixed-to-improper-bridge",
+      "itemId": "plan84-01",
+      "denominator": "2",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "360x740-200pct",
+      "bank": "bar-to-line-same-amount",
+      "itemId": "bridge-02-fourth-4",
+      "targetPartId": "partition-1-of-4",
+      "clientWidth": 360,
+      "scrollWidth": 345
+    },
+    {
+      "viewport": "360x740-200pct",
+      "bank": "two-whole-location",
+      "itemId": "eleven-sixths",
+      "denominator": "6",
+      "clientWidth": 360,
+      "scrollWidth": 345
+    },
+    {
+      "viewport": "360x740-200pct",
+      "bank": "whole-plus-fraction-construction",
+      "itemId": "five-thirds",
+      "denominator": "3",
+      "clientWidth": 360,
+      "scrollWidth": 345
+    },
+    {
+      "viewport": "360x740-200pct",
+      "bank": "mixed-to-improper-bridge",
+      "itemId": "plan84-01",
+      "denominator": "2",
+      "clientWidth": 360,
+      "scrollWidth": 345
+    }
+  ],
+  "sessionsChecked": [
+    {
+      "viewport": "1280x800",
+      "session": "comparison-managed",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "1280x800",
+      "session": "magnitude",
+      "clientWidth": 1280,
+      "scrollWidth": 1265
+    },
+    {
+      "viewport": "1093x614",
+      "session": "comparison-managed",
+      "clientWidth": 1093,
+      "scrollWidth": 1078
+    },
+    {
+      "viewport": "1093x614",
+      "session": "magnitude",
+      "clientWidth": 1093,
+      "scrollWidth": 1078
+    }
+  ],
+  "errors": []
+}

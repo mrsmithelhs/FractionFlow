@@ -1,5 +1,7 @@
 import { PLAN82_RECORDS, PLAN82_RECORDS_V2 } from '../content/plan82-mixed-subtraction-task.js';
-import { PLAN84_RECORDS, PLAN84_IDENTITY } from '../content/plan84-mixed-improper-task.js';
+import { PLAN84_RECORDS, PLAN84_RECORDS_V2, PLAN84_IDENTITY } from '../content/plan84-mixed-improper-task.js';
+import { PLAN106_PRACTICE_TYPE } from '../content/plan106-line-notation-task.js';
+import { PLAN114_MEASURE_TYPE, PLAN114_SHARING_TYPE } from '../content/plan108-measure-prototype.js';
 import { PLAN84_BRIDGE_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN82_SUBTRACTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN78_RECORDS, PLAN78_RECORDS_V2 } from '../content/plan78-mixed-subtraction-task.js';
@@ -8,9 +10,9 @@ import { PLAN74_RECORDS, PLAN74_RECORDS_V2 } from '../content/plan74-mixed-addit
 import { PLAN74_ADDITION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN59_RECORDS, PLAN59_REVISION_2_RECORDS } from '../content/data/plan59-directed-endpoint-records.js';
 import { PLAN59_ENDPOINT_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN58_RECORDS } from '../content/data/plan58-whole-plus-fraction-records.js';
+import { PLAN58_RECORDS, PLAN58_RECORDS_V2 } from '../content/data/plan58-whole-plus-fraction-records.js';
 import { PLAN58_CONSTRUCTION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
-import { PLAN53_RECORDS } from '../content/data/plan53-two-whole-location-records.js';
+import { PLAN53_RECORDS, PLAN53_RECORDS_V2 } from '../content/data/plan53-two-whole-location-records.js';
 import { PLAN53_LOCATION_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN51_DISTANCE_RECORDS, PLAN51_REVISION_2_RECORDS } from '../content/data/plan51-distance-records.js';
 import { PLAN51_DISTANCE_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
@@ -45,7 +47,12 @@ import {
   PLAN40_SUBTRACTION_RECIPE_RECORDS,
 } from '../content/data/plan40-reusable-subtraction-recipes-records.js';
 import { deepFreeze } from '../content/schema.js';
-import { PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET, PLAN37_BAR_TO_LINE_BRIDGE_RECORDS } from '../content/data/plan37-bar-to-line-bridge-records.js';
+import {
+  PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET,
+  PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_V2,
+  PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
+  PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2,
+} from '../content/data/plan37-bar-to-line-bridge-records.js';
 import { PLAN45_COMPARISON_PRACTICE_SET, PLAN45_COMPARISON_PRACTICE_SET_V2 } from '../content/data/plan45-symbolic-fraction-comparison-records.js';
 import { PLAN49_COMPARISON_EPISODE_DEFINITION as PLAN45_SYMBOLIC_FRACTION_COMPARISON_EPISODE_DEFINITION } from '../interaction/episode-definition.js';
 import { PLAN104_TYPES } from '../interaction/plan104-registry.js';
@@ -339,13 +346,13 @@ export const PLAN40_PRACTICE_TYPES_V9 = deepFreeze([
   PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE,
 ]);
 
-function plan39PracticeType(episodeDefinition) {
+function plan39PracticeType(episodeDefinition, records = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS, practiceSet = PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET) {
   return deepFreeze({
     id: 'bar-to-line-same-amount',
     label: 'Place fractions on a number line',
-    setId: PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET.id,
-    setRevision: PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET.revision,
-    items: PLAN37_BAR_TO_LINE_BRIDGE_RECORDS.map((record) => ({
+    setId: practiceSet.id,
+    setRevision: practiceSet.revision,
+    items: records.map((record) => ({
       id: record.itemId,
       fixtureId: record.fixtureId,
       authoringRevision: record.authoringRevision,
@@ -358,6 +365,11 @@ function plan39PracticeType(episodeDefinition) {
 
 export const PLAN39_BAR_TO_LINE_V1_HISTORICAL_PRACTICE_TYPE = plan39PracticeType(PLAN37_BAR_TO_LINE_BRIDGE_EPISODE_DEFINITION);
 export const PLAN39_BAR_TO_LINE_PRACTICE_TYPE = plan39PracticeType(PLAN37_BAR_TO_LINE_BRIDGE_REPAIR_EPISODE_DEFINITION);
+export const PLAN39_BAR_TO_LINE_PRACTICE_TYPE_V2 = plan39PracticeType(
+  PLAN37_BAR_TO_LINE_BRIDGE_REPAIR_EPISODE_DEFINITION,
+  PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2,
+  PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_V2,
+);
 
 export const PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE = deepFreeze({
   id: 'symbolic-fraction-comparison',
@@ -387,10 +399,24 @@ export const PLAN53_LOCATION_PRACTICE_TYPE = deepFreeze({
   episodeDefinition: PLAN53_LOCATION_EPISODE_DEFINITION,
 });
 
+export const PLAN53_LOCATION_PRACTICE_TYPE_V2 = deepFreeze({
+  id: 'two-whole-location', label: 'Place fractions on a two-whole number line',
+  setId: 'two-whole-location', setRevision: '2',
+  items: PLAN53_RECORDS_V2.map(record => ({ id: record.itemId, episodeDefinitionId: PLAN53_LOCATION_EPISODE_DEFINITION.id, episodeDefinitionRevision: '1' })),
+  episodeDefinition: PLAN53_LOCATION_EPISODE_DEFINITION,
+});
+
 export const PLAN58_CONSTRUCTION_PRACTICE_TYPE = deepFreeze({
   id: 'whole-plus-fraction-construction', label: 'Make wholes and remaining pieces',
   setId: 'whole-plus-fraction-construction', setRevision: '1',
   items: PLAN58_RECORDS.map(record => ({ id: record.itemId, episodeDefinitionId: PLAN58_CONSTRUCTION_EPISODE_DEFINITION.id, episodeDefinitionRevision: '1' })),
+  episodeDefinition: PLAN58_CONSTRUCTION_EPISODE_DEFINITION,
+});
+
+export const PLAN58_CONSTRUCTION_PRACTICE_TYPE_V2 = deepFreeze({
+  id: 'whole-plus-fraction-construction', label: 'Make wholes and remaining pieces',
+  setId: 'whole-plus-fraction-construction', setRevision: '2',
+  items: PLAN58_RECORDS_V2.map(record => ({ id: record.itemId, episodeDefinitionId: PLAN58_CONSTRUCTION_EPISODE_DEFINITION.id, episodeDefinitionRevision: '1' })),
   episodeDefinition: PLAN58_CONSTRUCTION_EPISODE_DEFINITION,
 });
 
@@ -409,6 +435,7 @@ export const PLAN78_SUBTRACTION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number
 export const PLAN82_SUBTRACTION_PRACTICE_TYPE = deepFreeze({ id:'mixed-number-subtraction-with-decomposition', label:'Subtract mixed numbers: rename a whole', setId:'mixed-number-subtraction-with-decomposition', setRevision:'1', items:PLAN82_RECORDS.map(record => ({id:record.itemId, episodeDefinitionId:PLAN82_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN82_SUBTRACTION_EPISODE_DEFINITION });
 export const PLAN82_SUBTRACTION_PRACTICE_TYPE_V2 = deepFreeze({ id:'mixed-number-subtraction-with-decomposition', label:'Subtract mixed numbers: rename a whole', setId:'mixed-number-subtraction-with-decomposition', setRevision:'2', items:PLAN82_RECORDS_V2.map(record => ({id:record.itemId, episodeDefinitionId:PLAN82_SUBTRACTION_EPISODE_DEFINITION.id, episodeDefinitionRevision:'1'})), episodeDefinition:PLAN82_SUBTRACTION_EPISODE_DEFINITION });
 export const PLAN84_BRIDGE_PRACTICE_TYPE = deepFreeze({id:'mixed-to-improper-bridge',label:'Name mixed numbers as fractions',setId:PLAN84_IDENTITY.setId,setRevision:PLAN84_IDENTITY.setRevision,items:PLAN84_RECORDS.map(record=>({id:record.itemId,episodeDefinitionId:PLAN84_BRIDGE_EPISODE_DEFINITION.id,episodeDefinitionRevision:'1'})),episodeDefinition:PLAN84_BRIDGE_EPISODE_DEFINITION});
+export const PLAN84_BRIDGE_PRACTICE_TYPE_V2 = deepFreeze({id:'mixed-to-improper-bridge',label:'Name mixed numbers as fractions',setId:PLAN84_IDENTITY.setId,setRevision:'2',items:PLAN84_RECORDS_V2.map(record=>({id:record.itemId,episodeDefinitionId:PLAN84_BRIDGE_EPISODE_DEFINITION.id,episodeDefinitionRevision:'1'})),episodeDefinition:PLAN84_BRIDGE_EPISODE_DEFINITION});
 
 const plan113BaseLikeAddition = PLAN38_PRACTICE_TYPES_V8.find((t) => t.id === 'like-denominator-addition');
 export const PLAN113_LIKE_ADDITION_PRACTICE_TYPE = deepFreeze({
@@ -537,34 +564,41 @@ export const PRACTICE_TYPES = deepFreeze([
   PLAN113_LIKE_ADDITION_PRACTICE_TYPE,
   PLAN36_PLAN113_PRACTICE_TYPE,
   PLAN40_UNLIKE_SUBTRACTION_PRACTICE_TYPE_V3,
-  PLAN39_BAR_TO_LINE_PRACTICE_TYPE,
+  PLAN39_BAR_TO_LINE_PRACTICE_TYPE_V2,
   PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE_V2,
   PLAN50_COLLECTION_PRACTICE_TYPE_V2,
   PLAN51_DISTANCE_PRACTICE_TYPE_V2,
-  PLAN53_LOCATION_PRACTICE_TYPE,
-  PLAN58_CONSTRUCTION_PRACTICE_TYPE,
+  PLAN53_LOCATION_PRACTICE_TYPE_V2,
+  PLAN58_CONSTRUCTION_PRACTICE_TYPE_V2,
   PLAN59_ENDPOINT_PRACTICE_TYPE_V2,
   PLAN72_ADDITION_PRACTICE_TYPE_V2,
   PLAN74_ADDITION_PRACTICE_TYPE_V2,
   PLAN78_SUBTRACTION_PRACTICE_TYPE_V2,
   PLAN82_SUBTRACTION_PRACTICE_TYPE_V2,
-  PLAN84_BRIDGE_PRACTICE_TYPE,
+  PLAN84_BRIDGE_PRACTICE_TYPE_V2,
+  PLAN106_PRACTICE_TYPE,
   ...PLAN104_TYPES.filter((type) => !type.family.startsWith('decimal-')),
   ...PLAN112_STAGED_TYPES,
   PLAN113_MISSING_PRACTICE_TYPE,
+  PLAN114_SHARING_TYPE,
+  PLAN114_MEASURE_TYPE,
 ]);
 
 const HISTORICAL_PRACTICE_TYPES = [
   ...PLAN40_PRACTICE_TYPES_V9,
+  PLAN39_BAR_TO_LINE_PRACTICE_TYPE,
   PLAN39_BAR_TO_LINE_V1_HISTORICAL_PRACTICE_TYPE,
   PLAN45_SYMBOLIC_COMPARISON_PRACTICE_TYPE,
   PLAN50_COLLECTION_PRACTICE_TYPE,
   PLAN51_DISTANCE_PRACTICE_TYPE,
+  PLAN53_LOCATION_PRACTICE_TYPE,
+  PLAN58_CONSTRUCTION_PRACTICE_TYPE,
   PLAN59_ENDPOINT_PRACTICE_TYPE,
   PLAN72_ADDITION_PRACTICE_TYPE,
   PLAN74_ADDITION_PRACTICE_TYPE,
   PLAN78_SUBTRACTION_PRACTICE_TYPE,
   PLAN82_SUBTRACTION_PRACTICE_TYPE,
+  PLAN84_BRIDGE_PRACTICE_TYPE,
 ];
 
 export function getPracticeType(id, setRevision = null) {

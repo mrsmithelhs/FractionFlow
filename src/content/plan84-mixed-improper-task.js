@@ -1,6 +1,6 @@
 import { createFraction, createMixedNumber, mixedToImproper, equalFractions } from '../math/index.js';
 import { deepFreeze } from './schema.js';
-import { PLAN84_DATA, PLAN84_SET_V1, PLAN84_SETS, PLAN84_ACTIVE_SET } from './data/plan84-mixed-improper-records.js';
+import { PLAN84_ALL_DATA, PLAN84_SET_V1, PLAN84_SET_V2, PLAN84_SETS, PLAN84_ACTIVE_SET } from './data/plan84-mixed-improper-records.js';
 
 export const PLAN84_IDENTITY = deepFreeze({ setId:PLAN84_ACTIVE_SET.setId, setRevision:PLAN84_ACTIVE_SET.setRevision, definitionId:'phase-5-mixed-to-improper-bridge', definitionRevision:'1' });
 const keys = (o,k) => o && typeof o === 'object' && !Array.isArray(o) && JSON.stringify(Object.keys(o).sort()) === JSON.stringify([...k].sort());
@@ -16,7 +16,7 @@ export function validatePlan84Record(record) {
     || !Array.isArray(record.mixed) || record.mixed.length !== 3 || !record.mixed.every(number)
     || !Array.isArray(record.options) || record.options.length !== 4) fail();
   const [w,n,d] = record.mixed.map(BigInt);
-  if (w !== 1n || ![2n,4n,8n].includes(d) || n <= 0n || n >= d) fail();
+  if (w !== 1n || ![2n,3n,4n,8n].includes(d) || n <= 0n || n >= d) fail();
   const target = mixedToImproper(createMixedNumber(w, createFraction(n,d)));
   const values = record.options.map(o => {
     if (!Array.isArray(o) || o.length !== 2 || !o.every(number)) fail();
@@ -42,15 +42,16 @@ export function validatePlan84Membership(records, membership) {
 export function validatePlan84InitialCoverage(records) {
   if (!Array.isArray(records) || records.length !== 4 || new Set(records.map(r => validatePlan84Record(r).correctIndex)).size !== 4) fail();
 }
-for (const set of PLAN84_SETS) validatePlan84Membership(PLAN84_DATA, set);
+for (const set of PLAN84_SETS) validatePlan84Membership(PLAN84_ALL_DATA, set);
 if (!PLAN84_SETS.includes(PLAN84_ACTIVE_SET) || new Set(PLAN84_SETS.map(s => `${s.setId}/${s.setRevision}`)).size !== PLAN84_SETS.length || PLAN84_SETS.some(s => s.setId !== PLAN84_ACTIVE_SET.setId)) fail();
-validatePlan84InitialCoverage(PLAN84_SET_V1.items.map(item => PLAN84_DATA.find(r => r.itemId === item.itemId && r.itemRevision === item.itemRevision)));
-export const PLAN84_RECORDS = deepFreeze(PLAN84_ACTIVE_SET.items.map(item => structuredClone(PLAN84_DATA.find(r => r.itemId === item.itemId && r.itemRevision === item.itemRevision))));
-export function admitPlan84Record(record) { if (!PLAN84_DATA.some(r => same(r,record)) || !PLAN84_SETS.some(set => set.items.some(item => item.itemId===record.itemId && item.itemRevision===record.itemRevision))) fail(); return validatePlan84Record(record); }
+validatePlan84InitialCoverage(PLAN84_SET_V1.items.map(item => PLAN84_ALL_DATA.find(r => r.itemId === item.itemId && r.itemRevision === item.itemRevision)));
+export const PLAN84_RECORDS = deepFreeze(PLAN84_ACTIVE_SET.items.map(item => structuredClone(PLAN84_ALL_DATA.find(r => r.itemId === item.itemId && r.itemRevision === item.itemRevision))));
+export const PLAN84_RECORDS_V2 = deepFreeze(PLAN84_SET_V2.items.map(item => structuredClone(PLAN84_ALL_DATA.find(r => r.itemId === item.itemId && r.itemRevision === item.itemRevision))));
+export function admitPlan84Record(record) { if (!PLAN84_ALL_DATA.some(r => same(r,record)) || !PLAN84_SETS.some(set => set.items.some(item => item.itemId===record.itemId && item.itemRevision===record.itemRevision))) fail(); return validatePlan84Record(record); }
 export function resolvePlan84Context(itemId, setRevision=PLAN84_ACTIVE_SET.setRevision) {
   const set=PLAN84_SETS.find(s => s.setId===PLAN84_ACTIVE_SET.setId && s.setRevision===setRevision);
   const member=set?.items.find(item => item.itemId===itemId);
-  const record=member && PLAN84_DATA.find(r => r.itemId===member.itemId && r.itemRevision===member.itemRevision); if (!record) fail();
+  const record=member && PLAN84_ALL_DATA.find(r => r.itemId===member.itemId && r.itemRevision===member.itemRevision); if (!record) fail();
   return deepFreeze({...PLAN84_IDENTITY,setId:set.setId,setRevision:set.setRevision,...structuredClone(record)});
 }
 export function validatePlan84Context(context) {

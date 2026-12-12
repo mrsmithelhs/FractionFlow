@@ -13,7 +13,7 @@ export function projectPlan53Location(state) {
   const admitted = admitPlan53Record({
     itemId: context.itemId, itemRevision: context.itemRevision,
     purpose: context.purpose, form: context.form,
-  });
+  }, { setRevision: context.setRevision });
   return deepFreeze({
     context: {
       setId: context.setId, setRevision: context.setRevision, itemId: context.itemId,

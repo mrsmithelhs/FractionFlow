@@ -40,7 +40,7 @@ export function applyPlan53Intent(state, intent) {
     || state.episodeDefinition.revision !== '1' || state.status !== 'active' || state.beat !== 'locate') fail('state');
   const context = validatePlan53Context(state.taskContext);
   const expectedContext = identity(context);
-  const admitted = admitPlan53Record(record(context));
+  const admitted = admitPlan53Record(record(context), { setRevision: context.setRevision });
   if (!intent || !keys(intent.context, Object.keys(expectedContext))
     || !Object.keys(expectedContext).every(key => intent.context[key] === expectedContext[key])) fail('context');
   let next = state;

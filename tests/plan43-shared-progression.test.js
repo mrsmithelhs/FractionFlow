@@ -32,13 +32,14 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       const unlikeSubtraction = PRACTICE_TYPES.find((pt) => pt.id === 'unlike-denominator-subtraction');
       expect(unlikeSubtraction.items).toHaveLength(30);
 
-      // 5. bar-to-line-same-amount: 8 items (Plan 37/39)
+      // 5. bar-to-line-same-amount: 12 items (Plan 114 v2 expansion of Plan 37/39)
       const barToLine = PRACTICE_TYPES.find((pt) => pt.id === 'bar-to-line-same-amount');
-      expect(barToLine.items).toHaveLength(8);
+      expect(barToLine.items).toHaveLength(12);
 
-      // Plan 53 adds its eight-item location set to the live bank.
+      // Plan 53 two-whole-location v2 expansion (fourths/sixths only, 14 items)
       const twoWhole = PRACTICE_TYPES.find((pt) => pt.id === 'two-whole-location');
-      expect(twoWhole.items).toHaveLength(8);
+      expect(twoWhole.items).toHaveLength(14);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'whole-plus-fraction-construction').items).toHaveLength(12);
       const totalItems = PRACTICE_TYPES.reduce((acc, pt) => acc + pt.items.length, 0);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'symbolic-fraction-comparison').items).toHaveLength(34);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'number-line-collection').items).toHaveLength(30);
@@ -48,7 +49,8 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-addition-with-regrouping').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-without-decomposition').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-number-subtraction-with-decomposition').items).toHaveLength(30);
-      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-to-improper-bridge').items).toHaveLength(4);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'mixed-to-improper-bridge').items).toHaveLength(6);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'plan106-line-notation').items).toHaveLength(16);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-product').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-set').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-decimal-forward').items).toHaveLength(36);
@@ -56,8 +58,10 @@ describe('Plan 43 — Shared Episode Completion and Progression Suite', () => {
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-improper').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan104-benchmark').items).toHaveLength(30);
       expect(PRACTICE_TYPES.find(pt => pt.id === 'plan113-missing-fraction').items).toHaveLength(30);
-      expect(totalItems).toBe(623);
-      expect(PRACTICE_TYPES).toHaveLength(23);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'division-share').items).toHaveLength(31);
+      expect(PRACTICE_TYPES.find(pt => pt.id === 'division-measure').items).toHaveLength(31);
+      expect(totalItems).toBe(719);
+      expect(PRACTICE_TYPES).toHaveLength(26);
     });
 
     it('derives exact completion intents for all families without synthetic response attribution', () => {

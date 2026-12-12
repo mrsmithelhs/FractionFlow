@@ -24,7 +24,11 @@ export function mountPlan106(root,identity,onNext=()=>{},options={}) {
       if(done) add('text',{x:x(scene.pointIndex),y:45,'text-anchor':scene.pointIndex===last?'end':'middle'},`${scene.answer.numerator}/${scene.answer.denominator}`);
       frame.append(svg);root.append(frame);
     }
-    const view=button(state.linear?'Show picture':'Show text only','view',()=>send({type:'view'},'view'));root.append(view);
+    if (!options.hideViewToggle) {
+      const view=button(state.linear?'Show picture':'Show text only','view',()=>send({type:'view'},'view'));
+      view.classList.add('fraction-control','app-secondary-button');
+      root.append(view);
+    }
     if (!done) {
       const form=element('form');form.onsubmit=event=>{event.preventDefault();send({type:'check'},'feedback');};
       const label=element('label');label.className='p106-fraction';const caption=element('span',`Numerator of a fraction in ${scene.unit}`);caption.className='sr-only';
@@ -35,11 +39,15 @@ export function mountPlan106(root,identity,onNext=()=>{},options={}) {
       if(state.help)form.append(element('p',`Each whole has ${scene.denominator} equal parts. Count the parts from 0 to the point.`));
       const check=element('button','Check');check.classList.add('fraction-control','control-btn');check.type='submit';form.append(check);root.append(form);
     }
-    const feedback=element('p',({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:`Check how many ${scene.unit} reach the point. Try again.`,correct:"That's right."})[state.result?.status] || '');
+    const status=state.result?.status;
+    const feedback=element('p',({incomplete:'Enter a numerator.',malformed:'Use whole number digits.',unequal:`Check how many ${scene.unit} reach the point. Try again.`,correct:"That's right."})[status] || '');
+    if(done) feedback.className='plan50-success';
+    else if(status==='unequal') feedback.className='house-retry';
+    else if(status==='incomplete' || status==='malformed') feedback.className='house-attention';
     feedback.setAttribute('role','status');feedback.tabIndex=-1;feedback.dataset.focus='feedback';root.append(feedback);
     if(done) {
       const answer=element('p','The point is ');answer.append(createSymbolicFraction(scene.answer.numerator,scene.answer.denominator,{variant:'compact'}));answer.append('.');root.append(answer,element('p',scene.explanation));
-      const next=button('Next problem','next',onNext);next.classList.add('fraction-control','control-btn');root.append(next);
+      const next=button(options.nextLabel ?? 'Next problem','next',onNext);next.classList.add('fraction-control','control-btn');root.append(next);
     }
   }
   render();return {getState:()=>state};

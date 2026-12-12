@@ -6,7 +6,7 @@ import {createSymbolicFraction} from './symbolic.js';
 import {bindNumericEnterCheck} from './numeric-enter-check.js';
 
 // This module owns its scene styles; no shared stylesheet changes are needed.
-const CSS=`.p108-fields{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.p108-fraction{display:grid;gap:.3rem;width:8.64rem;max-width:100%}.p108-fraction label{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;box-sizing:border-box}.p108-fraction label:first-child{border-bottom:2px solid currentColor;padding-bottom:.3rem}.p108-fraction label input{width:min(6rem,100%)}.p108-fields input{width:6rem;min-height:2.75rem;font-size:1.1em}.p108-scene button{min-height:2.75rem;margin:.4rem .5rem .4rem 0}.p108-model{max-width:22rem;margin:1rem 0}.p108-row{margin:.7rem 0}.p108-row-label{display:block;margin-bottom:.25rem}.p108-wholes{display:flex;width:100%}.p108-whole{flex:1;min-width:0}.p108-parts{display:flex;height:1.5rem;border:1px solid #31515b}.p108-part{flex:1;min-width:0;border-right:1px solid #31515b;background:white}.p108-part:last-child{border-right:0}.p108-part.filled{background:#8bc8d0}.p108-meter-label{display:block;font-size:.875em}.p108-result{margin-top:1rem}.p108-strip{position:relative;margin:3rem 0 1rem;display:flex;width:100%;border:1px solid #31515b;height:2rem}.p108-cell{box-sizing:border-box;flex:1 1 0;min-width:0;border-right:1px solid #8a9ba0;background:#8bc8d0}.p108-cell.group-end{box-shadow:inset -3px 0 #172f3b}.p108-cell:last-of-type{border-right:0}.p108-meter-mark{position:absolute;bottom:100%;height:.6rem;border-left:2px solid #172f3b}.p108-meter-mark span{position:absolute;bottom:.6rem;white-space:nowrap;font-size:.8em;transform:translateX(-50%)}.p108-meter-mark:first-of-type span{transform:none}.p108-meter-mark:last-of-type span{transform:translateX(-100%)}.p108-key{font-size:.875em}`;
+const CSS=`.p108-fields{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.p108-fraction{display:grid;gap:.3rem;width:8.64rem;max-width:100%}.p108-fraction label{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;box-sizing:border-box}.p108-fraction label:first-child{border-bottom:2px solid currentColor;padding-bottom:.3rem}.p108-fraction label input{width:min(6rem,100%)}.p108-fields input{width:6rem;min-height:2.75rem;font-size:1.1em}.p108-scene button{min-height:2.75rem;margin:.4rem .5rem .4rem 0}.p108-model,.p108-continuous-model{max-width:22rem;width:100%;box-sizing:border-box;margin:1rem 0}.p108-row{margin:.7rem 0}.p108-row-label{display:block;margin-bottom:.25rem}.p108-wholes{display:flex;width:100%}.p108-whole{flex:1;min-width:0}.p108-parts{display:flex;height:1.5rem;border:1px solid #31515b}.p108-part{flex:1;min-width:0;border-right:1px solid #31515b;background:white}.p108-part:last-child{border-right:0}.p108-part.filled{background:#8bc8d0}.p108-meter-label{display:block;font-size:.875em}.p108-result{margin-top:1rem}.p108-strip{position:relative;margin:3rem 0 1rem;display:flex;width:100%;max-width:100%;box-sizing:border-box;border:1px solid #31515b;height:2rem}.p108-strip-stacked{display:none}.p108-strip-row-wrap{margin:.6rem 0}.p108-strip-row{display:flex;width:100%;max-width:100%;box-sizing:border-box;border:1px solid #31515b;height:1.75rem}.p108-cell{box-sizing:border-box;flex:1 1 0;min-width:0;border-right:1px solid #8a9ba0;background:#8bc8d0}.p108-cell.alt-group{background:#cfe6ea}.p108-cell.group-end{box-shadow:inset -3px 0 #172f3b}.p108-cell:last-of-type{border-right:0}.p108-meter-mark{position:absolute;bottom:100%;height:.6rem;border-left:2px solid #172f3b}.p108-meter-mark span{position:absolute;bottom:.6rem;white-space:nowrap;font-size:.8em;transform:translateX(-50%)}.p108-meter-mark:first-of-type span{transform:none}.p108-meter-mark:last-of-type span{transform:translateX(-100%)}.p108-key,.p108-key-stacked{font-size:.875em}.p108-key-stacked{display:none}@media (max-width:480px){.p108-continuous-model.has-stacked .p108-strip-continuous,.p108-continuous-model.has-stacked .p108-key-wide{display:none}.p108-continuous-model.has-stacked .p108-strip-stacked,.p108-continuous-model.has-stacked .p108-key-stacked{display:block}}`;
 function model(task,representation,description){
  const model=document.createElement('div');model.className='p108-model';model.setAttribute('role','img');model.setAttribute('aria-label',description);
  for(let row=0;row<representation.rows;row++){
@@ -26,11 +26,31 @@ function model(task,representation,description){
 }
 function continuousModel(projection, description, numbered = false) {
  const model=document.createElement('div');model.className='p108-continuous-model';model.setAttribute('role','img');model.setAttribute('aria-label',description);
- const key=document.createElement('p');key.className='p108-key';key.textContent=numbered?'Heavy lines separate lengths. Numbered ticks above mark meters.':'Heavy lines separate lengths. Ticks above mark meters.';model.append(key);
- const strip=document.createElement('div');strip.className='p108-strip';
- for(let i=1;i<=projection.cells;i++) {const cell=document.createElement('span');cell.className='p108-cell';if(projection.groupMarks.includes(i)&&i<projection.cells)cell.classList.add('group-end');strip.append(cell);}
+ const useStacked=projection.cells>12 && projection.partsPerMeter>0;
+ if(useStacked) model.classList.add('has-stacked');
+ const key=document.createElement('p');key.className=`p108-key${useStacked?' p108-key-wide':''}`;key.textContent=numbered?'Heavy lines and alternating shades separate lengths. Numbered ticks above mark meters.':'Heavy lines and alternating shades separate lengths. Ticks above mark meters.';model.append(key);
+ if(useStacked){const stackedKey=document.createElement('p');stackedKey.className='p108-key-stacked';stackedKey.textContent='Each row is 1 meter. Heavy lines and alternating shades separate lengths.';model.append(stackedKey);}
+ const makeCell=(globalIdx)=>{const cell=document.createElement('span');cell.className='p108-cell';if(Math.floor((globalIdx-1)/projection.partsPerLength)%2===1)cell.classList.add('alt-group');if(projection.groupMarks.includes(globalIdx)&&globalIdx<projection.cells)cell.classList.add('group-end');return cell;};
+ const strip=document.createElement('div');strip.className='p108-strip p108-strip-continuous';
+ for(let i=1;i<=projection.cells;i++) strip.append(makeCell(i));
  projection.meterMarks.forEach((mark,index)=>{const tick=document.createElement('span');tick.className='p108-meter-mark';tick.style.left=`${100*mark/projection.cells}%`;const label=document.createElement('span');label.textContent=numbered?String(index):`${index} m`;if(index===0)label.style.transform='none';if(index===projection.meterMarks.length-1)label.style.transform='translateX(-100%)';tick.append(label);strip.append(tick);});
- model.append(strip);return model;
+ model.append(strip);
+ if(useStacked){
+  const stacked=document.createElement('div');stacked.className='p108-strip-stacked';
+  const totalMeters=Math.ceil(projection.cells/projection.partsPerMeter);
+  for(let m=0;m<totalMeters;m++){
+   const wrap=document.createElement('div');wrap.className='p108-strip-row-wrap';
+   const lbl=document.createElement('span');lbl.className='p108-row-label';lbl.textContent=`${m} to ${m+1} m`;wrap.append(lbl);
+   const row=document.createElement('div');row.className='p108-strip-row';
+   for(let p=0;p<projection.partsPerMeter;p++){
+    const globalIdx=m*projection.partsPerMeter+p+1;
+    if(globalIdx<=projection.cells) row.append(makeCell(globalIdx));
+   }
+   wrap.append(row);stacked.append(wrap);
+  }
+  model.append(stacked);
+ }
+ return model;
 }
 export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem'){
  const el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node;};
@@ -38,7 +58,8 @@ export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem
  const dispatch=(intent,focus)=>{const next=apply(intent);mountDivision108(root,next,apply,onNext,nextLabel);root.querySelector(`[data-focus="${focus}"]`)?.focus();};
  root.replaceChildren();root.classList.add('p108-scene');const style=el('style',CSS);root.append(style);
  const title=el('h1',task.mode==='share'?'Share equally':'Count equal lengths');root.append(title);
- const question=el('p',task.mode==='share'?`${task.divisor} people share ${task.total} ${task.total===1?'meter':'meters'} equally. How many meters does each person get?`:`How many ${task.numerator ?? 1}/${task.divisor}-meter lengths fit in ${task.total} ${task.total===1?'meter':'meters'}?`);root.append(question);
+ const sharePrompt=state.plan108sharingPrototype ? p.startingPrompt : `${task.divisor} people share ${task.total} ${task.total===1?'meter':'meters'} equally. How many meters does each person get?`;
+ const question=el('p',task.mode==='share'?sharePrompt:`How many ${task.numerator ?? 1}/${task.divisor}-meter lengths fit in ${task.total} ${task.total===1?'meter':'meters'}?`);root.append(question);
  if(!done){
   const form=el('div'),inputs=[],composing=new Set();
   const fields=el('div');fields.className='p108-fields';const holder=el('div');holder.className=task.mode==='share'?'p108-fraction':'';
@@ -58,7 +79,7 @@ export function mountDivision108(root,state,apply,onNext,nextLabel='Next problem
   }else equation.append(`${task.total} \u00f7 `,createSymbolicFraction(task.numerator ?? 1,task.divisor,{variant:'compact'}),` = ${p.answer.count} lengths.`);
   result.append(equation);
   const desc=(state.plan108measureR2 || state.plan108measurePrototype)?p.description:task.mode==='share'?`Each of ${task.divisor} people gets ${p.answer.numerator}/${p.answer.denominator} meters. Each whole meter has the same width.`:`Each meter holds ${task.divisor} lengths of 1/${task.divisor} meter. ${task.total} ${task.total===1?'meter holds':'meters hold'} ${p.answer.count} lengths.`;
-  if(state.view==='text')result.append(el('p',desc));else result.append((state.plan108measureR2 || state.plan108measurePrototype) && task.numerator>1 ? continuousModel(p.representation,desc,state.plan108measurePrototype && task.revision==='4') : model(task,(state.plan108measureR2 || state.plan108measurePrototype) ? p.unitRepresentation : p.representation,desc));root.append(result);
+  if(state.view==='text')result.append(el('p',desc));else result.append((state.plan108measureR2 || state.plan108measurePrototype) && task.numerator>1 ? continuousModel(p.representation,desc,state.plan108measurePrototype && ['4','5'].includes(task.revision)) : model(task,(state.plan108measureR2 || state.plan108measurePrototype) ? p.unitRepresentation : p.representation,desc));root.append(result);
   const next=el('button',nextLabel);next.type='button';next.classList.add('fraction-control','control-btn');next.onclick=onNext;root.append(next);
  }
  return state;

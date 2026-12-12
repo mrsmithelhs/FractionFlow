@@ -19,6 +19,7 @@ import { PLAN35_ADDITION_RECIPE_FIXTURES, PLAN35_ADDITION_RECIPE_RECORDS, PLAN35
 import { PLAN40_SUBTRACTION_RECIPE_FIXTURES, PLAN40_SUBTRACTION_RECIPE_RECORDS } from './data/plan40-reusable-subtraction-recipes-records.js';
 import {
   PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
+  PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2,
 } from './data/plan37-bar-to-line-bridge-records.js';
 import {
   materializePlan37BarToLineBridgeInstance,
@@ -174,7 +175,7 @@ export function resolveAuthoredContentForInstance(instance) {
 
 /** Unary catalog sibling for the adopted Plan 37 bridge records. */
 export function resolvePlan37BarToLineBridgeInstance(itemId, authoringRevision) {
-  const matches = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS.filter((record) => (
+  const matches = [...PLAN37_BAR_TO_LINE_BRIDGE_RECORDS, ...PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2].filter((record) => (
     record.itemId === itemId && record.authoringRevision === authoringRevision
   ));
   if (matches.length !== 1) return null;

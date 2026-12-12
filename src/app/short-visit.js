@@ -18,6 +18,11 @@ import {
 } from '../content/plan104-banks.js';
 import { PLAN107_RECORDS, PLAN107_CANDIDATE_RECORDS } from '../content/plan107-missing-fraction-task.js';
 import { PLAN109_RECORDS } from '../content/plan109-decimal-task.js';
+import { PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2 } from '../content/data/plan37-bar-to-line-bridge-records.js';
+import { PLAN53_RECORDS_V2 } from '../content/data/plan53-two-whole-location-records.js';
+import { PLAN58_RECORDS_V2 } from '../content/data/plan58-whole-plus-fraction-records.js';
+import { PLAN106_RECORDS_V2 } from '../content/plan106-line-notation-task.js';
+import { MEASURE_CURATED_V4, SHARING_PROTOTYPE } from '../content/plan108-measure-prototype.js';
 import { deepFreeze } from '../content/schema.js';
 import { relationPlan103 } from '../math/plan103-benchmark.js';
 
@@ -44,6 +49,12 @@ export const SHORT_VISIT_BANK_IDS = Object.freeze([
   'plan104-improper',
   'plan104-benchmark',
   'plan113-missing-fraction',
+  'bar-to-line-same-amount',
+  'two-whole-location',
+  'whole-plus-fraction-construction',
+  'plan106-line-notation',
+  'division-share',
+  'division-measure',
 ]);
 
 const SHORT_VISIT_BANK_SET = new Set(SHORT_VISIT_BANK_IDS);
@@ -83,6 +94,12 @@ const plan104ImproperById = new Map(PLAN104_IMPROPER.map((r) => [r.itemId, r]));
 const plan104BenchmarkById = new Map(PLAN104_BENCHMARK.map((r) => [r.id, r]));
 const plan107ById = new Map([...PLAN107_RECORDS, ...PLAN107_CANDIDATE_RECORDS].map((r) => [r.itemId, r]));
 const plan109ById = new Map(PLAN109_RECORDS.map((r) => [r.itemId, r]));
+const plan37V2ById = new Map(PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2.map((r) => [r.itemId, r]));
+const plan53V2ById = new Map(PLAN53_RECORDS_V2.map((r) => [r.itemId, r]));
+const plan58V2ById = new Map(PLAN58_RECORDS_V2.map((r) => [r.itemId, r]));
+const plan106V2ById = new Map(PLAN106_RECORDS_V2.map((r) => [r.id, r]));
+const plan114MeasureById = new Map(MEASURE_CURATED_V4.map((r) => [r.itemId, r]));
+const plan114ShareById = new Map(SHARING_PROTOTYPE.map((r) => [r.itemId, r]));
 
 function makeRandom(seed) {
   let state = seed >>> 0;
@@ -281,6 +298,52 @@ function describeBankItem(bankId, item) {
       const unitMode = rec.first.denominator === rec.second.denominator ? 'same' : 'unlike';
       return { category: `${rec.relation}-${rec.unknown}-${unitMode}`, normalizedKey: item.id };
     }
+    case 'bar-to-line-same-amount': {
+      const rec = plan37V2ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const n = Number(rec.sourceForm.numerator);
+      const d = Number(rec.sourceForm.denominator);
+      const halfSide = n * 2 === d ? 'half' : n * 2 < d ? 'under-half' : 'over-half';
+      const denBand = d <= 4 ? 'small-den' : 'sixths-eighths';
+      return { category: `${halfSide}-${denBand}`, normalizedKey: reducedFractionKey(n, d) };
+    }
+    case 'two-whole-location': {
+      const rec = plan53V2ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const n = Number(rec.form.numerator);
+      const d = Number(rec.form.denominator);
+      const region = n === 0 || n === d || n === 2 * d ? 'whole-point' : n < d ? 'under-one' : 'between-one-two';
+      const denBand = d <= 4 ? 'small-den' : 'sixths';
+      return { category: `${region}-${denBand}`, normalizedKey: reducedFractionKey(n, d) };
+    }
+    case 'whole-plus-fraction-construction': {
+      const rec = plan58V2ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const n = Number(rec.form.numerator);
+      const d = Number(rec.form.denominator);
+      const kind = n < d ? 'proper' : n % d === 0 ? 'whole' : 'mixed';
+      return { category: `${kind}-d${d}`, normalizedKey: reducedFractionKey(n, d) };
+    }
+    case 'plan106-line-notation': {
+      const rec = plan106V2ById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const tier = rec.endpoint === 3 ? 'e3-coarse' : rec.denominator >= 8 ? 'e2-dense' : 'e2-coarse';
+      return { category: tier, normalizedKey: item.id };
+    }
+    case 'division-share': {
+      const rec = plan114ShareById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const outcome = rec.total < rec.divisor ? 'under-one' : rec.total % rec.divisor === 0 ? 'exact-whole' : 'over-one';
+      return { category: outcome, normalizedKey: reducedFractionKey(rec.total, rec.divisor) };
+    }
+    case 'division-measure': {
+      const rec = plan114MeasureById.get(item.id);
+      if (!rec) return { category: 'default', normalizedKey: item.id };
+      const unitKind = rec.numerator === 1 ? 'unit' : 'non-unit';
+      const cells = rec.total * rec.divisor;
+      const span = cells > 12 ? 'wide' : 'narrow';
+      return { category: `${unitKind}-${span}`, normalizedKey: item.id };
+    }
     default:
       return { category: 'default', normalizedKey: item.id };
   }
@@ -306,6 +369,12 @@ export const SHORT_VISIT_BANK_REVISIONS = Object.freeze({
   'plan104-improper': '2',
   'plan104-benchmark': '2',
   'plan113-missing-fraction': '1',
+  'bar-to-line-same-amount': '2',
+  'two-whole-location': '2',
+  'whole-plus-fraction-construction': '2',
+  'plan106-line-notation': '2',
+  'division-share': '3',
+  'division-measure': '5',
 });
 
 export function isShortVisitBank(practiceType) {

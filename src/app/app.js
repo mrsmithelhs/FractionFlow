@@ -1,4 +1,8 @@
 import {PLAN114_PREVIEW_TYPES} from './plan114-preview.js';
+import {PLAN114_MEASURE_TYPE,PLAN114_SHARING_TYPE} from '../content/plan108-measure-prototype.js';
+import {PLAN106_PRACTICE_TYPE} from '../content/plan106-line-notation-task.js';
+import {createPlan106,applyPlan106} from '../interaction/plan106-line-notation-episode.js';
+import {mountPlan106} from '../render/plan106-line-notation.js';
 import {createMeasurePrototype,applyMeasurePrototype} from '../interaction/plan108-measure-prototype.js';
 import {createSharingPrototype,applySharingPrototype} from '../interaction/plan108-sharing-prototype.js';
 import { PLAN113_MISSING_TYPE, plan113MissingIdentity, createPlan113Missing, applyPlan113Missing, projectPlan113Missing } from '../interaction/plan113-missing-bank.js';
@@ -31,6 +35,7 @@ import { resolvePlan72Context } from '../content/plan72-mixed-addition-task.js';
 import { PLAN72_CONDITION, PLAN72_ID } from '../interaction/plan72-mixed-addition-episode.js';
 import { createPlan72Renderer } from '../render/plan72-mixed-addition.js';
 const isPlan72 = state => [PLAN72_ID, PLAN74_ID, PLAN78_ID, PLAN82_ID, PLAN84_ID].includes(state?.episodeDefinition?.id);
+const isPlan106State = state => typeof state?.identity?.id === 'string' && /^line-v[12]-/.test(state.identity.id) && typeof state.linear === 'boolean';
 import { projectEntryCapabilities } from './entry-projection.js';
 import { resolveMixedAdditionPreview, resolveLongArithmeticPreview } from './plan113-mixed-preview.js';
 const DOCUMENT_ROTATION_DAY = Math.floor(Date.now() / 86_400_000);
@@ -324,14 +329,14 @@ function presentationModeFor({ override, motionQuery }) {
 }
 
 function createInitialState(instance, practiceType, condition, supportLevel, episodeDefinition = practiceType.episodeDefinition, item = null) {
-  const taskContext = episodeDefinition.id === PLAN84_ID && item ? resolvePlan84Context(item.id)
+  const taskContext = episodeDefinition.id === PLAN84_ID && item ? resolvePlan84Context(item.id, practiceType.setRevision)
     : episodeDefinition.id === PLAN82_ID && item ? resolvePlan82Context(item.id, {setId:practiceType.setId,setRevision:practiceType.setRevision})
     : episodeDefinition.id === PLAN78_ID && item ? resolvePlan78Context(item.id, {setId:practiceType.setId,setRevision:practiceType.setRevision})
     : episodeDefinition.id === PLAN74_ID && item ? resolvePlan74Context(item.id, {setId:practiceType.setId,setRevision:practiceType.setRevision})
     : episodeDefinition.id === PLAN72_ID && item ? resolvePlan72Context(item.id,practiceType.setRevision)
     : episodeDefinition.id === 'phase-4-directed-number-line-endpoint' && item ? resolvePlan59Context(item.id,practiceType.setRevision)
-    : episodeDefinition.id === 'phase-4-whole-plus-fraction-construction' && item ? resolvePlan58Context(item.id)
-    : episodeDefinition.id === 'phase-4-two-whole-location' && item ? resolvePlan53Context(item.id)
+    : episodeDefinition.id === 'phase-4-whole-plus-fraction-construction' && item ? resolvePlan58Context(item.id, practiceType.setRevision)
+    : episodeDefinition.id === 'phase-4-two-whole-location' && item ? resolvePlan53Context(item.id, practiceType.setRevision)
     : episodeDefinition.id === 'phase-4-fraction-distance' && item ? resolvePlan51Context(item.id,practiceType.setRevision)
     : episodeDefinition.id === 'phase-4-number-line-collection' && item ? resolvePlan50Context(item.id,practiceType.setRevision)
     : isPlan45ComparisonDefinition(episodeDefinition) && item
@@ -410,12 +415,13 @@ export function prepareProgressionTransaction({
   actionKind,
   prepareDestination = null,
 }) {
-  if (!currentState || !currentState.episodeDefinition) {
+  const plan106Completed = typeof currentState?.identity?.id === 'string' && /^line-v[12]-/.test(currentState.identity.id) && typeof currentState.linear === 'boolean' && currentState.result?.status === 'correct';
+  if (!plan106Completed && (!currentState || !currentState.episodeDefinition)) {
     return { ok: false, reason: 'missing-state' };
   }
 
   let completedOldState;
-  if (currentState.status === 'resolved') {
+  if (currentState.status === 'resolved' || plan106Completed) {
     completedOldState = currentState;
   } else {
     const completionIntent = getCompletionIntentFor(currentState);
@@ -1185,6 +1191,7 @@ export function createFractionFlowApp({
       ariaLabel: STRINGS.app.readSteps,
       className: 'app-secondary-button',
       onClick: () => {
+        if(isPlan106State(state)){state=applyPlan106(state,{type:'view'});visualView=!state.linear;render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan108measurePrototype || state?.plan108sharingPrototype){state=state.plan108measurePrototype?applyMeasurePrototype(state,{type:'view'}):applySharingPrototype(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan108measureR2){state=applyMeasureR2(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
         if(state?.plan108division){state=applyDivision(state,{type:'view'});visualView=state.view==='picture';render();updateViewVisibility();viewToggle.focus();return;}
@@ -1461,6 +1468,9 @@ export function createFractionFlowApp({
     const item = practiceType?.items?.[index];
     if (!item) throw new Error(`practice item ${index} is not registered`);
     if (practiceType.id === PLAN113_MISSING_TYPE.id) return {item,instance:null,state:createPlan113Missing(plan113MissingIdentity(item.id))};
+    if (practiceType.id === PLAN114_SHARING_TYPE.id) return {item,instance:null,state:createSharingPrototype({itemId:item.id,revision:item.revision})};
+    if (practiceType.id === PLAN114_MEASURE_TYPE.id) return {item,instance:null,state:createMeasurePrototype({itemId:item.id,revision:item.revision})};
+    if (practiceType.id === PLAN106_PRACTICE_TYPE.id) return {item,instance:null,state:createPlan106({id:item.id,revision:item.revision})};
     if (prototypeReview && practiceType === PLAN114_PREVIEW_TYPES[prototypeReview.mode]) return {item,instance:null,state:prototypeReview.mode==='share'?createSharingPrototype({itemId:item.id,revision:item.revision}):createMeasurePrototype({itemId:item.id,revision:item.revision})};
     if (measureR2Review && practiceType === PLAN108_MEASURE_R2_TYPE) return {item,instance:null,state:createMeasureR2({itemId:item.id,revision:item.revision})};
     if (divisionReview && PLAN108_TYPES.includes(practiceType) && practiceType.id===`plan108-${divisionReview.mode}`) return {item,instance:null,state:createDivision({itemId:item.id,revision:item.revision})};
@@ -1491,8 +1501,8 @@ export function createFractionFlowApp({
     selectedPracticeType = practiceType;
     activePracticeItemIndex = itemIndex;
     state = candidateState;
-    if (state.plan104 || state.plan109staged || state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) recordController?.retire();
-    if (!deferRecord && !state.plan104 && !state.plan109staged && !state.plan107 && !state.plan107staged && !state.plan113Missing && !state.plan108division && !state.plan108measureR2 && !state.plan108measurePrototype && !state.plan108sharingPrototype) {
+    if (isPlan106State(state) || state.plan104 || state.plan109staged || state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) recordController?.retire();
+    if (!deferRecord && !isPlan106State(state) && !state.plan104 && !state.plan109staged && !state.plan107 && !state.plan107staged && !state.plan113Missing && !state.plan108division && !state.plan108measureR2 && !state.plan108measurePrototype && !state.plan108sharingPrototype) {
       const remembering = recordController?.install(state, magnitudeSession);
       if (recordEpisodeNotice) recordEpisodeNotice.textContent = isPlan45ComparisonEpisode(state) && recordController?.snapshot().enabled && !remembering ? 'A new problem is needed before activity can be remembered.' : '';
     }
@@ -1668,7 +1678,7 @@ export function createFractionFlowApp({
           notice:final?STRINGS.app.problemsExhausted:null, onAction:()=>final?returnFromCompletedSet(generation):advanceMixedAddition(generation)};
       }
     }
-    if ((state?.plan104 || state?.plan109staged || state?.plan107 || state?.plan107staged || state?.plan113Missing || state?.plan108division || state?.plan108measureR2 || state?.plan108measurePrototype || state?.plan108sharingPrototype) && selectedPracticeType && activePracticeItemIndex !== null && ((state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) ? state.status==='resolved' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
+    if ((isPlan106State(state) || state?.plan104 || state?.plan109staged || state?.plan107 || state?.plan107staged || state?.plan113Missing || state?.plan108division || state?.plan108measureR2 || state?.plan108measurePrototype || state?.plan108sharingPrototype) && selectedPracticeType && activePracticeItemIndex !== null && ((state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) ? state.status==='resolved' : isPlan106State(state) ? state.result?.status==='correct' : state.plan109staged ? state.stage==='done' : completePlan104(state))) {
       const generation=currentEpisodeGeneration, hasNext=activePracticeItemIndex<selectedPracticeType.items.length-1;
       return {phase:'resolved-comparison',actionKind:hasNext?'advance':'return',label:hasNext?STRINGS.app.nextProblemButton:STRINGS.app.returnButton,notice:hasNext?null:STRINGS.app.problemsExhausted,onAction:()=>hasNext?advanceToNextItem(generation):returnFromCompletedSet(generation)};
     }
@@ -1896,7 +1906,7 @@ export function createFractionFlowApp({
   function returnToEntry() {
     mixedCursor = null;
     activeShortVisitManifest = null;
-    appRoot.querySelectorAll('.plan109-staged, .plan108-division').forEach(node=>node.remove());
+    appRoot.querySelectorAll('.plan109-staged, .plan108-division, .plan106-scene').forEach(node=>node.remove());
     recordController?.retire();
     visualPlan59Renderer?.destroy(); linearPlan59Renderer?.destroy();
     visualPlan59Renderer = null; linearPlan59Renderer = null;
@@ -2234,7 +2244,7 @@ export function createFractionFlowApp({
 
   function updateHelpPlacement(scene = currentScene) {
     if (!helpButton || !state) return;
-    if (isPlan45ComparisonEpisode(state) || isCollection(state) || isDistance(state) || isPlan53(state) || isPlan58(state) || isPlan59(state) || isPlan72(state)) {
+    if (isPlan106State(state) || state.plan104 || state.plan109staged || state.plan107 || state.plan107staged || state.plan113Missing || state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype || isPlan45ComparisonEpisode(state) || isCollection(state) || isDistance(state) || isPlan53(state) || isPlan58(state) || isPlan59(state) || isPlan72(state)) {
       helpButton.hidden = true;
       return;
     }
@@ -2388,6 +2398,7 @@ export function createFractionFlowApp({
   function render({ skipDraftCapture = false } = {}) {
     if (!mounted || !state) return;
     if (state.plan108division || state.plan108measureR2 || state.plan108measurePrototype || state.plan108sharingPrototype) {
+      setHidden(returnButton,false);setHidden(appRoot.querySelector('.app-support-panel'),false);
       setHidden(appRoot.querySelector('.app-view-controls'),false);setHidden(helpButton,true);setHidden(replayButton,true);
       visualView=state.view==='picture';updateViewVisibility();
       const host=visualView?visualHost:linearHost,other=visualView?linearHost:visualHost;other.replaceChildren();host.replaceChildren();const scene=makeElement('div','review-wave plan108-division');host.append(scene);
@@ -2412,6 +2423,7 @@ export function createFractionFlowApp({
       mountPlan107(scene,state,apply,onNext,activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton);return;
     }
     if (state.plan109staged) {
+      setHidden(returnButton,false);setHidden(appRoot.querySelector('.app-support-panel'),false);
       setHidden(appRoot.querySelector('.app-view-controls'),false);setHidden(helpButton,true);setHidden(replayButton,true);
       visualView=state.view==='picture';updateViewVisibility();
       const host=visualView?visualHost:linearHost,other=visualView?linearHost:visualHost;other.replaceChildren();host.replaceChildren();const scene=makeElement('div','review-wave plan109-staged');host.append(scene);
@@ -2439,6 +2451,25 @@ export function createFractionFlowApp({
       else if(family.startsWith('decimal-')) mountPlan101(visualHost,state.episode.identity,onNext,options);
       else if(family==='improper') mountPlan102(visualHost,state.episode.identity,onNext,{...options,visual:'group'});
       else mountPlan103(visualHost,state.episode.identity,onNext,options);
+      return;
+    }
+    if (isPlan106State(state)) {
+      setHidden(returnButton,false);
+      setHidden(appRoot.querySelector('.app-view-controls'),false);
+      setHidden(appRoot.querySelector('.app-support-panel'),false);
+      setHidden(helpButton,true);setHidden(replayButton,true);
+      visualView=!state.linear;updateViewVisibility();
+      const host=visualView?visualHost:linearHost,other=visualView?linearHost:visualHost;
+      other.replaceChildren();host.replaceChildren();
+      const scene=makeElement('div','plan106-scene');host.append(scene);
+      const generation=currentEpisodeGeneration;
+      const syncNavigation=()=>{const final=state.result?.status==='correct'&&activePracticeItemIndex===selectedPracticeType.items.length-1;setHidden(returnButton,final);navigationNotice.textContent=final?STRINGS.app.problemsExhausted:'';setHidden(navigationNotice,!final);};
+      syncNavigation();
+      const applyIntent=intent=>{if(generation!==currentEpisodeGeneration||!scene.isConnected||!host.contains(scene))throw new Error('stale episode');state=applyPlan106(state,intent);syncNavigation();return state;};
+      const onNext=()=>{if(generation===currentEpisodeGeneration)computeProgressionDescriptor().onAction?.();};
+      const nextLabel=activePracticeItemIndex===selectedPracticeType.items.length-1?STRINGS.app.returnButton:STRINGS.app.nextProblemButton;
+      visualHost.classList.remove('review-wave');
+      mountPlan106(scene,state.identity,onNext,{initialState:state,applyIntent,nextLabel,hideViewToggle:true});
       return;
     }
     visualHost.classList.remove('review-wave');

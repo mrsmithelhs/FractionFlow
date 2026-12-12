@@ -9,6 +9,10 @@ import {
   SHORT_VISIT_MAX_ITEMS,
 } from '../src/app/short-visit.js';
 import { PLAN109_RECORDS } from '../src/content/plan109-decimal-task.js';
+import { PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2 } from '../src/content/data/plan37-bar-to-line-bridge-records.js';
+import { PLAN53_RECORDS_V2 } from '../src/content/data/plan53-two-whole-location-records.js';
+import { PLAN58_RECORDS_V2 } from '../src/content/data/plan58-whole-plus-fraction-records.js';
+import { SHARING_PROTOTYPE } from '../src/content/plan108-measure-prototype.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
 
 const gcd = (a, b) => (b === 0n ? a : gcd(b, a % b));
@@ -31,9 +35,9 @@ describe('DECISION-056 production short-visit selection and replay', () => {
     teardownMockDOM();
   });
 
-  it('draws 6 unique items with category coverage across all 19 admitted banks and avoids duplicate normalized decimal pairs', () => {
+  it('draws 6 unique items with category coverage across all 25 admitted banks and avoids duplicate normalized value pairs', () => {
     expect(SHORT_VISIT_MAX_ITEMS).toBe(6);
-    expect(SHORT_VISIT_BANK_IDS).toHaveLength(19);
+    expect(SHORT_VISIT_BANK_IDS).toHaveLength(25);
 
     for (const bankId of SHORT_VISIT_BANK_IDS) {
       const practiceType = PRACTICE_TYPES.find((pt) => pt.id === bankId);
@@ -60,6 +64,35 @@ describe('DECISION-056 production short-visit selection and replay', () => {
           const values = visitType.items.map((item) => {
             const rec = PLAN109_RECORDS.find((r) => r.itemId === item.id);
             return decimalValueKey(rec.source.decimal);
+          });
+          expect(new Set(values).size).toBe(6);
+        }
+
+        if (bankId === 'division-share') {
+          const values = visitType.items.map((item) => {
+            const rec = SHARING_PROTOTYPE.find((r) => r.itemId === item.id);
+            return fractionValueKey({ numerator: rec.total, denominator: rec.divisor });
+          });
+          expect(new Set(values).size).toBe(6);
+        }
+        if (bankId === 'bar-to-line-same-amount') {
+          const values = visitType.items.map((item) => {
+            const rec = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2.find((r) => r.itemId === item.id);
+            return fractionValueKey(rec.sourceForm);
+          });
+          expect(new Set(values).size).toBe(6);
+        }
+        if (bankId === 'two-whole-location') {
+          const values = visitType.items.map((item) => {
+            const rec = PLAN53_RECORDS_V2.find((r) => r.itemId === item.id);
+            return fractionValueKey(rec.form);
+          });
+          expect(new Set(values).size).toBe(6);
+        }
+        if (bankId === 'whole-plus-fraction-construction') {
+          const values = visitType.items.map((item) => {
+            const rec = PLAN58_RECORDS_V2.find((r) => r.itemId === item.id);
+            return fractionValueKey(rec.form);
           });
           expect(new Set(values).size).toBe(6);
         }

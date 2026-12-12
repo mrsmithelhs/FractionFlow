@@ -8,7 +8,7 @@ export function projectPlan58Construction(state) {
   const resolved = state.status === 'resolved' && state.beat === 'resolve' && state.schedulePosition === 1;
   if (state.episodeDefinition?.id !== 'phase-4-whole-plus-fraction-construction' || state.episodeDefinition.revision !== '1' || JSON.stringify(state.activeCondition) !== JSON.stringify(PLAN58_CONDITION) || !(active || resolved)) throw new TypeError('invalid construction scene state');
   const denominator = Number(context.form.denominator);
-  const unit = denominator === 2 ? 'halves' : 'fourths';
+  const unit = denominator === 2 ? 'halves' : denominator === 3 ? 'thirds' : 'fourths';
   const region = (field, max) => {
     const parsed = parsePlan58Field(state.draft[field], max);
     const count = parsed.value;
@@ -22,7 +22,7 @@ export function projectPlan58Construction(state) {
   const hasWhole = grouping && grouping.whole !== '0';
   const hasRemainder = remainder && remainder.numerator !== '0';
   const singular = remainder?.numerator === '1';
-  const spokenUnit = denominator === 2 ? (singular ? 'half' : 'halves') : (singular ? 'fourth' : 'fourths');
+  const spokenUnit = denominator === 2 ? (singular ? 'half' : 'halves') : denominator === 3 ? (singular ? 'third' : 'thirds') : (singular ? 'fourth' : 'fourths');
   const notation = grouping ? { whole: grouping.whole, remainder: grouping.remainder, hasWhole, hasRemainder,
     name: hasWhole && hasRemainder ? `${grouping.whole} and ${remainder.numerator} ${spokenUnit}`
       : hasRemainder ? `${remainder.numerator} ${spokenUnit}` : grouping.whole } : null;

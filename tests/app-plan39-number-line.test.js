@@ -1,14 +1,14 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { PRACTICE_TYPES, PLAN39_BAR_TO_LINE_PRACTICE_TYPE } from '../src/app/practice-types.js';
+import { PRACTICE_TYPES, PLAN39_BAR_TO_LINE_PRACTICE_TYPE, PLAN39_BAR_TO_LINE_PRACTICE_TYPE_V2, getPracticeType } from '../src/app/practice-types.js';
 import { createFractionFlowApp } from '../src/app/app.js';
 import { setupMockDOM, teardownMockDOM } from './fixtures/mock-dom.js';
-import { PLAN37_BAR_TO_LINE_BRIDGE_RECORDS } from '../src/content/data/plan37-bar-to-line-bridge-records.js';
+import { PLAN37_BAR_TO_LINE_BRIDGE_RECORDS, PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2 } from '../src/content/data/plan37-bar-to-line-bridge-records.js';
 
 function startApp({ supportId = 'high-support' } = {}) {
   const document = setupMockDOM();
   const root = document.createElement('div');
   document.body.appendChild(root);
-  const app = createFractionFlowApp({ root, presentationMode: 'instant-test', navigationMode: 'legacy-acknowledged' }).mount();
+  const app = createFractionFlowApp({ root, shortVisitSelection: false, presentationMode: 'instant-test', navigationMode: 'legacy-acknowledged' }).mount();
   if (supportId !== 'high-support') {
     root.querySelector('.app-gear-button').click();
     root.querySelector(`[data-support-id="${supportId}"]`).click();
@@ -22,7 +22,9 @@ describe('Plan 39 Repair 02 app wiring', () => {
 
   it('starts directly at location with one unplaced source token and no pre-answer bar in either view', () => {
     const { root, app } = startApp();
-    expect(PRACTICE_TYPES).toContain(PLAN39_BAR_TO_LINE_PRACTICE_TYPE);
+    expect(PRACTICE_TYPES).toContain(PLAN39_BAR_TO_LINE_PRACTICE_TYPE_V2);
+    expect(PLAN39_BAR_TO_LINE_PRACTICE_TYPE_V2.items).toHaveLength(12);
+    expect(getPracticeType('bar-to-line-same-amount', '1')).toBe(PLAN39_BAR_TO_LINE_PRACTICE_TYPE);
     expect(PLAN39_BAR_TO_LINE_PRACTICE_TYPE.items).toHaveLength(8);
     expect(app.getState().episodeDefinition.revision).toBe('2');
     expect(app.getState().beat).toBe('locate');
@@ -215,7 +217,7 @@ describe('Plan 39 Repair 02 app wiring', () => {
     const document = setupMockDOM();
     const root = document.createElement('div');
     document.body.appendChild(root);
-    const app = createFractionFlowApp({ root, presentationMode: 'instant-test', navigationMode: 'direct' }).mount();
+    const app = createFractionFlowApp({ root, shortVisitSelection: false, presentationMode: 'instant-test', navigationMode: 'direct' }).mount();
     openChooser(root); root.querySelector('[data-practice-type="bar-to-line-same-amount"]').click();
 
     // Item 1
@@ -237,13 +239,13 @@ describe('Plan 39 Repair 02 app wiring', () => {
     expect(tray.contains(token)).toBe(true);
     expect(token.classList.contains('is-placed')).toBe(false);
 
-    // Fast-forward to final item (item 7 index)
-    for (let i = 1; i < 8; i += 1) {
+    // Fast-forward to final item (item 11 index)
+    for (let i = 1; i < 12; i += 1) {
       if (app.getState().beat === 'locate') {
-        const record = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS[i];
+        const record = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2[i];
         app.dispatch({ type: 'propose-number-line-location', proposed: record.sourceForm });
       }
-      if (i < 7) {
+      if (i < 11) {
         expect(app.getState().beat).toBe('resolve');
         root.querySelector('.app-visual-view .plan39-finish').click();
       }

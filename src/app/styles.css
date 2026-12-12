@@ -93,11 +93,13 @@
 .review-wave .p102-bar span { flex: 1; border-right: 1px solid var(--app-muted); }
 .review-wave .p102-bar .filled { background: #82b6a4; }
 .review-wave .p102-line svg { width: 100%; max-width: 32rem; height: auto; }
-.review-wave .p106-line svg { display: block; width: 100%; max-width: 32rem; height: auto; }
-.review-wave .p106-line svg text { font-size: 1rem; }
-.review-wave .p106-fraction { display: inline-flex; vertical-align: middle; flex-direction: column; align-items: center; width: 7.2rem; max-width: 100%; margin-right: 1rem; }
-.review-wave .p106-fraction input { width: min(5rem, 100%); text-align: center; }
-.review-wave .p106-denominator { width: 100%; border-top: 2px solid; text-align: center; font-size: 1.25rem; }
+.review-wave .p106-line svg, .plan106-scene .p106-line svg { display: block; width: 100%; max-width: 32rem; height: auto; }
+.review-wave .p106-line svg text, .plan106-scene .p106-line svg text { font-size: 1rem; }
+.review-wave .p106-fraction, .plan106-scene .p106-fraction { display: inline-flex; vertical-align: middle; flex-direction: column; align-items: center; width: 7.2rem; max-width: 100%; margin-right: 1rem; margin-bottom: .5rem; }
+.review-wave .p106-fraction input, .plan106-scene .p106-fraction input { width: min(5rem, 100%); text-align: center; min-height: 2.75rem; font-size: 1.1em; }
+.review-wave .p106-denominator, .plan106-scene .p106-denominator { width: 100%; border-top: 2px solid; text-align: center; font-size: 1.25rem; }
+.plan106-scene button { min-height: 2.75rem; margin: .4rem .5rem .4rem 0; }
+.plan106-scene form { margin: .75rem 0; }
 .review-wave .p103-choice { display: flex; flex-direction: row; align-items: center; gap: .6rem; min-height: 2.75rem; }
 .review-wave fieldset:has(.p103-choice) { border: 0; padding: 0; margin: 1rem 0; }
 .review-wave .p103-choice input { width: 1.25rem; height: 1.25rem; min-height: 0; }

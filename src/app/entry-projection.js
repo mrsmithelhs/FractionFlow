@@ -1,9 +1,9 @@
 const GROUPS = [
   ['Add and subtract', ['sum-under-one', 'like-denominator-addition', 'like-denominator-subtraction', 'unlike-denominator-subtraction']],
   ['Compare and distance', ['symbolic-fraction-comparison', 'fraction-distance', 'session:short-magnitude-practice']],
-  ['Number lines', ['bar-to-line-same-amount', 'number-line-collection', 'two-whole-location', 'directed-number-line-endpoint']],
+  ['Number lines', ['bar-to-line-same-amount', 'number-line-collection', 'two-whole-location', 'directed-number-line-endpoint', 'plan106-line-notation']],
   ['Wholes and parts', ['whole-plus-fraction-construction', 'mixed-number-addition-without-regrouping', 'mixed-number-addition-with-regrouping', 'mixed-number-subtraction-without-decomposition', 'mixed-number-subtraction-with-decomposition', 'mixed-to-improper-bridge']],
-  ['More fraction practice', ['plan104-product','plan104-set','plan104-decimal-forward','plan104-decimal-reverse','plan104-improper','plan104-benchmark','plan113-missing-fraction']],
+  ['More fraction practice', ['plan104-product','plan104-set','plan104-decimal-forward','plan104-decimal-reverse','plan104-improper','plan104-benchmark','plan113-missing-fraction','division-share','division-measure']],
 ];
 
 const FEATURED_IDS = ['sum-under-one', 'symbolic-fraction-comparison', 'bar-to-line-same-amount', 'whole-plus-fraction-construction'];

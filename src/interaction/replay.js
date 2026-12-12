@@ -532,7 +532,7 @@ export function createReplayEnvelope(state) {
     if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 109 state does not match its intents');
     assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
   }
-  if (typeof state?.identity?.id==='string' && state.identity.id.startsWith('line-v1-') && Array.isArray(state.intents)) {
+  if (typeof state?.identity?.id==='string' && /^line-v[12]-/.test(state.identity.id) && Array.isArray(state.intents)) {
     const envelope={schemaVersion:'fractionflow.episode-replay/v28',identity:state.identity,learnerIntents:state.intents};
     if(!sameJson(replayEpisode(envelope),state)) throw new TypeError('Plan 106 state does not match its intents');
     assertJsonSafe(envelope,'replay envelope'); return deepFreeze(envelope);
@@ -777,7 +777,7 @@ export function replayEpisode(envelope) {
     if (envelope.episodeDefinition.id !== 'phase-4-whole-plus-fraction-construction' || envelope.episodeDefinition.revision !== '1') throw new TypeError('invalid v14 definition');
     const context = validatePlan58Context(envelope.taskContext);
     if (!sameJson(plan58Identity(context), envelope.contentIdentity) || !Array.isArray(envelope.learnerIntents)) throw new TypeError('invalid v14 identity or intents');
-    let state = createEpisode({ episodeDefinition: getEpisodeDefinition('phase-4-whole-plus-fraction-construction', '1'), taskContext: resolvePlan58Context(context.itemId), support: envelope.support, activeCondition: envelope.activeCondition });
+    let state = createEpisode({ episodeDefinition: getEpisodeDefinition('phase-4-whole-plus-fraction-construction', '1'), taskContext: resolvePlan58Context(context.itemId, context.setRevision), support: envelope.support, activeCondition: envelope.activeCondition });
     for (const intent of envelope.learnerIntents) state = applyIntent(state, intent);
     return state;
   }
@@ -795,7 +795,7 @@ export function replayEpisode(envelope) {
     }
     let state = createEpisode({
       episodeDefinition: getEpisodeDefinition('phase-4-two-whole-location', '1'),
-      taskContext: resolvePlan53Context(context.itemId), support: envelope.support, activeCondition: envelope.activeCondition,
+      taskContext: resolvePlan53Context(context.itemId, context.setRevision), support: envelope.support, activeCondition: envelope.activeCondition,
     });
     for (const intent of envelope.learnerIntents) state = applyIntent(state, intent);
     return state;

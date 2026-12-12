@@ -11,8 +11,8 @@ export function projectPlan84Bridge(state) {
     const {correctIndex}=admitPlan84Record({itemId:c.itemId,itemRevision:c.itemRevision,mixed:c.mixed,options:c.options});
     if (state.established.choice!==correctIndex) throw new TypeError('invalid accepted bridge');
     const d=Number(denominator), n=Number(numerator), index=d+n, subdivisions=2*d;
-    const unit=d===2?'halves':d===4?'fourths':'eighths';
-    const remainderUnit=n===1 ? (d===2?'half':d===4?'fourth':'eighth') : unit;
+    const unit=d===2?'halves':d===3?'thirds':d===4?'fourths':'eighths';
+    const remainderUnit=n===1 ? (d===2?'half':d===3?'third':d===4?'fourth':'eighth') : unit;
     result.verification={fraction:structuredClone(c.options[correctIndex]),index,subdivisions,
       markerPercent:index/subdivisions*100,
       ticks:Array.from({length:subdivisions+1},(_,i)=>({percent:i/subdivisions*100,benchmark:i%d===0?String(i/d):null})),

@@ -10,14 +10,17 @@ import {
 import { deepFreeze, fractionToWire } from './schema.js';
 import {
   PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION,
+  PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION_V2,
   PLAN37_BAR_TO_LINE_BRIDGE_DEFINITION_ID,
   PLAN37_BAR_TO_LINE_BRIDGE_DEFINITION_REVISION,
   PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_ID,
   PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION,
+  PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION_V2,
   PLAN37_BAR_TO_LINE_BRIDGE_RECIPE_ID,
   PLAN37_BAR_TO_LINE_BRIDGE_RECIPE_REVISION,
   PLAN37_BAR_TO_LINE_BRIDGE_REPAIR_DEFINITION_REVISION,
   PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
+  PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2,
   PLAN37_BAR_TO_LINE_BRIDGE_TASK_DATA_ID,
   PLAN37_BAR_TO_LINE_BRIDGE_TASK_DATA_REVISION,
 } from './data/plan37-bar-to-line-bridge-records.js';
@@ -60,8 +63,13 @@ function same(left, right) {
   return JSON.stringify(left) === JSON.stringify(right);
 }
 
+const ALL_PLAN37_RECORDS = [
+  ...PLAN37_BAR_TO_LINE_BRIDGE_RECORDS,
+  ...PLAN37_BAR_TO_LINE_BRIDGE_RECORDS_V2,
+];
+
 function recordFor(itemId, fixtureId, authoringRevision) {
-  const records = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS.filter((record) => (
+  const records = ALL_PLAN37_RECORDS.filter((record) => (
     record.itemId === itemId && record.fixtureId === fixtureId
       && record.authoringRevision === authoringRevision
   ));
@@ -98,7 +106,7 @@ export function classifyPlan37BenchmarkRelation(form) {
 export function validatePlan37BarToLineBridgeRecord(record) {
   exactKeys(record, RECORD_KEYS, 'bridge record');
   if (typeof record.itemId !== 'string' || typeof record.fixtureId !== 'string'
-    || record.authoringRevision !== PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION
+    || ![PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION, PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION_V2].includes(record.authoringRevision)
     || record.taskDataId !== PLAN37_BAR_TO_LINE_BRIDGE_TASK_DATA_ID
     || record.taskDataRevision !== PLAN37_BAR_TO_LINE_BRIDGE_TASK_DATA_REVISION
     || !same(record.recipe, { id: PLAN37_BAR_TO_LINE_BRIDGE_RECIPE_ID, revision: PLAN37_BAR_TO_LINE_BRIDGE_RECIPE_REVISION })) {
@@ -170,7 +178,7 @@ export function validatePlan37BarToLineBridgeInstance(instance) {
 }
 
 export function resolvePlan37BarToLineBridgeInstance(itemId, authoringRevision = PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION) {
-  const record = PLAN37_BAR_TO_LINE_BRIDGE_RECORDS.find((entry) => entry.itemId === itemId
+  const record = ALL_PLAN37_RECORDS.find((entry) => entry.itemId === itemId
     && entry.authoringRevision === authoringRevision);
   if (!record) return null;
   return materializePlan37BarToLineBridgeInstance(record);
@@ -184,9 +192,13 @@ export function resolvePlan37BarToLineBridgeContext(instance, itemId, {
 } = {}) {
   const content = validatePlan37BarToLineBridgeInstance(instance);
   const record = recordFor(itemId, content.provenance.fixtureId, content.provenance.authoringRevision);
+  const expectedAuthRev = String(practiceSetRevision) === PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION_V2
+    ? PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION_V2
+    : PLAN37_BAR_TO_LINE_BRIDGE_AUTHORING_REVISION;
   if (!record || !['partitioned', 'sparse-benchmarks'].includes(supportMode)
     || practiceSetId !== PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_ID
-    || String(practiceSetRevision) !== PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION
+    || ![PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION, PLAN37_BAR_TO_LINE_BRIDGE_PRACTICE_SET_REVISION_V2].includes(String(practiceSetRevision))
+    || record.authoringRevision !== expectedAuthRev
     || ![PLAN37_BAR_TO_LINE_BRIDGE_DEFINITION_REVISION, PLAN37_BAR_TO_LINE_BRIDGE_REPAIR_DEFINITION_REVISION].includes(String(definitionRevision))) {
     throw new TypeError('exact bridge set membership and support mode are required');
   }
