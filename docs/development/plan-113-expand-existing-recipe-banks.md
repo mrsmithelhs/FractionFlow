@@ -1,7 +1,8 @@
 ---
 id: plan-113
 title: Expand Existing Recipe Banks
-status: in-progress
+status: complete
+resolution: "Accepted at 3f79790d via ORQ-12, ORQ-13, and ORQ-14 (2026-12-11): all 9 Plan 113 expanded banks admitted into production PRACTICE_TYPES under DECISION-056 short-visit draw, both 12-problem combined arithmetic runs admitted with ORQ-02 'That''s right.' fix, and full house-style migration + Plan 111 1.44x separators + enlarged-text wrapping verified with zero migration debt."
 depends_on: [plan-77, plan-85]
 gate: "Requirement 0 before source. Review broadened legacy admission if needed, then pinned rendered review and explicit ordinary admission. Deployment is separate."
 summary: Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions.

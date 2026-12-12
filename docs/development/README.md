@@ -119,7 +119,7 @@ Packets are assigned to implementer agents. Each packet defines scope, required 
 | `plan-110` | Numeric Enter to Check | complete | Apply the adopted Enter-to-Check rule in the existing click-only numeric response regions. |
 | `plan-111` | Fraction Entry Separator Prototype | complete | Prototype the owner-approved wider separator on representative editable stacked fraction controls. |
 | `plan-112` | Integrate Ready Problem Banks | complete | Integrate ten already-curated banks into ordinary chooser and episode selection, using versioned membership and measured fit. |
-| `plan-113` | Expand Existing Recipe Banks | in-progress | Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions. |
+| `plan-113` | Expand Existing Recipe Banks | complete | Build and integrate nine banks from staged candidates, the accepted missing-fraction recipe, and two fixed legacy additions. |
 | `plan-114` | Expand Fit-Limited Problem Banks | in-progress | Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app. |
 | `plan-115` | Fraction by Fraction Multiplication and Open-Area Bridge Design | draft | Design proper-fraction multiplication, an optional scaling prediction beat, and the Tier 1-to-Tier 2 open-area rectangle bridge with small-number parallel analogies for larger denominators and mixed-fraction products. |
 | `plan-116` | Fraction by Fraction Tier 1 Implementation | draft | Implement exact fraction-by-fraction arithmetic in src/math/, the adopted Tier 1 partitioned visual and linear equivalent, optional scaling prompt, versioned replay, and an isolated DEV review slice. |
