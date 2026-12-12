@@ -343,6 +343,7 @@ body,
 
 .plan39-number-line {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.55rem;
   min-width: 0;
   max-width: 42rem;
@@ -361,6 +362,8 @@ body,
   justify-content: space-between;
   gap: 1rem;
   min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .plan39-intro-header {
@@ -369,6 +372,9 @@ body,
 
 .plan39-intro-header > .active-beat-prompt {
   margin: 0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
   font-size: 1.05rem;
   line-height: 1.25;
 }
@@ -399,6 +405,9 @@ body,
 
 .plan39-accepted-header > .active-beat-prompt {
   margin: 0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
   font-size: 1.15rem;
   font-weight: 600;
   line-height: 1.25;
@@ -433,6 +442,7 @@ body,
 .plan39-representation-stack {
   position: relative;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.15rem;
   min-width: 0;
 }
@@ -783,13 +793,30 @@ body,
   }
 
   .plan39-stepper {
-    grid-template-columns: minmax(7rem, 1fr) minmax(0, 1fr) minmax(7rem, 1fr);
-    gap: 0.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .plan39-stepper-previous {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .plan39-stepper-next {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .plan39-stepper-status {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 
   .plan39-stepper-move {
     min-height: 48px;
+    min-width: 44px;
     font-size: 0.85rem;
+    overflow-wrap: break-word;
   }
 
   .plan39-candidate {

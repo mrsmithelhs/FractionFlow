@@ -1,7 +1,8 @@
 ---
 id: plan-114
 title: Expand Fit-Limited Problem Banks
-status: in-progress
+status: complete
+resolution: "Accepted at f9000e38 via ORQ-15, ORQ-16, and ORQ-17 (2026-12-11): admitted 31-item 20-cell measuring bank (stacked per-meter narrow strips + alternating shades), 31-quotient equal sharing bank (15 non-named starting-setup contexts), Plan 106 house app shell (16 items, 0-2 eighths/tenths cap, v28 replay preserved), and expanded v2 banks for all 4 remaining line/whole families under DECISION-056 (26 practice types, 719 items)."
 depends_on: [plan-85, plan-106]
 gate: "Requirement 0 before source. Owner decision on broadened fit and eligibility, then pinned rendered review and explicit ordinary admission. Deployment is separate."
 summary: Measure and extend seven capacity-limited banks, then integrate validated fitted membership into the production app.

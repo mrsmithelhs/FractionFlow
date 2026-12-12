@@ -1,0 +1,640 @@
+{
+  "baseUrl": "http://127.0.0.1:51788/FractionFlow/",
+  "staticHygiene": {
+    "srcFilesScanned": 208,
+    "distFilesScanned": 7,
+    "hasFractionFlowBaseInIndex": true,
+    "findings": []
+  },
+  "launches": [
+    {
+      "viewport": "1280x800",
+      "selector": "[data-session-entry=\"comparison\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan40-identify-one-half-one-eighth-8",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"sum-under-one\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan85-candidate-04",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"like-denominator-addition\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan113-like-add-22",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"long-add-preview\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan113-like-add-01",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"like-denominator-subtraction\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan85-takeaway-24",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"unlike-denominator-subtraction\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan85-isolated-inspect-seven-eighths-one-third-24",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"long-subtract-preview\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "takeaway-8-5-minus-2",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"symbolic-fraction-comparison\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan45-compare-26",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"fraction-distance\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "distance-plan85-07",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"bar-to-line-same-amount\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "bridge-03-three-fourths-4",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"number-line-collection\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "collection-plan85-07",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"two-whole-location\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "five-thirds",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"directed-number-line-endpoint\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "one-fourth-add-two-fourths",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan106-line-notation\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "line-v2-11",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"whole-plus-fraction-construction\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "six-fourths",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-addition-without-regrouping\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p113-72-16",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-addition-with-regrouping\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan74-add-19",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-subtraction-without-decomposition\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan78-subtract-10",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-subtraction-with-decomposition\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan82-subtract-15",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-to-improper-bridge\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan84-01",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-product\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p104-product-12",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-set\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p104-set-21",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-decimal-forward\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p109-fd-05",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-decimal-reverse\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p109-df-03",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-improper\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p104-improper-whole-1",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-benchmark\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p103-p104-8",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan113-missing-fraction\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "p107-p113-107-69",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"division-share\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "division-share-probe-3-03",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"division-measure\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "division-measure-v4-10",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "1280x800",
+      "selector": ".app-practice-list [data-session-entry=\"magnitude\"]",
+      "clientWidth": 1280,
+      "scrollWidth": 1265,
+      "itemId": "plan45-compare-02",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-session-entry=\"comparison\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan45-compare-02",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"sum-under-one\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan85-candidate-07",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"like-denominator-addition\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan113-like-add-09",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"long-add-preview\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan113-like-add-01",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"like-denominator-subtraction\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "takeaway-9-6-minus-1",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"unlike-denominator-subtraction\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan85-isolated-inspect-five-sixths-one-fifth-30",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"long-subtract-preview\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "takeaway-8-5-minus-2",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"symbolic-fraction-comparison\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan45-compare-32",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"fraction-distance\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "distance-02",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"bar-to-line-same-amount\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "bridge-11-five-eighths-8",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"number-line-collection\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "collection-plan85-10",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"two-whole-location\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "five-sixths",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"directed-number-line-endpoint\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "endpoint-plan85-19",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan106-line-notation\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "line-v2-14",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"whole-plus-fraction-construction\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "six-fourths",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-addition-without-regrouping\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan72-add-04",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-addition-with-regrouping\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan74-add-27",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-subtraction-without-decomposition\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan78-subtract-06",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-number-subtraction-with-decomposition\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan82-subtract-27",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"mixed-to-improper-bridge\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan84-01",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-product\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p104-product-30",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-set\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p104-set-12",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-decimal-forward\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p109-fd-33",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-decimal-reverse\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p109-df-01",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-improper\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p104-improper-11",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan104-benchmark\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p103-p104-28",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"plan113-missing-fraction\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "p107-p113-107-140",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"division-share\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "division-share-probe-3-17",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": "[data-entry-role=\"browse\"][data-practice-type=\"division-measure\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "division-measure-v4-09",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    },
+    {
+      "viewport": "360x740-200pct",
+      "selector": ".app-practice-list [data-session-entry=\"magnitude\"]",
+      "clientWidth": 360,
+      "scrollWidth": 345,
+      "itemId": "plan45-compare-02",
+      "localStorageKeys": 0,
+      "sessionStorageKeys": 0,
+      "cookie": ""
+    }
+  ],
+  "devFlagsFailClosed": [
+    {
+      "query": "?review-plan114=share&sample=1",
+      "entryVisible": true,
+      "episodeHidden": true
+    },
+    {
+      "query": "?review-plan113=1",
+      "entryVisible": true,
+      "episodeHidden": true
+    },
+    {
+      "query": "?review-plan112=1",
+      "entryVisible": true,
+      "episodeHidden": true
+    },
+    {
+      "query": "?review-wave=106-line",
+      "entryVisible": true,
+      "episodeHidden": true
+    },
+    {
+      "query": "?review-plan108=1&mode=share",
+      "entryVisible": true,
+      "episodeHidden": true
+    }
+  ],
+  "externalRequests": [],
+  "errors": []
+}
