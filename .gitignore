@@ -34,3 +34,8 @@ pnpm-debug.log*
 # OS files
 .DS_Store
 Thumbs.db
+
+# Scratch and local review caches
+.tmp-*
+reports/**/cache/
+reports/**/cache-shell/
